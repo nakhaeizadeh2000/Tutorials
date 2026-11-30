@@ -10,4 +10,10 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Route different tasks within OpenAI** — Run a GPT-only policy that selects a model and reasoning effort for easy, ordinary and demanding work.
 3. **Make rejection and escalation observable** — Keep a reason for each selection and refuse incompatible or over-budget dispatch.
 
+### [1.2. OpenAI Gemini and Claude adapters](<sections/1. Selecting and swapping models/1.2. OpenAI Gemini and Claude adapters.md>)
+
+1. **Define a small portable contract** — Map request, completion, truncation and unsupported capabilities across providers.
+2. **Test three adapters with recorded shapes** — Normalize provider-specific text and failure results without credentials.
+3. **Run and verify a single-provider smoke test** — Use explicit authorization and versions, and keep wire behavior visible.
+
 [← Back to track](<../README.md>)
