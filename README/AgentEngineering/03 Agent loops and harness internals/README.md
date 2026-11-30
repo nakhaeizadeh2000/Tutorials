@@ -16,4 +16,10 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Assemble and verify an interrupted stream** — Consume interleaved fixture events and keep incomplete or malformed requests from running.
 3. **Return results to the right requests** — Check the call identifiers before feeding tool observations back into the loop.
 
+### [1.3. Planning verification and repair loops](<sections/1. The execution loop/1.3. Planning verification and repair loops.md>)
+
+1. **Plan around an observable deliverable** — Give a documentation review task a reference and an explicit acceptance rule.
+2. **Use verifier feedback to repair a draft** — Run the same loop with a correctable draft and with a writer that makes no progress.
+3. **Stop when another attempt cannot help** — Distinguish a fix, a repeated failure and a spent repair budget.
+
 [← Back to track](<../README.md>)
