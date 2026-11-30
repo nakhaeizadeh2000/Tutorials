@@ -30,4 +30,10 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Resolve disagreement with evidence** — Run a synthesis fixture that preserves dissent and recognizes conflicting approved sources.
 3. **Report unresolved claims accurately** — Keep source roles and limits visible in the final report.
 
+### [2.2. Repository isolation and integration](<sections/2. Collaborative workflows/2.2. Repository isolation and integration.md>)
+
+1. **Freeze the shared review input** — Give read-only reviewers a common base revision and explicit files.
+2. **Verify bounded writes in a disposable repository** — Run Git to compare observed changes with the implementer's assigned scope.
+3. **Integrate only after checking the actual diff** — Separate workspace separation, enforcement and integration evidence.
+
 [← Back to track](<../README.md>)
