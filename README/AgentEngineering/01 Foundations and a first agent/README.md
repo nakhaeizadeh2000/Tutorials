@@ -16,4 +16,12 @@ Trace a small support assistant from a user request to a result you can verify. 
 2. **Put predictable choices in code** — Compare a fixed workflow with a model-assisted decision on observable cases.
 3. **Decide when more autonomy earns its cost** — Use failure evidence to choose a simpler or more flexible design.
 
+## 2. First execution
+
+### [2.1. ChatGPT Work Codex and API setup](<sections/2. First execution/2.1. ChatGPT Work Codex and API setup.md>)
+
+1. **Identify the execution surface** — Determine which workspace, files and credentials an agent can use.
+2. **Run the same read-only task three ways** — Compare a ChatGPT attachment, a local Codex file and an explicit API input.
+3. **Diagnose setup and access failures** — Separate setup, identity and transport errors from an incorrect answer.
+
 [← Back to track](<../README.md>)
