@@ -798,3 +798,27 @@ Entries below record actual checks immediately after each unit, before advancing
   `git diff --check` passed. Missing editor is an intentional failure, not an
   unverified GUI integration; a usable editor was separately exercised in 1.2.
 - Remaining: 136 units beginning G01-4.1, then every later row in revision 1.
+
+#### G01-4.1 — Boundaries of setup and the local mental model
+
+- Done: Wrote the real domain-ending ownership lesson and constructed mixed
+  request with explained variation. All eight domain-01 leaves are now present;
+  domain and track indexes truthfully identify foundations as complete.
+- Research/decisions: Re-read the existing collaboration/release vocabulary
+  boundary and the actual domain index. Applied the evaluated official command
+  taxonomy/data model and prior local-versus-hosted source map; this leaf routes
+  established concepts rather than introducing new release-sensitive operations.
+  Comparable JavaScript Fundamentals domain boundary supplies canonical-owner
+  navigation; avoid its unbuilt-link patterns. Future Git workflows remain
+  plainly identified as later study, without links to absent lessons.
+- Files touched: New G01-4.1 leaf; domain 01 and Git track READMEs; this active LOG.
+- Links fixed / added: Domain section/entry, eight existing conceptual/local
+  owner routes, track navigation and existing vocabulary boundary.
+- Verification: `/tmp/tutorial-git-check.py` passed all root/Git relative links
+  and required-section sequence/numbering. Read all three promises against the
+  new lesson and manually checked the packet and variation against the facts.
+  Compared domain-01 inventory with all eight approved G01 rows and their
+  per-unit execution/inspection evidence; no absent leaf is indexed. This leaf
+  is a constructed decision exercise, not an executed recovery/deployment.
+  `git diff --check` passed.
+- Remaining: 135 units beginning G02-1.1, then every later row in revision 1.

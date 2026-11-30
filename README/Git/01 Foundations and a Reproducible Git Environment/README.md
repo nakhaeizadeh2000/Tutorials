@@ -2,7 +2,7 @@
 
 Build a small local workflow and learn to tell recording, sharing, review and
 delivery apart. Basic file familiarity is sufficient; no programming language
-or hosting account is required. This domain is in progress.
+or hosting account is required. All eight approved foundations lessons are available.
 
 ## 1. Tools and environment
 
@@ -51,5 +51,13 @@ or hosting account is required. This domain is in progress.
 1. **Predict the failure and the intended recorded contents:** Define acceptance criteria before running a staged-then-edited assessment.
 2. **Diagnose setup failures at the right boundary:** Recover from missing identity and an unavailable editor while preserving staged work.
 3. **Preserve the requested change and explain the remaining experiment:** Record the agreed version and report the distinct uncommitted contents accurately.
+
+## 4. Overlaps to avoid
+
+### [4.1. Boundaries of setup and the local mental model](<sections/4. Overlaps to avoid/4.1. Boundaries of setup and the local mental model.md>)
+
+1. **Return to the explanation that owns the question:** Find precise existing explanations for vocabulary, setup and local workflow behavior.
+2. **Separate the first workflow from later decisions:** Identify what still requires recovery, collaboration, internals or another track's context.
+3. **Choose a precise next investigation from a mixed request:** Preserve an experiment and distinguish local evidence from sharing and delivery.
 
 [← Back to Git and GitHub](<../README.md>)
