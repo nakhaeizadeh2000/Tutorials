@@ -10,4 +10,10 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Implement a bounded TypeScript loop** — Use explicit decision and outcome variants and enforce a model-turn cap.
 3. **Separate a final proposal from success** — Verify a proposed final answer against the actual observation before reporting completion.
 
+### [1.2. Streaming tool result mapping and output validation](<sections/1. The execution loop/1.2. Streaming tool result mapping and output validation.md>)
+
+1. **Correlate items with calls** — Distinguish streamed output fragments, completed tool arguments and tool-call identifiers.
+2. **Assemble and verify an interrupted stream** — Consume interleaved fixture events and keep incomplete or malformed requests from running.
+3. **Return results to the right requests** — Check the call identifiers before feeding tool observations back into the loop.
+
 [← Back to track](<../README.md>)
