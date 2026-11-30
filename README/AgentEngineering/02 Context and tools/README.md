@@ -30,4 +30,10 @@ Build the context and tool boundaries for a support assistant. You will track wh
 2. **Validate shape and meaning** — Run malformed, structurally invalid and semantically unsupported cases through independent checks.
 3. **Handle refusals and incomplete results** — Decide what the application may do when a structured answer is unavailable.
 
+### [2.2. Tool state and authority](<sections/2. Tools and structured results/2.2. Tool state and authority.md>)
+
+1. **Distinguish a read, a proposal and a write** — Describe the state change each capability can produce.
+2. **Enforce authority before mutation** — Capture a draft and demonstrate that a blocked operation leaves the original state unchanged.
+3. **Return an outcome the caller can verify** — Choose a useful alternative when the proposed action cannot run.
+
 [← Back to track](<../README.md>)
