@@ -1189,3 +1189,26 @@ Entries below record actual checks immediately after each unit, before advancing
   All relative links, numbered sections and diff checks passed. Relative-linking,
   submodule and external build/service isolation variants are guidance only here.
 - Remaining: 120 units beginning G03-3.2, then every later row in revision 1.
+
+#### G03-3.2 — Worktree configuration and interruption workflow
+
+- Done: Wrote urgent recorded-base correction preserving feature index/worktree,
+  effective worktree overrides and current location-based conditional inclusion.
+- Research/decisions: Section-3 DRY and first-hand directory motivation carry
+  forward. Refined current git-worktree configuration extension/migration limits
+  and git-config worktree/worktree-i/onbranch/gitdir include distinctions.
+  Existing scope/identity owner remains canonical; initial authorship integrates
+  current location conditions here rather than a deferred update. JavaScript
+  engines/runtimes/hosts calibration transfers attribution to the correct layer.
+- Files touched: New G03-3.2 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Domain entry, precise configuration/lifecycle/integration
+  owners, primary references and return navigation.
+- Verification: Complete fence passed with Git 2.56.1/Bash 5.3.9. Hotfix HEAD/index
+  started at baseline; local context 3 became worktree 7 only there, name override
+  left primary identity unchanged. Location include reported global scope/included
+  origin only for hotfix; nonmatch handled. Recorded correction showed Hotfix Demo
+  and 09:00. Clean directory removed, main/feature tips stayed baseline, primary
+  selected/unfinished text assertions passed and MM remained. All links, numbered
+  sections and diff checks passed. Existing-repository migration, older-client,
+  symlink/case conditions and external service isolation are not executed claims.
+- Remaining: 119 units beginning G03-4.1, then every later row in revision 1.

@@ -48,4 +48,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Respect branch ownership and preserve unfinished contents:** Observe same-branch and dirty-removal refusals.
 3. **Move and remove checkouts without confusing their retained records:** Exercise locking, supported relocation and cleanup while retaining the topic branch.
 
+### [3.2. Worktree configuration and interruption workflow](<sections/3. Concurrent checkouts/3.2. Worktree configuration and interruption workflow.md>)
+
+1. **Choose a recorded hotfix base while preserving the unfinished index:** Record an urgent correction without changing the feature's staged or working contents.
+2. **Set an actual worktree override and inspect its effective origin:** Compare shared local defaults with extension-enabled worktree configuration.
+3. **Distinguish location conditions from worktree overrides and finish cleanly:** Exercise a current location-based include and preserve the recorded hotfix for integration.
+
 [← Back to Git and GitHub](<../README.md>)
