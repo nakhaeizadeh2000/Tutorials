@@ -42,4 +42,12 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Measure the effect of a missed escalation** — Run a fixture comparison with normal, complex and misclassified requests.
 3. **Tune a policy from failures as well as successes** — Explain when to add a worker and when more work changes little.
 
+## 3. Overlaps to avoid
+
+### [3.1. Scheduling boundaries](<sections/3. Overlaps to avoid/3.1. Scheduling boundaries.md>)
+
+1. **Distinguish admission routing and recovery** — Explain where worker capacity, model selection and durable state belong.
+2. **Diagnose an overloaded routing request** — Trace consumer capacity, task feasibility and supplier failure separately.
+3. **Decide where to store the next decision** — Identify which facts should survive a restart and which must be checked again.
+
 [← Back to track](<../README.md>)
