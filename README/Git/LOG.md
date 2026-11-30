@@ -640,3 +640,38 @@ Entries below record actual checks immediately after each unit, before advancing
   evaluated both packet variations and their explained answers. This is a
   constructed reading exercise, not an executed Git or hosted integration test.
 - Remaining: 142 units beginning G01-1.2, then every later row in revision 1.
+
+#### G01-1.2 — Install Git and verify the environment
+
+- Done: Wrote platform installation routes, executable discovery/help diagnosis
+  and usable editor/pager setup; indexed the actual leaf in domain 01.
+- Research/decisions: Checked official install/windows, install/mac and
+  install/linux pages plus git-var editor/pager precedence and git-help viewer
+  behavior on 2026-11-30. Existing section-1 research carries forward; comparable
+  JavaScript reference is Node.js essentials/version discipline, read in full.
+  Installation recommendations come from current platform pages; no macOS or
+  Windows execution claim. Links: https://git-scm.com/install/windows,
+  https://git-scm.com/install/mac, https://git-scm.com/install/linux,
+  https://git-scm.com/docs/git-var, https://git-scm.com/docs/git-help.
+- Runtime: Initial separate-source-build attempt via Docker failed before image
+  creation with registry HTTP 403; host has no compiler/make. Instead downloaded
+  the package from the PPA explicitly recommended by Git's Linux page:
+  https://ppa.launchpadcontent.net/git-core/ppa/ubuntu/pool/main/g/git/git_2.56.1-0ppa1~ubuntu26.04.1_amd64.deb
+  and extracted it (no system installation) under /tmp/tutorial-git-runtime/current.
+  Package version 1:2.56.1-0ppa1~ubuntu26.04.1; SHA-256
+  ee76b41089719375621166135866a01ce54ff3d899a3ce85a2c2ee337b31b03f.
+  Current binary reports 2.56.1. Test processes prepend its usr/bin and set
+  GIT_EXEC_PATH to its usr/lib/git-core. System /usr/bin/git remains untouched.
+- Files touched: New G01-1.2 leaf; domain 01 README; this active LOG.
+- Links fixed / added: Domain entry, previous orientation and return navigation;
+  current platform/reference URLs. No future lesson link published.
+- Verification: Extracted and executed all three Bash fences with 2.56.1 and
+  Bash 5.3.9; checked version, command list containing commit/status and exact
+  nano/cat selection output: PASS. Ran nano 8.7.1 in a PTY, typed/saved/exited
+  and read back `editor works`; initial filename prompt needed an additional
+  carriage return, after which the actual save/read passed. Checked short init
+  help exits 0 on this binary and installed code help documents --wait. All
+  root/Git relative links and required-section numbering/order passed Python
+  checks; `git diff --check` passed. Platform installs and GUI windows were not
+  executed; they are labeled documentation guidance, not tested integrations.
+- Remaining: 141 units beginning G01-1.3, then every later row in revision 1.
