@@ -19,4 +19,11 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Resume from a correlated event** — Validate the exact pending record and make duplicate and stale events harmless.
 2. **Cancel without accepting late work** — Restore simulated wait state, validate a new session's approval and abort a downstream task.
 
+## 2. Serving and operating
+
+### [2.1. Queues workers and failure containment](<sections/2. Serving and operating/2.1. Queues workers and failure containment.md>)
+
+1. **Normalize triggers into one queue** — Give manual, scheduled and webhook entry points the same job receipt and scope.
+2. **Bound retries and quarantine failures** — Verify a retryable failure, a permanent rejection and exhaustion.
+
 [← Back to track](<../README.md>)
