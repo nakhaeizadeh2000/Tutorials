@@ -1489,3 +1489,26 @@ Entries below record actual checks immediately after each unit, before advancing
   main; three baseline ref/content assertions elsewhere stayed fixed. All links,
   numbered sections and diff checks passed. No network/hosted/access test claimed.
 - Remaining: 107 units beginning G05-1.2, then every later row in revision 1.
+
+#### G05-1.2 — Fetch refspecs and stale remote-tracking references
+
+- Done: Wrote fetch mapping/FETCH_HEAD evidence, stale-reference prune, restricted
+  mapping and remote-default alias repair with preserved local working experiment.
+- Research/decisions: Section-1 DRY/vocabulary/clone owners carry forward. Read
+  current git-fetch configured mappings/pruning/FETCH_HEAD and git-remote subset/
+  default-head controls. Evaluated Pro Git remote-inspection and Julia Evans
+  tracking explanations motivate the scenario; current mappings qualify broad
+  fetch-all shortcuts. JavaScript holes/undefined calibration transfers distinct
+  absence causes: removed remote source versus unrequested reference.
+- Files touched: New G05-1.2 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Domain entry, clone/integration owners, current primary/
+  teaching/practitioner citations and return navigation.
+- Verification: Complete fence passed with Git 2.56.1/Bash 5.3.9. Fetch moved
+  origin/main/FETCH_HEAD to shared tip while main/index/working baseline and local
+  experiment stayed unchanged. Stale obsolete ref persisted then pruned; restricted
+  main mapping omitted existing other branch. Default auto-head failed before
+  stable target was fetched; added mapping/fetch/retry updated alias only, retaining
+  local main/upstream/experiment. Expected prune and missing-ref diagnostics
+  inspected. All links, numbered sections and diff checks passed. Fixture seed
+  push and bare-HEAD change are local simulation; no hosted migration claimed.
+- Remaining: 106 units beginning G05-1.3, then every later row in revision 1.
