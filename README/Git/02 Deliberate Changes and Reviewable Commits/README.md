@@ -47,4 +47,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Explain the reason and limits in the recorded message:** Preserve rationale without mistaking style conventions for universal Git requirements.
 3. **Inspect attribution and trailers without overstating their evidence:** Distinguish author, committer, dates and structured claims.
 
+### [3.3. Inspect the result with log show and basic graph views](<sections/3. Reviewing and recording/3.3. Inspect the result with log show and basic graph views.md>)
+
+1. **Locate a recorded change with a readable history view:** Use compact IDs, subjects and decorations without relying on color or copied identifiers.
+2. **Separate the changed-file list from the complete snapshot:** Inspect recorded membership and file contents independently of a patch summary.
+3. **Verify parent relationships and respect the view's limits:** Assert direct ancestry and distinguish a limited walk from complete repository evidence.
+
 [← Back to Git and GitHub](<../README.md>)

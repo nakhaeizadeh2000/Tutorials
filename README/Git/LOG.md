@@ -975,3 +975,27 @@ Entries below record actual checks immediately after each unit, before advancing
   limits inspected. All root/Git relative links, required headings and diff
   whitespace checks passed. No actual review endorsement, signing or hosting.
 - Remaining: 129 units beginning G02-3.3, then every later row in revision 1.
+
+#### G02-3.3 — Inspect the result with log show and basic graph views
+
+- Done: Wrote compact/detailed inspection and a three-commit lab proving complete
+  snapshot membership and direct parents independently of change summaries.
+- Research/decisions: Searched repo graph/show/parent coverage; existing snapshot
+  and prior metadata owners remain canonical. Refined current git-log graph,
+  formatting and history-limit guidance and git-show object/content modes.
+  Read Pro Git Viewing the Commit History for complementary views; selected
+  its teaching sequence, not universal SHA-1 length or broad machine-parsing
+  assurances. Current manual semantics and 2.56.1 output corroborate the lab.
+  Comparable JavaScript holes/undefined contrasts an absent-looking summary
+  with direct membership evidence; branching/range internals remain later owners.
+- Files touched: New G02-3.3 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Actual domain entry, metadata/diff/first-workflow owners,
+  current reference and teaching citations plus return navigation.
+- Verification: Executed complete fence on Git 2.56.1/Bash 5.3.9. Three subjects
+  appeared in the stated graph order with HEAD -> main; latest change summary
+  listed only added guide, complete tree listed three files, recorded hours and
+  contact matched. Latest guide patch matched; assertions verified the exact
+  captured parent ID and no initial parent, final status empty. No fixed hashes
+  or dates assumed. All root/Git links, numbered sections and diff checks passed;
+  manually reviewed promises and the limitations of a restricted history view.
+- Remaining: 128 units beginning G02-4.1, then every later row in revision 1.
