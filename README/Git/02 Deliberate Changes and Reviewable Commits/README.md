@@ -33,4 +33,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Inspect a symbolic link and a selected deletion:** Identify stored target text and a resulting snapshot with a missing target.
 3. **Distinguish intent-to-add from prepared file contents:** Review a new file before selecting its bytes and recognize content-filter boundaries.
 
+## 3. Reviewing and recording
+
+### [3.1. Compare working index and committed contents](<sections/3. Reviewing and recording/3.1. Compare working index and committed contents.md>)
+
+1. **Choose the comparison that answers the review question:** Explain a staged edit despite an empty commit-to-working view.
+2. **Read patch headers and context before judging changed lines:** Identify earlier/later inputs, ranges, markers and contextual limits.
+3. **Recognize binary limits and check new whitespace:** Diagnose a deliberate whitespace error and distinguish a narrow check from content validation.
+
 [← Back to Git and GitHub](<../README.md>)

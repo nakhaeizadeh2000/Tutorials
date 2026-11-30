@@ -925,3 +925,28 @@ Entries below record actual checks immediately after each unit, before advancing
   python3 passed all root/Git links and required section numbering/order.
   `git diff --check` passed. No Windows or content-filter execution claimed.
 - Remaining: 131 units beginning G02-3.1, then every later row in revision 1.
+
+#### G02-3.1 — Compare working index and committed contents
+
+- Done: Wrote endpoint selection, patch reading, cancellation, binary-view limits
+  and deliberate whitespace failure/repair; indexed the actual new section.
+- Research/decisions: Before section 3 searched full README coverage for diff
+  endpoints/checks and metadata; read the complete existing snapshot vocabulary
+  owner again. Refined https://git-scm.com/docs/git-diff for comparisons, binary
+  numstat and --check; consulted /docs/diff-format for patch format. Revisited
+  Pro Git Recording Changes, specifically staged/unstaged observations, and the
+  evaluated Julia Evans terminology study. Sources checked 2026-11-30; reference
+  semantics plus actual 2.56.1 output settle behavior. JavaScript holes/undefined
+  is the comparable similar-surface/different-state teaching reference. The new
+  cancellation and binary fixtures extend rather than reprint the owner lesson.
+- Files touched: New G02-3.1 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Domain section/entry, precise snapshot, partial-staging,
+  entry-mode and ignore owners, primary/teaching sources and return navigation.
+- Verification: Executed complete fence with Git 2.56.1/Bash 5.3.9. Observed MM
+  note plus untracked scratch; opposite staged/working hunks and empty HEAD-to-
+  working comparison; binary indicator and dash numstat; trailing-whitespace
+  diagnostic/status 2; successful repaired check with only binary change selected.
+  Reviewed all promises, marker/range explanations and limits against those
+  results. All root/Git links and required headings passed; diff whitespace check
+  passed. No binary-format validation or application correctness claim.
+- Remaining: 130 units beginning G02-3.2, then every later row in revision 1.
