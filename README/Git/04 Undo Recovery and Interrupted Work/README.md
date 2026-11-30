@@ -33,4 +33,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Choose a merge's mainline from inspected parent relationships:** Revert relative to the intended baseline while preserving integration ancestry.
 3. **Explain why a later merge does not automatically restore reverted work:** Reproduce later-delta behavior and a deliberately chosen reintroduction.
 
+## 3. Finding and preserving work
+
+### [3.1. Recover commits through reflogs and rescue references](<sections/3. Finding and preserving work/3.1. Recover commits through reflogs and rescue references.md>)
+
+1. **Find a candidate in the relevant local reference log:** Distinguish a branch's ancestry from its previous recorded tip values.
+2. **Create a rescue name before deciding how to reintegrate:** Preserve a displaced correction without overwriting newer working edits.
+3. **Distinguish a usable recovery record from a retention promise:** Explain local logs, expiration, reachability and never-recorded input limits.
+
 [← Back to Git and GitHub](<../README.md>)

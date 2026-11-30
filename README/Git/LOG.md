@@ -1349,3 +1349,28 @@ Entries below record actual checks immediately after each unit, before advancing
   all links, required headings and diff checks passed. No service/data rollback
   or live collaboration action implied.
 - Remaining: 113 units beginning G04-3.1, then every later row in revision 1.
+
+#### G04-3.1 — Recover commits through reflogs and rescue references
+
+- Done: Wrote displaced-tip inspection/rescue with retained newer local edits,
+  clean review checkout and explicit expiration/reachability/recovery limits.
+- Research/decisions: Before section 3 searched complete README reflog/rescue
+  coverage; existing branch/reset/worktree owners remain canonical. Refined
+  current git-reflog local logging/selectors and git-gc entry/object retention
+  distinctions, including configurable 90/30-day defaults without guarantees.
+  Read Pro Git's actual Data Recovery example for inspect-then-name sequencing;
+  exclude its later removal/pruning exercises and legacy storage generalizations.
+  Reuse evaluated practitioner terminology/recovery-misconception input.
+  JavaScript holes/undefined calibration transfers same-looking missing-state
+  diagnosis from different queries; no fabricated per-edit journal claim.
+- Files touched: New G04-3.1 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Actual recovery section/entry, snapshot/reset/detached/
+  worktree owners, primary/teaching citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Ordinary main log
+  omitted correction; local reflog showed reset and prior tip at the controlled
+  selector. Candidate stat/content matched and new rescue branch retained exact
+  displaced ID. Main/index/newer working text/draft stayed intact; clean linked
+  review contained correction and was removed. Final M/?? matched. All links,
+  numbered sections and diff checks passed. No expiry/prune, backup, remote-log
+  transfer or never-recorded edit recovery was performed or claimed.
+- Remaining: 112 units beginning G04-3.2, then every later row in revision 1.
