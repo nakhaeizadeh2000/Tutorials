@@ -2180,3 +2180,39 @@ Entries below record actual checks immediately after each unit, before advancing
   required headings and diff checks passed. No statistical flake procedure,
   proposed research algorithm, kernel build or production causal claim executed.
 - Remaining: 83 units beginning G07-3.1, then every later row in revision 1.
+
+#### G07-3.1 — Diff algorithms context and review limits
+
+- Done: Wrote four-algorithm reconstruction, observed move colors, meaningful
+  whitespace-suppression failure and four merge formats with direct result reads.
+- Research/decisions: Before section 3 searched full README for algorithms,
+  remerge, whitespace and move views; read complete G02 comparison owner and
+  actual JavaScript holes/undefined calibration again. Transfer one-condition
+  observations and direct membership evidence, not its stale engine claims or
+  self-corrections. Read current git-diff algorithm/move/whitespace/context/helper
+  passages and git-show merge-format passages on 2026-11-30:
+  https://git-scm.com/docs/git-diff and https://git-scm.com/docs/git-show.
+  Read James Coglan's original 2017-09-19 patience article's alignment/matching
+  examples, https://blog.jcoglan.com/2017/09/19/the-patience-diff-algorithm/;
+  transfer unique-anchor motivation, not historical implementation/performance
+  promises. Read Taylor Blau's original 2.36 remerge introduction only (2022-04-18,
+  updated Apr19), https://github.blog/open-source/git/highlights-from-git-2-36/;
+  exclude its historical timing comparison. 2.35 article search found no remerge
+  section and was not used. Current manual and actual 2.56.1 output control claims.
+- Files touched: New G07-3.1 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual section/entry; exact comparison/range/path/parent/
+  semantic/series owners, evaluated source citations and return navigation.
+- Verification: Recovered complete LOG in bounded chunks after aggregate tool
+  output truncation and confirmed last unit commit 80a9e807/clean state. Three
+  full fences passed on Git 2.56.1/Bash 5.3.9. Initial short fixture gave identical
+  algorithm patches; strengthened repeated function bodies to expose actual
+  Myers/minimal replacement versus patience/histogram relocation. All four
+  patches applied to original contents and reconstructed exact recorded tree;
+  actual old/new move colors and function outputs matched. Filtered whitespace
+  patch was empty while unfiltered comparison differed and stored scripts printed
+  distinct labels. Combined merge view omitted one-parent-retained paths; other
+  views and direct reads matched stated parents/three files/resolution. Expected
+  conflict output inspected; final clean states, links, required sections and
+  git diff --check passed. No universal algorithm ranking, original conflict
+  transcript, broad behavior equivalence or timing benchmark claimed.
+- Remaining: 82 units beginning G07-3.2, then every later row in revision 1.

@@ -46,4 +46,12 @@ already recorded history.
 2. **Keep an ambiguous skipped boundary ambiguous:** Reproduce an inconclusive search and state what runtime evidence cannot settle.
 3. **Explain a bad merge through the interaction of its good parents:** Compare search scopes and validate a repair for the incompatible caller.
 
+## 3. Historical evidence
+
+### [3.1. Diff algorithms context and review limits](<sections/3. Historical evidence/3.1. Diff algorithms context and review limits.md>)
+
+1. **Change the alignment without changing the recorded endpoints:** Compare four reconstructing patches and move highlighting without inferring behavior.
+2. **Use filtered views as aids and recover the omitted evidence:** Reproduce an empty whitespace view that hides changed program output.
+3. **Choose a merge comparison from the question about integration:** Compare combined, first-parent, separate-parent and remerge evidence with direct recorded files.
+
 [← Back to Git and GitHub](<../README.md>)
