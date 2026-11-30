@@ -999,3 +999,26 @@ Entries below record actual checks immediately after each unit, before advancing
   or dates assumed. All root/Git links, numbered sections and diff checks passed;
   manually reviewed promises and the limitations of a restricted history view.
 - Remaining: 128 units beginning G02-4.1, then every later row in revision 1.
+
+#### G02-4.1 — Review a mixed working tree before committing
+
+- Done: Wrote the two-commit assessment with acceptance criteria, seeded index
+  defect, generated output, preserved experiment, solution and evaluation rubric.
+- Research/decisions: Section-4 repo search found the established Git owners and
+  cross-track testing discussions; reuse Git selection/diff/ignore/metadata
+  lessons instead of teaching a general test framework. Current git-add/show
+  evidence and the evaluated Goal-Oriented Git purposeful-change guidance carry
+  forward. JavaScript promise-chaining is the comparable failure-tracing model.
+  The extracted selected script has no dependencies; explicitly limit that check
+  instead of claiming it reconstructs a general application snapshot.
+- Files touched: New G02-4.1 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Actual synthesis section/entry, seven precise existing
+  Git owner routes, current primary references and return navigation.
+- Verification: Executed the complete assessment on Git 2.56.1/Bash 5.3.9. Working
+  check passed, selected script failed at 08:00, repaired selected/recorded script
+  and guide checks passed. First staged list contained script+guide, second only
+  .gitignore. Final tree excluded build output; rule origin and local presence
+  passed; experiment remained on locally/off recorded and unstaged. All acceptance
+  assertions and explained output matched. All root/Git relative links, required
+  headings and diff checks passed. No broader suite or hosted checks claimed.
+- Remaining: 127 units beginning G02-5.1, then every later row in revision 1.

@@ -53,4 +53,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Separate the changed-file list from the complete snapshot:** Inspect recorded membership and file contents independently of a patch summary.
 3. **Verify parent relationships and respect the view's limits:** Assert direct ancestry and distinguish a limited walk from complete repository evidence.
 
+## 4. Applied synthesis
+
+### [4.1. Review a mixed working tree before committing](<sections/4. Applied synthesis/4.1. Review a mixed working tree before committing.md>)
+
+1. **Set acceptance criteria from the requested result:** Preserve unrelated work and exclude generated output while recording two justified purposes.
+2. **Diagnose the prepared result independently of working files:** Expose a staged defect despite a passing working-script check and repair selection deliberately.
+3. **Record two purposes and give an evidence-based handoff:** Verify recorded contents, remaining local work and the exact scope of checks.
+
 [← Back to Git and GitHub](<../README.md>)
