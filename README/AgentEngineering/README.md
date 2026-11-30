@@ -1,0 +1,9 @@
+# Agent and Harness Engineering
+
+Build agents that can use tools, explain their results, and recover from failure. Start with ChatGPT Work, Codex, and a small TypeScript harness. Later projects cover repository review, support triage, a multi-model decision assistant, and durable document review.
+
+The first modules assume basic JavaScript, TypeScript, Git, and command-line literacy. Advanced labs build on backend development, testing, and production operations. The initial local baseline is Node.js 24 LTS and TypeScript 7.0.2, checked on 2026-12-01. Hosted exercises state their access requirements and individual labs specify their tested versions.
+
+The track is in progress. This index lists modules as their first lesson becomes available.
+
+[Approved curriculum and progress](<LOG.md>) · [← Back to Tutorials](<../../README.md>)
