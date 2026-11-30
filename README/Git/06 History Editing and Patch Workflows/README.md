@@ -48,4 +48,10 @@ lessons are linked below.
 2. **Resolve target-specific conflicts and document the source honestly:** Preserve the maintenance contract while verifying ancestry and provenance limits.
 3. **Handle repeated and empty changes with an explicit decision:** Exercise stop/skip, drop, keep and intentional empty-marker transfer.
 
+### [3.2. Apply patches and preserve commit metadata with am](<sections/3. Transferring changes/3.2. Apply patches and preserve commit metadata with am.md>)
+
+1. **Choose file-change application or commit-series transfer deliberately:** Compare raw apply/index recording with author-preserving mailbox application.
+2. **Inspect a stopped mailbox application before retrying or resolving it:** Exercise pending-patch inspection, three-way retry, abort and documented target adaptation.
+3. **Review patch contents and provenance before treating transfer as acceptance:** Distinguish supplied metadata, complete graph transfer and executable trust.
+
 [← Back to Git and GitHub](<../README.md>)

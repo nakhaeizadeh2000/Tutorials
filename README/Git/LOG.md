@@ -1911,3 +1911,33 @@ Entries below record actual checks immediately after each unit, before advancing
   All links, required headings and diff checks passed. Mainline/no-commit variants
   are documented only; no live backport or supported-release policy verified.
 - Remaining: 92 units beginning G06-3.2, then every later row in revision 1.
+
+#### G06-3.2 — Apply patches and preserve commit metadata with am
+
+- Done: Wrote complete local patch exchange comparing raw selected application
+  with mailbox series, metadata evidence, pending-message inspection, retry/
+  three-way conflict, abort and documented target-specific completion.
+- Research/decisions: Section-3 DRY search found no apply/am owner. Read current
+  apply destination/check/index/three-way/reject semantics, am metadata/retry/
+  continuation/cancellation and format-patch description/selection. Sources:
+  https://git-scm.com/docs/git-apply, https://git-scm.com/docs/git-am and
+  https://git-scm.com/docs/git-format-patch. Read actual Pro Git Maintaining a
+  Project's apply/am/author-committer/conflict passages; retain the useful contrast,
+  rejecting legacy-only apply framing and every-am-failure-has-markers shortcut.
+  Current required-blob conditions and actual 2.56.1 run control guidance. Reuse
+  JavaScript engines/runtimes/hosts calibration for artifact/operation distinctions
+  and promise-chaining for context failure versus later three-way conflict.
+- Files touched: New G06-3.2 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual entry, precise diff/metadata/backport/interruption
+  owners, primary/teaching citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Generated two mailbox
+  files and inspected first headers/patch. Raw check left clean state; index apply
+  retained HEAD until one recipient-authored recording with source-equivalent tree.
+  Am retained two subjects/source author/date, changed committer/IDs and matched
+  tree. Plain am failed context; retry --3way exposed expected 08:00/09:00 stages;
+  abort restored exact target ID/contents/clean state. Reattempt adapted 08:30,
+  continued, documented exact trailer and applied contact; final target/base chain
+  and clean state matched. Expected diagnostics inspected. All links, required
+  sections and diff checks passed. No email, binary/reject-mode matrix, sender
+  authentication or live contribution action claimed.
+- Remaining: 91 units beginning G06-4.1, then every later row in revision 1.
