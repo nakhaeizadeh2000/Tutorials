@@ -1089,3 +1089,28 @@ Entries below record actual checks immediately after each unit, before advancing
   relative links, required sections and diff checks passed. Reflog/expiry behavior
   is an explicit later owner, not a simulated recovery claim here.
 - Remaining: 124 units beginning G03-2.1, then every later row in revision 1.
+
+#### G03-2.1 — Fast-forward and merge commits
+
+- Done: Wrote and executed fast-forward, divergent merge and explicit no-ff
+  boundary cases, with parent-order, source-retention and content assertions.
+- Research/decisions: Before section 2 searched full existing merge/semantic
+  coverage and read the complete integration vocabulary owner. Current git-merge
+  reference supplies ff options, pre-merge preservation and no-commit limitations.
+  Read relevant mainline/integration passages from Martin Fowler's original
+  https://martinfowler.com/articles/branching-patterns.html (2020); use its
+  isolation/feedback/verification reasoning, not a universal graph mandate or
+  claim local merging completes distributed integration. Pro Git branching
+  teaching remains a comparison. JavaScript promise-chaining calibration transfers
+  stepwise state evidence; full definitions stay linked to vocabulary.
+- Files touched: New G03-2.1 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Actual integration section/entry, vocabulary/branch/parent
+  owners, current primary and original practitioner citations, return navigation.
+- Verification: Full fence passed on Git 2.56.1/Bash 5.3.9. FF reused exact topic
+  ID with original parent; divergence refused FF and retained main; ordinary
+  merge recorded expected ordered parents and source tip stayed fixed. Three
+  combined file reads matched. Descendant topic with no-ff created distinct
+  two-parent boundary, final graph matched and status empty. Expected refusal
+  stderr inspected. All links, required headings and diff checks passed.
+  No semantic application, remote or hosted integration claimed.
+- Remaining: 123 units beginning G03-2.2, then every later row in revision 1.

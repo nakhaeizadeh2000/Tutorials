@@ -20,4 +20,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Preserve a detached experiment before leaving it:** Name the new tip while verifying main remains unchanged.
 3. **Start an independent root without confusing it with erasure:** Inspect orphan checkout and parentless recording while retaining the original history.
 
+## 2. Integrating histories
+
+### [2.1. Fast-forward and merge commits](<sections/2. Integrating histories/2.1. Fast-forward and merge commits.md>)
+
+1. **Advance to an existing descendant when a fast-forward is sufficient:** Verify integration without inventing a new merge record.
+2. **Join diverged histories and inspect the parent order:** Diagnose fast-forward refusal and check target/source ancestry and combined contents.
+3. **Choose a visible integration boundary from the review contract:** Compare explicit graph policies and the limits of pre-commit stopping.
+
 [← Back to Git and GitHub](<../README.md>)
