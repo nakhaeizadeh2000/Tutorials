@@ -9,4 +9,9 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 1. **Name the task, trial and expected result** — Specify the isolated starting state and a success criterion visible to the grader.
 2. **Grade the environment instead of the narrative** — Check a correct mutation, an ambiguous request and a denied operation from observed state.
 
+### [1.2. Rule-based human and model grading](<sections/1. Evaluation design/1.2. Rule-based human and model grading.md>)
+
+1. **Assign each criterion to a capable grader** — Keep hard checks authoritative and define how subjective grades get reviewed.
+2. **Measure disagreement and order sensitivity** — Use saved ratings to identify where a model judge requires calibration.
+
 [← Back to track](<../README.md>)
