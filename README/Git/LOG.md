@@ -1423,3 +1423,26 @@ Entries below record actual checks immediately after each unit, before advancing
   diff checks passed. Autostash and other quit variants are documented limits,
   not falsely reported as executed here.
 - Remaining: 110 units beginning G04-4.1, then every later row in revision 1.
+
+#### G04-4.1 — Recover a damaged checkout without losing new edits
+
+- Done: Wrote recovery assessment combining displaced report commit, damaged/
+  deleted tracked files, accidental generated selection and preserved draft states.
+- Research/decisions: Existing section-4 target-state search found canonical
+  restore/clean/reset/reflog/preparation owners; their evaluated current primary
+  and first-party recovery reasoning carries forward. Reuse via precise links.
+  JavaScript promise-chaining calibration transfers ordered evidence/repair and
+  explicit limits; reject the previously evaluated blind hard-reset alias.
+  Damaged checkout is explicitly distinct from object-database corruption.
+- Files touched: New G04-4.1 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Actual assessment section/entry and five precise recovery/
+  preparation routes plus return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Seeded D/A/MM/M/??
+  states matched. Candidate recorded standalone report printed 09:00; rescue ID
+  matched. Restored selected/working report and missing instructions, unstaged
+  generated output while preserving its bytes; main remained baseline. Both
+  draft versions and personal note retained, generated membership/rule assertions
+  passed, final selected draft+report and MM/M/?? matched. All links, numbered
+  sections and diff checks passed. No repair commit or recovery of an unsaved
+  buffer claimed; remaining selected scope is explicitly part of the handoff.
+- Remaining: 109 units beginning G04-5.1, then every later row in revision 1.

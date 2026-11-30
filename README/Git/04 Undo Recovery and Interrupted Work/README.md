@@ -53,4 +53,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Choose continuation or cancellation from the original goal:** Verify clean-start abort and selected-resolution continuation for each operation.
 3. **Distinguish forgetting an operation from restoring its prior contents:** Observe quit retaining conflict material and choose an explicit subsequent path repair.
 
+## 4. Recovery assessment
+
+### [4.1. Recover a damaged checkout without losing new edits](<sections/4. Recovery assessment/4.1. Recover a damaged checkout without losing new edits.md>)
+
+1. **Inventory the records and state the preservation contract:** Identify recorded, prepared, working and absent recovery inputs.
+2. **Rescue the correction and replace only its intended destinations:** Repair a report/instructions and remove accidental generated selection without losing other work.
+3. **Give a scoped handoff and reject a destructive shortcut:** Verify retained states and explain why a blind hard-reset alias fails the task.
+
 [← Back to Git and GitHub](<../README.md>)
