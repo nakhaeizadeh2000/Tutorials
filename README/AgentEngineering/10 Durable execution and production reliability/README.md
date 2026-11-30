@@ -26,4 +26,9 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Normalize triggers into one queue** — Give manual, scheduled and webhook entry points the same job receipt and scope.
 2. **Bound retries and quarantine failures** — Verify a retryable failure, a permanent rejection and exhaustion.
 
+### [2.2. Deployment versioned runs and rollback](<sections/2. Serving and operating/2.2. Deployment versioned runs and rollback.md>)
+
+1. **Version new and existing runs separately** — Persist the full decision policy needed to complete pending work.
+2. **Deploy a local tenant-scoped service and roll it back** — Exercise the three running versions over real loopback requests.
+
 [← Back to track](<../README.md>)
