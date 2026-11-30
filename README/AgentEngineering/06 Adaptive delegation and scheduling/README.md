@@ -22,4 +22,12 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Reserve before starting a child** — Test overlapping admissions against the same budget.
 3. **Settle usage and reject exhausted work** — Release capacity at observed completion and keep actual charges.
 
+## 2. Scheduler under pressure
+
+### [2.1. Priority fairness and backpressure](<sections/2. Scheduler under pressure/2.1. Priority fairness and backpressure.md>)
+
+1. **Protect the queue at admission** — Set global and per-tenant limits and explain what the caller sees on overload.
+2. **Test priority and aging** — Exercise urgent work, waiting promotion and overdue jobs under a deterministic clock.
+3. **Diagnose starvation from metrics** — Measure waiting and rejections by tenant as well as total throughput.
+
 [← Back to track](<../README.md>)
