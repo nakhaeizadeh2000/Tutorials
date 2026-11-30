@@ -30,4 +30,10 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Test priority and aging** — Exercise urgent work, waiting promotion and overdue jobs under a deterministic clock.
 3. **Diagnose starvation from metrics** — Measure waiting and rejections by tenant as well as total throughput.
 
+### [2.2. Partial progress deduplication and cancellation](<sections/2. Scheduler under pressure/2.2. Partial progress deduplication and cancellation.md>)
+
+1. **Identify requests and attempts separately** — Deduplicate a request within its owner scope and track individual worker attempts.
+2. **Reject late or incompatible results** — Simulate duplicate submission, expiry, cancellation and a failed join.
+3. **Keep usable partial evidence** — Report verified branches without implying the whole task passed.
+
 [← Back to track](<../README.md>)
