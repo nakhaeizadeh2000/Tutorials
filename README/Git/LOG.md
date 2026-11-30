@@ -2248,3 +2248,33 @@ Entries below record actual checks immediately after each unit, before advancing
   required headings and git diff --check passed. No artifact/deployment/exposure,
   other runtime, large-number behavior or full regression suite claimed.
 - Remaining: 81 units beginning G07-4.1, then every later row in revision 1.
+
+#### G07-4.1 — Find and explain a seeded regression
+
+- Done: Wrote integrative investigation assessment, acceptance criteria, full
+  isolated solution, retained evidence and reasoned interview answer/rubric.
+- Research/decisions: Before section 4 searched complete README for seeded
+  regression/status-selection coverage and read existing bisect owner fully.
+  Reuse its current primary classifier protocol plus evaluated Zeller/Google
+  experiment reasoning through exact links; general failure/report vocabulary
+  stays in its owners. JavaScript explicit-contract/isolation calibration carries
+  forward. New application combines renamed paths, misleading annotation, stable
+  input expectations and worktree preservation rather than repeating command
+  explanations. Literal-versus-pattern behavior is directly exercised on Bash
+  5.3.9; no general production input-validation claim is made.
+- Files touched: New G07-4.1 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual assessment section/entry; exact failure, worktree,
+  path, classifier, search-limit, evidence and view owners plus return navigation.
+- Verification: Full fence passed on Git 2.56.1/Bash 5.3.9. Baseline/mixed2 and
+  affected/mixed5 verified; followed path exposed old name, ordinary blame named
+  formatter. Actual bisect found exact substring-pattern introduction; saved log
+  and unfiltered patch, reset and directly retested parent/candidate. Approved-only4
+  passed even at bad boundary; unapproved-only3 exposed selection. Narrow child
+  correction from affected tip passed mixed2/approved4/unapproved0 and recorded
+  cleanly. Removed clean investigation directory retaining correction branch;
+  primary main ID, selected/working notes and untracked reminder all retained
+  exact asserted values with MM/?? state. Expected bad-output diagnostics inspected.
+  Promises/rubric/uncertainty reviewed; all links, required headings and
+  git diff --check passed. No skipped-history mode, live issue/release, full
+  production regression suite or timing benchmark executed.
+- Remaining: 80 units beginning G07-5.1, then every later row in revision 1.

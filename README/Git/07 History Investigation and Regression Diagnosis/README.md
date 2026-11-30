@@ -60,4 +60,12 @@ already recorded history.
 2. **Explain the mechanism and the intervention separately from correlation:** Connect a narrow correction to the failed rule and contrasting cases.
 3. **State the affected range and preserve unanswered questions:** Distinguish tested source points from published artifacts and untested supported variants.
 
+## 4. Investigation assessment
+
+### [4.1. Find and explain a seeded regression](<sections/4. Investigation assessment/4.1. Find and explain a seeded regression.md>)
+
+1. **Plan an investigation from a supplied contract and preservation constraints:** Define stable cases and historical-layout support before searching.
+2. **Execute the search and verify a narrow correction in an isolated checkout:** Find the exact status-matching boundary and preserve all unfinished primary inputs.
+3. **Explain the result and evaluate an interview answer:** Supply reproducible evidence, mechanism, correction and scoped uncertainty beyond command trivia.
+
 [← Back to Git and GitHub](<../README.md>)
