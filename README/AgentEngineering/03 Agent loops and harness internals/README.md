@@ -30,4 +30,10 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Forward cancellation to real work** — Prove that a stopped run interrupts a signal-aware local operation.
 3. **Retry only eligible reads within the budget** — Reject exhausted and permanent failures without starting avoidable attempts.
 
+### [2.2. Budget accounting and deterministic replay](<sections/2. Runtime controls/2.2. Budget accounting and deterministic replay.md>)
+
+1. **Account in distinct budget units** — Distinguish estimated reservations from reported usage and count tool calls separately.
+2. **Admit and settle each step** — Test token, spending and tool-call limits without contacting a model.
+3. **Replay a decision from recorded inputs** — Demonstrate the same admission decision while keeping external effects out of replay.
+
 [← Back to track](<../README.md>)
