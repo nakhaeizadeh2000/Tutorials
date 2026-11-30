@@ -1737,3 +1737,29 @@ Entries below record actual checks immediately after each unit, before advancing
   deployment claims appropriately. No live review, deployment or credential
   incident response executed. Per-unit prior labs remain the execution evidence.
 - Remaining: 98 units beginning G06-1.1, then every later row in revision 1.
+
+#### G06-1.1 — Rebase selected changes onto a new base
+
+- Done: Began domain 06 with retained-original replay/conflict evidence and
+  independent equivalent/newly-empty/intentional-empty policy comparisons.
+- Research/decisions: Before section 1 searched full README rebase/empty/fork-point
+  coverage; read complete integration/review vocabulary owner again. Read current
+  https://git-scm.com/docs/git-rebase DESCRIPTION, merge-side roles, empty policy,
+  equivalent-patch/reapply and backend differences. Read actual basic/onto passages
+  of https://git-scm.com/book/en/v2/Git-Branching-Rebasing for graph teaching;
+  reject universal equal-tree/cleaner-history claims and historical temporary-patch
+  implementation shortcuts. Current primary semantics and merge-backend 2.56.1
+  execution settle behavior. Reuse JavaScript promise-chaining calibration for
+  failure/resumption and holes/undefined for superficially equal states.
+- Files touched: New G06-1.1 leaf/domain 06 README; Git README; active LOG.
+- Links fixed / added: Existing-content-only track/domain/leaf chain, exact
+  vocabulary/interruption/rescue/lease/semantic owners, source citations/returns.
+- Verification: Both complete fences passed on Git 2.56.1/Bash 5.3.9. Conflict
+  stages matched baseline/main/topic, resolved replay produced two new IDs over
+  unchanged main while retained original/base stayed readable; final text/contact
+  and clean state matched. Empty fixtures skipped equivalent first patch;
+  drop/stop-skip retained one record, keep two, reapply/keep three, all with equal
+  final trees and preserved original ref. Inspected actual expected conflict,
+  skip/drop and empty-stop diagnostics. All links, required numbered sections
+  and diff checks passed. No rewritten publication, full suite or scale timing.
+- Remaining: 97 units beginning G06-1.2, then every later row in revision 1.

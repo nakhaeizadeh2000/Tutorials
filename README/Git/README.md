@@ -20,5 +20,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 3 | [Branches merges conflicts and worktrees](<03 Branches Merges Conflicts and Worktrees/README.md>) — complete |
 | 4 | [Undo recovery and interrupted work](<04 Undo Recovery and Interrupted Work/README.md>) — complete |
 | 5 | [Remotes authentication and distributed collaboration](<05 Remotes Authentication and Distributed Collaboration/README.md>) — complete |
+| 6 | [History editing and patch workflows](<06 History Editing and Patch Workflows/README.md>) — in progress |
 
 [← Back to Tutorials](<../../README.md>)
