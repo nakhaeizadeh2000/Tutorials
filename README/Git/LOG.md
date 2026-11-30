@@ -849,3 +849,26 @@ Entries below record actual checks immediately after each unit, before advancing
   matched the explanations. Relative links and numbered required sections passed;
   `git diff --check` passed. No deletion/history rewrite occurred outside fixtures.
 - Remaining: 134 units beginning G02-1.2, then every later row in revision 1.
+
+#### G02-1.2 — Ignore rules and troubleshooting
+
+- Done: Wrote shared/local/user exclusion choices, a parent-directory negation
+  failure and repair, origin diagnostics and explicit tracked-to-ignored selection.
+- Research/decisions: Refined current https://git-scm.com/docs/gitignore and
+  https://git-scm.com/docs/git-check-ignore for precedence, parent pruning,
+  verbose output and no-index semantics. The prior NUS source contributes
+  snapshot-selection pedagogy only; its inspected page did not expose an ignore
+  section, so the lesson explicitly sources exclusion rules to primary references.
+  Current Git 2.56.1 queries corroborate the fixture. Comparable JavaScript holes
+  versus undefined emphasizes different underlying states with similar surface
+  appearances; lifecycle and configuration mechanics are linked to their owners.
+- Files touched: New G02-1.2 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Domain entry, existing lifecycle/configuration owners,
+  primary diagnostic references and return navigation.
+- Verification: Executed the complete fence on 2.56.1/Bash 5.3.9. Verbose query
+  reported the project/local/user file origins, parent build exclusion, working
+  root exception and repaired child exception; index retained tracked.log despite
+  the rule. --no-index showed its policy, cached removal preserved its text and
+  final status matched three additions plus staged deletion. All relative links
+  and required-section order/numbering passed; `git diff --check` passed.
+- Remaining: 133 units beginning G02-2.1, then every later row in revision 1.
