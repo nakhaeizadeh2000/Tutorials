@@ -40,4 +40,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Reuse a recorded resolution while retaining a review step:** Distinguish rerere's working result from an explicitly selected resolution.
 3. **Distinguish a whole strategy from a conflicting-hunk preference:** Verify the different resulting trees of -s ours and -X ours.
 
+## 3. Concurrent checkouts
+
+### [3.1. Worktree lifecycle and shared state](<sections/3. Concurrent checkouts/3.1. Worktree lifecycle and shared state.md>)
+
+1. **Create separate working files and indexes around shared history:** Verify independent prepared/working contents and immediately visible local commits.
+2. **Respect branch ownership and preserve unfinished contents:** Observe same-branch and dirty-removal refusals.
+3. **Move and remove checkouts without confusing their retained records:** Exercise locking, supported relocation and cleanup while retaining the topic branch.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -1163,3 +1163,29 @@ Entries below record actual checks immediately after each unit, before advancing
   links, required headings and diff checks passed. Local contract test only;
   no HTTP service, distributed integration or performance benchmark claimed.
 - Remaining: 121 units beginning G03-3.1, then every later row in revision 1.
+
+#### G03-3.1 — Worktree lifecycle and shared state
+
+- Done: Wrote separate checkout/index evidence, shared commit visibility,
+  refusal cases, lock/unlock/move/remove and truthful retained-branch cleanup.
+- Research/decisions: Before section 3 searched full README worktree coverage;
+  existing reference/init/selection owners remain canonical. Read current
+  git-worktree lifecycle, shared/per-worktree state, config/link-policy passages.
+  Read opening motivation/state examples from Daniel Meier's original
+  https://dme86.github.io/2026/07/03/Why-Git-Worktrees-Are-Awesome-for-Parallel-Development/
+  for stable task directories, not as a whole-article review or command authority.
+  Manual and 2.56.1 run corroborate selected teaching. JavaScript holes/undefined
+  calibration supports querying two distinct state locations instead of inferring
+  them from one shared reference. Physical metadata stays in domain 12.
+- Files touched: New G03-3.1 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Actual section/entry, branch/detached/init/selection owners,
+  current primary/original practitioner references and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Topic had MM and
+  different staged/working text while main stayed baseline/clean. Duplicate-main
+  checkout and dirty removal refused; file-preservation assertion passed. Topic
+  commit became immediately readable without moving main. Lock reason appeared,
+  move refused, unlock/move/clean remove succeeded; topic recorded contents
+  remained readable and prune preview was empty. Expected stderr inspected.
+  All relative links, numbered sections and diff checks passed. Relative-linking,
+  submodule and external build/service isolation variants are guidance only here.
+- Remaining: 120 units beginning G03-3.2, then every later row in revision 1.
