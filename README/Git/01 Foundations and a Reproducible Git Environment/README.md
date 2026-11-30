@@ -46,4 +46,10 @@ or hosting account is required. This domain is in progress.
 2. **Record a correction as a new step in history:** Trace edit, diff, staging and commit through two related snapshots.
 3. **Verify the result and report its actual scope:** Read recorded contents and history without claiming unperformed sharing or delivery.
 
+### [3.2. Explain and reproduce a local change](<sections/3. First complete workflow/3.2. Explain and reproduce a local change.md>)
+
+1. **Predict the failure and the intended recorded contents:** Define acceptance criteria before running a staged-then-edited assessment.
+2. **Diagnose setup failures at the right boundary:** Recover from missing identity and an unavailable editor while preserving staged work.
+3. **Preserve the requested change and explain the remaining experiment:** Record the agreed version and report the distinct uncommitted contents accurately.
+
 [← Back to Git and GitHub](<../README.md>)

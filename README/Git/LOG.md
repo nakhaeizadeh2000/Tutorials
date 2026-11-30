@@ -773,3 +773,28 @@ Entries below record actual checks immediately after each unit, before advancing
   transition. Navigation and numbered required-section checks passed;
   `git diff --check` passed. No hosting, delivery or application test claimed.
 - Remaining: 137 units beginning G01-3.2, then every later row in revision 1.
+
+#### G01-3.2 — Explain and reproduce a local change
+
+- Done: Wrote a practical assessment with declared acceptance criteria, missing
+  identity/editor failures, preserved staged work and an uncommitted experiment.
+- Research/decisions: Section-3 source map carries forward. Checked current
+  git-config user.useConfigOnly and identity override semantics; git-commit
+  message/editor behavior corroborates the observed failure and -m repair.
+  Read https://jvns.ca/blog/2024/04/10/notes-on-git-error-messages/ for original
+  diagnosis pedagogy. Its observations motivate questions; actual target-binary
+  output establishes this lab's diagnostics. Comparable JavaScript promise
+  chaining traces failure boundaries; holes/undefined supports prediction and
+  one-condition variation. The full three-state explanation remains linked.
+- Files touched: New G01-3.2 leaf, domain 01 README and this active LOG.
+- Links fixed / added: Assessment domain entry and precise existing local
+  workflow/editor/configuration/vocabulary owners plus return navigation.
+- Verification: Executed the complete Bash fence on Git 2.56.1/Bash 5.3.9.
+  Observed identity refusal, deliberately missing editor refusal, successful
+  explicit-message retry, MM status, 10:00→11:00 working diff, staged/recorded
+  10:00 contents, working 11:00 contents and final unstaged modification.
+  Reviewed every acceptance criterion and explained variation against those
+  results. Navigation and required-section numbering/order passed;
+  `git diff --check` passed. Missing editor is an intentional failure, not an
+  unverified GUI integration; a usable editor was separately exercised in 1.2.
+- Remaining: 136 units beginning G01-4.1, then every later row in revision 1.
