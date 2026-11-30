@@ -1324,3 +1324,28 @@ Entries below record actual checks immediately after each unit, before advancing
   checks passed. Actual loss was intentional dummy fixture content only; no
   external refs or shared history changed.
 - Remaining: 114 units beginning G04-2.2, then every later row in revision 1.
+
+#### G04-2.2 — Revert commits and merge results
+
+- Done: Wrote inspected ordinary compensation, merge-mainline choice and continued
+  topic versus deliberate feature reintroduction with recorded assertions.
+- Research/decisions: Section-2 DRY and restore/reset/parent owners carry forward.
+  Refined current git-revert mainline/no-commit semantics. Read original first-party
+  Torvalds/Hamano faulty-merge reasoning (2008, in Git v2.56.1 documentation),
+  https://raw.githubusercontent.com/git/git/v2.56.1/Documentation/howto/revert-a-faulty-merge.adoc,
+  through continued versus rebuilt-topic discussion; do not claim every revert
+  should be reverted blindly. Actual 2.56.1 fixtures corroborate retained ancestry
+  and later-delta behavior. JavaScript promise-chaining calibration transfers
+  tracing a compensating operation and its subsequent consequences.
+- Files touched: New G04-2.2 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Domain entry, exact reset/merge-parent/semantic owners,
+  current primary/original first-party citations and return navigation.
+- Verification: Both full fences passed on Git 2.56.1/Bash 5.3.9. Prepared inverse
+  retained HEAD until explicit commit, restored 100 while preserving later note
+  and original 120 record. Merge revert relative to verified parent 1 removed
+  original feature content but kept main file; same-tip merge did nothing. Later
+  topic merge added only later.txt; alternate branch reverted the compensation
+  and retained original+later feature content. Graph/assertions/status matched;
+  all links, required headings and diff checks passed. No service/data rollback
+  or live collaboration action implied.
+- Remaining: 113 units beginning G04-3.1, then every later row in revision 1.

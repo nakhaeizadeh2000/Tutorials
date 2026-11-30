@@ -27,4 +27,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Predict all destinations instead of treating reset modes as synonyms:** Compare observed soft, mixed and hard state tables.
 3. **Preserve a recovery reference and account for unrecorded limits:** Inspect ORIG_HEAD, a retained branch and an untracked obstruction overwritten by hard reset.
 
+### [2.2. Revert commits and merge results](<sections/2. Recorded-history corrections/2.2. Revert commits and merge results.md>)
+
+1. **Compensate for one change while retaining subsequent work:** Inspect a prepared inverse and record a new correction.
+2. **Choose a merge's mainline from inspected parent relationships:** Revert relative to the intended baseline while preserving integration ancestry.
+3. **Explain why a later merge does not automatically restore reverted work:** Reproduce later-delta behavior and a deliberately chosen reintroduction.
+
 [← Back to Git and GitHub](<../README.md>)
