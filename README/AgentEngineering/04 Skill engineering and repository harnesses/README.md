@@ -36,4 +36,10 @@ Turn a recurring documentation review into a versioned skill with a deterministi
 2. **Check the report in ordinary code** — Run a local verifier on valid, malformed and empty results.
 3. **Use hooks and CI at their actual boundaries** — Place lifecycle feedback and merge requirements where they can be independently verified.
 
+### [2.3. Skill evaluation and upgrades](<sections/2. Repository operations/2.3. Skill evaluation and upgrades.md>)
+
+1. **Define trigger and outcome checks** — Choose positive, adjacent and dependency-failure cases for the same skill.
+2. **Score recorded runs independently** — Report selection errors separately from missing process and artifact evidence.
+3. **Protect the interface across upgrades** — Compare revisions on preserved cases before changing the description, script or result format.
+
 [← Back to track](<../README.md>)
