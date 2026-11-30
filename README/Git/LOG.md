@@ -2083,3 +2083,34 @@ Entries below record actual checks immediately after each unit, before advancing
   All links, required headings and diff checks passed. No live file-history UI,
   exhaustive rename cases or traversal-performance result claimed.
 - Remaining: 86 units beginning G07-2.1, then every later row in revision 1.
+
+#### G07-2.1 — Search history with grep pickaxe and blame
+
+- Done: Wrote snapshot/message/patch search comparison and executable occurrence-
+  count versus changed-line fixture, formatting attribution, explicit/configured
+  ignore-list behavior and line-range patch tracing without fault attribution.
+- Research/decisions: Before section 2 searched topic-specific pickaxe/blame/
+  formatting questions and prior repo coverage. Read current git-log grep/S/G and
+  git-blame description/ignore/porcelain/line controls; Pro Git Searching's actual
+  grep/history-search/line-log passages. Sources: https://git-scm.com/docs/git-log,
+  https://git-scm.com/docs/git-blame,
+  https://git-scm.com/book/en/v2/Git-Tools-Searching. Read Tekin Suleyman's original
+  2020-09-17 formatting-history explanation,
+  https://tekin.co.uk/2020/09/ignore-linting-and-formatting-commits-when-running-git-blame,
+  for shared-list/local-setting motivation. Current primary rules plus 2.56.1
+  execution corroborate it; no unreleased automatic-list or hosted-UI assumption.
+  Reuse JavaScript holes/undefined calibration for distinct query subjects with
+  similar surface syntax and concrete observable membership. Source/date metadata
+  is not authenticated identity or responsibility for a defect.
+- Files touched: New G07-2.1 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual section/entry, exact ancestry/path/metadata/semantic
+  owners, primary/educational/original citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Executed baseline100
+  and later120 function; snapshot/message searches matched. Generic S found only
+  introduction; specific120 S found behavior change; G included behavior/formatter.
+  Ordinary line attribution named formatting even after list creation; whitespace,
+  explicit ignore file and configured ignore file attributed exact behavior ID.
+  Inspected actual show and line-log patches; formatter record remained readable,
+  runtime stayed120 and final state clean. All links, required headings and diff
+  checks passed. No root-cause/defect/person-fault or performance claim inferred.
+- Remaining: 85 units beginning G07-2.2, then every later row in revision 1.

@@ -26,4 +26,12 @@ already recorded history.
 2. **Recognize path-history simplification at a merge:** Expose an omitted ancestor through full-history and the integrating merge through show-pulls.
 3. **Choose a broader view without mistaking it for raw parent evidence:** Record query settings and verify relationships outside a filtered display.
 
+## 2. Locating a cause
+
+### [2.1. Search history with grep pickaxe and blame](<sections/2. Locating a cause/2.1. Search history with grep pickaxe and blame.md>)
+
+1. **Choose snapshot text, message text or patch history as the search subject:** Select the tool from the question rather than similar names.
+2. **Observe occurrence-count searches and changed-line searches separately:** Locate a changed value while explaining generic S and G differences.
+3. **Use annotation to recover context without assigning fault:** Compare formatting attribution, ignored revisions and line history with unchanged runtime behavior.
+
 [← Back to Git and GitHub](<../README.md>)
