@@ -45,4 +45,12 @@ This domain is in progress; only implemented lessons are listed.
 2. **Observe why background fetch changes an implicit lease:** Compare a retained explicit expectation with a newly learned tracking tip and preserve the collaborator's intended change.
 3. **Use lease safeguards within their actual limits:** Reproduce implicit-lease omission and includes-check refusal while distinguishing equality, incorporation and reviewed intent.
 
+## 3. Access and diagnosis
+
+### [3.1. HTTPS SSH credential helpers and identity](<sections/3. Access and diagnosis/3.1. HTTPS SSH credential helpers and identity.md>)
+
+1. **Distinguish attribution, service identity and repository permission:** Trace commit metadata, verified endpoint, selected account and operation authority independently.
+2. **Inspect HTTPS helper selection without exposing actual credentials:** Observe dummy helper context and path selection without contacting a host.
+3. **Verify SSH key selection and host trust as separate checks:** Derive a temporary public key and inspect an offline profile without granting server trust.
+
 [← Back to Git and GitHub](<../README.md>)

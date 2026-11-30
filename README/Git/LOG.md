@@ -1627,3 +1627,37 @@ Entries below record actual checks immediately after each unit, before advancing
   includes and missing-path diagnostics inspected. All assertions, links,
   required sections and diff checks passed. No live remote or global alias used.
 - Remaining: 102 units beginning G05-3.1, then every later row in revision 1.
+
+#### G05-3.1 — HTTPS SSH credential helpers and identity
+
+- Done: Wrote endpoint/account/attribution/permission diagnosis, dummy helper
+  context inspection and offline temporary-key/profile verification. Kept general
+  identity/crypto/TLS definitions in their existing vocabulary owners.
+- Research/decisions: Before section 3 searched full README access/helper/key
+  coverage; read complete identity/AuthN-AuthZ, principal/token, key/trust and TLS
+  leaves (reread truncated middle files fully). Read actual gitcredentials request,
+  helper-chain/reset, storage and useHttpPath passages, plus Pro Git Credential
+  Storage's initial storage comparison. Reject its older every-connection/password
+  lifetime generalizations. Sources: https://git-scm.com/docs/gitcredentials and
+  https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage. Read OpenSSH config
+  Hostname/IdentityFile/IdentitiesOnly/StrictHostKeyChecking at
+  https://man.openbsd.org/ssh_config and installed 10.2p1 ssh -G/-T and keygen -y/-l
+  man passages. Reuse JavaScript engines/runtimes/hosts calibration for layer
+  attribution and holes/undefined for context variation.
+- Limitations: GitHub testing-SSH page and its article API timed out (12 seconds
+  each); neither was freshly read or used to assert service-specific exit codes,
+  account policy or live access. Instructions deliberately refer host-specific
+  setup to that host's supported flow; offline checks do not imply authentication.
+- Files touched: New G05-3.1 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual section/entry, precise config/remote/identity/token/
+  key/TLS owners, primary/teaching citations and return navigation.
+- Verification: First full run passed helper checks but failed key comparison:
+  installed ssh-keygen -y retains the public comment. Inspected actual output and
+  corrected read to separate that field. Corrected two-fence run passed on Git
+  2.56.1/Bash 5.3.9/OpenSSH_10.2p1. Helper request omitted then included path;
+  attribution stayed fixed. Derived public fields matched, fingerprint printed,
+  effective host/user/key/identities-only/strict checks matched and no known-hosts
+  file created. Nonterminal allocation notice during -G was harmless; no network
+  operation occurred. All links, required headings and diff checks passed. No
+  real helper/keychain/token, account registration or hosted permission verified.
+- Remaining: 101 units beginning G05-3.2, then every later row in revision 1.
