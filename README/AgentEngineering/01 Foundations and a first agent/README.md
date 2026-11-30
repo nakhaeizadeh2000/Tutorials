@@ -36,4 +36,12 @@ Trace a small support assistant from a user request to a result you can verify. 
 2. **Reproduce failure with a small trace** — Inject distinct failures and assert which tool calls and observations actually occurred.
 3. **Choose a recovery action from the evidence** — Decide when to clarify, retry a read or reject the answer.
 
+## 3. Overlaps to avoid
+
+### [3.1. Foundations boundaries](<sections/3. Overlaps to avoid/3.1. Foundations boundaries.md>)
+
+1. **Route questions to the right owner** — Find the existing vocabulary, TypeScript, repository and service-contract lessons.
+2. **Write a handoff for a stuck run** — Name the boundary and the next observation before changing code or configuration.
+3. **Explain what the first domain establishes** — Distinguish a verified fixture from a live provider or service check.
+
 [← Back to track](<../README.md>)
