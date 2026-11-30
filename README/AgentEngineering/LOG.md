@@ -2,13 +2,240 @@
 
 ## [2026-12-01 00:06] Session 1 — Propose the Agent and Harness Engineering track
 
-- Status: IN PROGRESS
+- Status: PARTIAL
 - Context read: Complete root PROMPT.md, AGENTS.md, README.md, .tutorial/WORKFLOW.md, .tutorial/QUALITY.md and the Codex tutorial skill. Calibrated against the JavaScript track and Fundamentals indexes and the Engines, Sparse Arrays and Promise Chaining lessons. Checked relevant IT Vocabulary coverage and searched published tracks for overlap. The new track, its index, log and domain files were absent.
-- Plan: Phase: PROPOSAL. Research and record the full ordered curriculum for ChatGPT/Codex use, harness and skill development, bounded adaptive multi-agent orchestration, cross-provider interoperability, production operation and a capstone. Present revision 1 for approval.
+- Plan: Phase: PROPOSAL. The complete ordered curriculum, dependencies, assessment and source map follow in revision 1.
 - Approval: pending; curriculum revision 1.
-- Done: Established the new track scope and reviewed repository context.
-- Decisions: Proposed track title is Agent and Harness Engineering with directory AgentEngineering. TypeScript/Node.js is the primary implementation vehicle. The proposal will specify provider and platform boundaries.
+- Done: Calibrated against the JavaScript benchmark, investigated overlaps and prerequisites, reviewed primary sources and engineering case studies, and saved the full proposal. No teaching units are complete.
+- Decisions: Proposed title and directory are Agent and Harness Engineering and AgentEngineering. ChatGPT Work and Codex are the primary user surfaces. Node.js and TypeScript are the implementation baseline. The production integration uses the NestJS Fastify adapter. See revision 1 for the platform capabilities and limitations.
 - Files touched: README/AgentEngineering/LOG.md.
 - Links fixed / added: None.
-- Verification: Verified the Git root and absence of README/AgentEngineering before opening the log. Working tree and staging were clean before the log write.
-- Next steps: Record the full curriculum and close the proposal as a pending approval checkpoint.
+- Verification: Verified the Git root and absence of README/AgentEngineering before opening the log. Working tree and staging were clean before the log write, and the opening commit is be712309. Checked the order of 12 domains and 83 leaf outcomes, one Overlaps to avoid section per domain, five existing prerequisite paths, and the absence of a published track index. Mapped the requested capabilities to lessons and assessment. Runnable labs are future work.
+- Next steps: Await user approval of curriculum revision 1. After approval, open an execution session, register the live track index, and proceed in the order below with the shared verification and unit-commit loop.
+
+## Curriculum revision 1
+
+### Audience, placement and outcome
+
+An English-language track for software developers who want to configure agents in ChatGPT and Codex, write their own harness, and operate auditable agent systems. The harness is the code and environment around a model that manage tools, context, state, limits, and execution. Learners start by tracing a single run, then build repeatable workflows, add selective delegation, and defend architectural decisions with evidence.
+
+Place the entry after Production Toolchain and before Mentor Capstone in the recommended root order. Domains 01–04 can be studied early with JavaScript, basic TypeScript, Git and shell literacy. The service and operations labs introduce the prerequisites they use and build on earlier backend, storage, testing, system design, deployment and observability knowledge. Preserve the existing order from API Synthesis to Enterprise App. The existing Git curriculum is a separate track.
+
+### Implementation baseline and boundaries
+
+- On 2026-12-01, official releases identify Node.js 24 and 26 as LTS and TypeScript 7.0.2 as a stable release. Use Node.js 24 LTS as the primary runtime because this workspace already has 24.22.3. Recheck compatibility on Node.js 26 LTS, and pin exact tested versions and lockfiles per runnable example. The exact SDK and model revisions are recorded when the relevant labs are implemented.
+- ChatGPT Work is the conversational entry point. Codex is the repository workspace and coding-agent surface. Teach native skills and subagents where supported and document the plan, client, workspace and permission requirements. A hosted chat, a local Codex session and an independently operated service have different tools, state and identities.
+- Use a small TypeScript harness with the OpenAI Responses API before introducing the OpenAI Agents SDK for JavaScript/TypeScript. Use GPT-6.2 Sol as the initial OpenAI reference model where available and gate live runs on configured access. Then connect a ChatGPT plugin with an MCP tool to a controlled backend where needed. External model selection, budget enforcement and long-running state are owned by that backend. ChatGPT supports the interaction through the tool surface available to the workspace. Its native model picker is a separate control.
+- The main cross-provider build uses OpenAI plus Google Gemini and teaches a Claude adapter for contrasting behavior. Compare Google ADK and Microsoft Agent Framework/Foundry and make the interop lab runnable against a representative compatible remote agent. Record supported capabilities on adapter tests instead of assuming providers have identical tool, schema, streaming or cancellation semantics. Simulated providers support repeatable local tests with no paid credentials. Live provider and hosted platform labs list prerequisites and are verified separately.
+- Pin the MCP 2026-07-28 revision from the current specification reference and teach explicit revision negotiation and access control. Use the A2A 1.0 specification family for the remote-agent lab subject to library compatibility. Check the release status of each integration and teach supported surfaces in the main lab. Label any preview in a bounded comparison and preserve a stable path to the outcome.
+- Use a minimal CLI first and a NestJS service with the Fastify adapter for the deployed project. Use typed contracts, deterministic fixtures and a durable store. Compare the implementation with Temporal, Google ADK and Microsoft Agent Framework at their relevant decision points. Model training and fine-tuning, application-wide backend fundamentals and full platform setup belong to their respective tracks or learning paths.
+- Canonical prerequisites already published include IT Vocabulary AI 4.1 on agents, workflows and MCP and 4.2 on evals and trust boundaries, JavaScript Async 13.5.2 on concurrency, TypeScript Async 18.2.2 on cancellation, and IT Vocabulary APIs 07.5.1 on idempotency. Reference their existing pages when implementing lessons. Framework and infrastructure prerequisites with planned tracks use an in-lesson brief prerequisite until a published target exists.
+
+### 01 Foundations and a first agent — Junior
+
+Distinguish the model from the environment and make the first observable run.
+
+1. **Control and responsibilities**
+   - 1.1 Model, workflow, agent and harness — trace which component proposes, validates, executes and verifies a tool action.
+   - 1.2 Choosing a workflow or agent — identify what can be fixed in code and define a task's success and constraints.
+2. **First execution**
+   - 2.1 ChatGPT Work, Codex and API setup — run the same read-only task on the applicable surfaces, verify identity and distinguish chat access from API credentials and usage.
+   - 2.2 First TypeScript agent with one tool — run a fixture-backed tool and assert the resulting artifact and trace.
+   - 2.3 Diagnose the first failed run — distinguish unsupported output, denied action and a tool failure using observable results.
+3. **Overlaps to avoid**
+   - 3.1 Foundations boundaries — locate the owners of model vocabulary, TypeScript, Git and service design.
+
+### 02 Context and tools — Junior to Mid
+
+Control what the model sees and give tools contracts that code can verify.
+
+1. **Instructions and context**
+   - 1.1 Instruction scope and precedence — compare system, application, repository and task instructions on a reproducible case.
+   - 1.2 Context budgets and source selection — construct a relevant context from large inputs and measure what is loaded.
+   - 1.3 Retrieval, citations and memory — build a source-backed answer with stale and missing evidence cases and a deletable memory store.
+2. **Tools and structured results**
+   - 2.1 Tool and output schemas — implement argument validation, typed results and semantic checks.
+   - 2.2 Tool state and authority — separate reads, proposals and mutations and demonstrate a stopped write with a legitimate alternative.
+   - 2.3 Context compaction and provenance — retain source references and hard constraints across a simulated long run.
+3. **Overlaps to avoid**
+   - 3.1 Context and tool boundaries — route retrieval vocabulary, JSON contracts and authorization to their owners.
+
+### 03 Agent loops and harness internals — Mid
+
+Implement the core runtime in TypeScript before using framework abstractions.
+
+1. **The execution loop**
+   - 1.1 Observe, decide, act and stop — implement typed transitions and distinguish a finish signal from successful completion.
+   - 1.2 Streaming, tool result mapping and output validation — correlate calls, reconstruct results, and handle interruption and malformed output.
+   - 1.3 Planning, verification and repair loops — cap turns and repair attempts and use a real verifier to determine completion.
+2. **Runtime controls**
+   - 2.1 Deadlines, retries and cancellation — propagate one deadline, bound retries, and demonstrate that a cancelled branch stops consuming work.
+   - 2.2 Budget accounting and deterministic replay — enforce cost, token and tool-call limits and replay recorded decisions with fixture responses.
+   - 2.3 Small-harness design review — compare a fixed pipeline, a single dynamic loop and SDK orchestration on the same task.
+3. **Overlaps to avoid**
+   - 3.1 Runtime boundaries — reuse JavaScript async, TypeScript cancellation and idempotency owners.
+
+### 04 Skill engineering and repository harnesses — Mid
+
+Make agent capabilities discoverable, repeatable, testable and maintainable.
+
+1. **Skill design**
+   - 1.1 Skill versus prompt, hook, tool and agent — choose the smallest suitable mechanism and define its ownership.
+   - 1.2 SKILL.md, metadata and progressive disclosure — write a skill with targeted trigger text, references and optional scripts.
+   - 1.3 Skill invocation and distribution — verify installation and routing, test tool dependencies and document ChatGPT/Codex portability.
+2. **Repository operations**
+   - 2.1 AGENTS.md as a repository map — define local instructions, documented architecture and discoverable verification commands.
+   - 2.2 Headless Codex, hooks and CI checks — make a guarded test or review workflow repeatable and verify its status and artifact.
+   - 2.3 Skill evaluation and upgrades — measure trigger precision, regressions, script failures and backward compatibility.
+3. **Overlaps to avoid**
+   - 3.1 Skill and repository boundaries — distinguish portable skill content, host policy and project-specific automation.
+
+### 05 Multi-agent patterns and team coordination — Mid to Senior
+
+Introduce explicit delegation and show how it changes control, context and cost.
+
+1. **Roles and orchestration patterns**
+   - 1.1 Agent, subagent, agent-as-tool and handoff — compare ownership and context transfers in the native and SDK versions.
+   - 1.2 Sequential, concurrent and supervisor patterns — implement a parallel fan-out and join with a partial-result policy.
+   - 1.3 Role and artifact contracts — give planner, researcher, implementer and reviewer distinct inputs, permissions and verifiable outputs.
+2. **Collaborative workflows**
+   - 2.1 Independent review and synthesis — collect evidence before sharing peer conclusions and preserve disagreement in the final report.
+   - 2.2 Repository isolation and integration — demonstrate read-only parallel review, bounded write ownership and integration checks in a disposable repo.
+   - 2.3 Single-agent versus multi-agent comparison — measure quality, cost and elapsed time on the same fixtures and justify the simplest topology.
+3. **Overlaps to avoid**
+   - 3.1 Team orchestration boundaries — retain loop control in Domain 03, dynamic allocation in Domain 06 and Git mechanics in their owner.
+
+### 06 Adaptive delegation and scheduling — Senior to Master
+
+Allocate workers by task value and enforce the decision with code.
+
+1. **Allocation policies**
+   - 1.1 Capability registry and task decomposition — attach a capability, deadline, data scope and evidence requirement to each job.
+   - 1.2 Dynamic spawn and scale-down — add a specialist when independent work is valuable, reuse an idle worker when useful, and cancel surplus branches when the acceptance criteria are met.
+   - 1.3 Concurrency, depth, time and spend caps — enforce limits with parent and child budgets across nested runs and reject new work on exhaustion.
+2. **Scheduler under pressure**
+   - 2.1 Priority, fairness and backpressure — implement queue admission and per-tenant limits and diagnose starvation.
+   - 2.2 Partial progress, deduplication and cancellation — handle duplicate jobs, deadline expiry, failed joins and late results.
+   - 2.3 Compare fixed, dynamic and single-agent runs — tune the policy using task difficulty, quality gains, latency and cost per successful task.
+3. **Overlaps to avoid**
+   - 3.1 Scheduling boundaries — reserve model selection for Domain 07 and durable recovery for Domain 10.
+
+### 07 Multi-model routing and interoperability — Senior to Master
+
+Select providers per role and distinguish a model adapter from a remote agent.
+
+1. **Selecting and swapping models**
+   - 1.1 Capability and policy matrix — express tool, schema, context, data-residency and price constraints in runnable selection rules.
+   - 1.2 OpenAI, Gemini and Claude adapters — normalize the shared contract and expose provider-specific behavior with feature checks and a live smoke test where credentials are available.
+   - 1.3 Escalation, fallback and failover — route a harder task to a stronger model, classify provider failure, and avoid sending restricted data or replaying writes on fallback.
+2. **Tool and agent interoperability**
+   - 2.1 MCP client and server — build a typed tool integration, exercise capability negotiation and validate the user's tool identity.
+   - 2.2 A2A remote-agent tasks — exchange agent capability information, track task status, and verify artifact ownership, cancellation and authorization.
+   - 2.3 Google ADK and Microsoft Agent Framework/Foundry — map the capstone's roles and state to both approaches and connect a representative remote-agent implementation through its supported interface.
+3. **Overlaps to avoid**
+   - 3.1 Provider and protocol boundaries — keep task routing, service ownership and transport semantics separately testable.
+
+### 08 The Think Tank skill and service — Master
+
+Build the requested end-to-end multi-agent think tank in two runnable forms.
+
+1. **ChatGPT and Codex experience**
+   - 1.1 Think Tank SKILL.md — route a substantial question through scoped research, critique and synthesis and handle small questions directly.
+   - 1.2 Native team execution — run specialist subagents where the surface supports them and produce a cited decision memo with alternatives, dissent and open questions.
+   - 1.3 Test when the skill should activate — exercise ambiguous prompts, unavailable delegation and two conflicting sources.
+2. **Multi-provider version**
+   - 2.1 ChatGPT front end and MCP tool bridge — send a bounded request to an OpenAI-centered coordinator behind a NestJS Fastify service and return inspectable artifacts.
+   - 2.2 Per-role models and adaptive membership — compare a GPT-led run with specialist Gemini or Claude runs and add or remove a reviewer when the evidence and budget justify it.
+   - 2.3 Evidence arbitration and a review handoff — require reproducible citations, preserve unresolved disagreements and pause for approval at a consequential action.
+3. **Overlaps to avoid**
+   - 3.1 Think Tank boundaries — reuse skills, routing and controls and link to where each mechanism was first built.
+
+### 09 Trust, permissions and enterprise governance — Senior to Expert
+
+Constrain authority regardless of model output or delegated role.
+
+1. **Security controls**
+   - 1.1 Agent threat modeling — draw trust boundaries for users, agents, tools, retrieved content and suppliers.
+   - 1.2 Tool permissions and sandboxing — enforce least privilege, service identities, workspace isolation, egress rules and approval for side effects.
+   - 1.3 Untrusted instructions and verification — prove that unauthorized toy requests and invalid tool calls are rejected in fixture-based defensive tests.
+   - 1.4 Plugin and skill supply chain — pin provenance, review new capabilities and roll back a misconfigured skill or integration.
+2. **Governance in practice**
+   - 2.1 Tenant isolation, retention and residency — redact sensitive values, restrict model routing and test deletion and access boundaries.
+   - 2.2 Approval and audit trails — bind each approval to the proposed identity, parameters and scope and reconstruct what actually ran.
+3. **Overlaps to avoid**
+   - 3.1 Security boundaries — build on security vocabulary and production tooling without repeating general authentication or compliance.
+
+### 10 Durable execution and production reliability — Master to Expert
+
+Keep the system bounded and recoverable across failures, deployments and long runs.
+
+1. **State and recovery**
+   - 1.1 Durable run state and checkpoint/resume — restart a worker mid-run and reconstruct progress and decisions from persisted state.
+   - 1.2 Idempotency, orchestration history and replay — compare local persisted state with a Temporal replay lab and reconcile a write with an unknown outcome.
+   - 1.3 Human-in-the-loop, events and cancellation — pause across sessions, correlate approvals, resume from an event and cancel downstream tasks.
+2. **Serving and operating**
+   - 2.1 Queues, workers and failure containment — compare a manual trigger, a scheduled run and a webhook, then bound retries and quarantine irrecoverable work.
+   - 2.2 Deployment, versioned runs and rollback — deploy a tenant-scoped service and verify recovery across a model, prompt or policy change.
+   - 2.3 Performance and capacity decisions — interpret latency percentiles, cache effects, rate limits and cost per completed task under load.
+3. **Overlaps to avoid**
+   - 3.1 Reliability boundaries — link distributed systems and deployment prerequisites and keep agent-specific evidence in this track.
+
+### 11 Agent evaluation and observability — Master to Expert
+
+Determine whether the whole system improved and where a failure originated.
+
+1. **Evaluation design**
+   - 1.1 Datasets, tasks and graders — build held-out fixtures with correct, ambiguous and failure cases and define success from environment state.
+   - 1.2 Rule-based, human and model grading — calibrate judgments and inspect bias, disagreement and leakage.
+   - 1.3 Repeated trials and fair comparisons — compare topologies, models and harnesses under the same budgets and report variance and scope.
+2. **Traces and release evidence**
+   - 2.1 Instrumentation and privacy — record step, worker and model spans plus quality, cost and latency metrics with OpenTelemetry-compatible traces and redaction.
+   - 2.2 Trace grading and failure attribution — identify whether model, router, tool, state, permission or grader caused a failing run.
+   - 2.3 Regression gates, shadow runs and canaries — evaluate a change before release, set stop criteria and show one failed rollout and its recovery.
+3. **Overlaps to avoid**
+   - 3.1 Evaluation boundaries — distinguish feature tests, benchmark results, product outcomes and production telemetry.
+
+### 12 Production capstone and technical leadership — Expert to Mentor
+
+Demonstrate the design and operational judgment expected in an advanced engineering portfolio.
+
+1. **Build and defend**
+   - 1.1 Requirements and architecture decision records — scope an internal technical decision assistant, document alternatives and specify latency, cost, quality and data-handling targets.
+   - 1.2 Deliver a recoverable multi-agent system — integrate the Think Tank skill, approved roles, model adapters, tool gateway, auditable state and deployment.
+   - 1.3 Comparative evaluation and failure drill — reproduce results against single-agent and fixed-team baselines and inject timeouts, worker loss, delayed results, spent budgets and failed approvals in controlled environments.
+2. **Teach and lead**
+   - 2.1 Operational design review — defend topology and cost choices, handle a live incident exercise and write a corrective plan backed by traces.
+   - 2.2 Mentoring exercise and portfolio walkthrough — give actionable review feedback on a weaker design, teach one trade-off and present an evidence-based technical interview narrative.
+   - 2.3 Adoption and ownership — plan a pilot, set escalation criteria, assign incident and evaluation owners, and document when to simplify or roll back.
+3. **Overlaps to avoid**
+   - 3.1 Capstone boundaries — show which prior lessons supply each mechanism and which generalized outcomes belong in Mentor Capstone.
+
+### Practical assessment
+
+Junior learners trace a read-only task and explain why a proposed tool call is distinct from an observed result. Mid-level learners implement a bounded loop, author a skill and prove a handled failure. Senior learners justify concurrency, authority and escalation choices with traces. Master learners ship the two Think Tank modes. Expert learners compare policies under equal budgets, reproduce a crash recovery and explain a failure using telemetry. Mentor learners conduct a design review and leave feedback another engineer can act on.
+
+The final portfolio includes a runnable fixture-mode project, evidence for live integrations where access permits, design records, model and provider policies, a redacted trace, measured comparison results, a runbook and a short design defense. Compare single agent, fixed team and adaptive team using the same acceptance rubric, data and stated ceilings. Report quality, time, cost per successful run, escalation behavior and recovery evidence. These artifacts let a reviewer evaluate engineering judgment on comparable evidence.
+
+### Research and evidence map
+
+Sources were consulted for the proposal on 2026-12-01. Pin versions and refine the source set for each lesson during execution.
+
+| Topics | Consulted source | Contribution and limit |
+|---|---|---|
+| 01–03 and 11 | [Stanford CS329Z](https://cs329z.stanford.edu/) and [roadmap.sh AI Engineer](https://roadmap.sh/ai-engineer) | Stanford's Fall 2026 syllabus supplies the sequence from components and hand-built loops to applied evaluation. Roadmap.sh provides a broader vocabulary and scope cross-check. Neither establishes platform behavior. |
+| 01, 03–04 and 10 | [OpenAI's harness engineering case study](https://openai.com/index/harness-engineering/) and [Anthropic's long-running-agent case study](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | First-hand examples of repository legibility, verifiers and state handoff. Their observations apply to the reported setups. |
+| 01 and 03–05, 08 | [OpenAI agent architectures](https://developers.openai.com/api/docs/guides/agents), [Codex and ChatGPT subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents), and [Agents SDK orchestration](https://openai.github.io/openai-agents-js/guides/multi-agent/) | Establish the runtime and delegation choices and the distinction between host-controlled and application-controlled execution. Confirm supported features on the actual client and SDK versions before use. |
+| 04 and 08 | [Build skills](https://learn.chatgpt.com/docs/build-skills), [Agent Skills specification](https://agentskills.io/specification), and [AGENTS.md instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) | Cross-check skill discovery and progressive disclosure against host-specific instruction and invocation behavior. |
+| 05–06 and 11 | [Anthropic's multi-agent research case study](https://www.anthropic.com/research/multi-agent-research-system) | First-hand fan-out, specialization and cost trade-offs. Use the design as a testable hypothesis and measure gains against the capstone's own baselines. |
+| 07–09 | [Google ADK](https://adk.dev/), [Google Cloud agent platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents), [Microsoft Agent Framework orchestration](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/), and [OpenAI Agents SDK provider integration](https://openai.github.io/openai-agents-js/extensions/ai-sdk/) | Establish representative provider and framework choices. Framework affordances and compatibility depend on the language and service version. |
+| 07–09 | [MCP 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), [MCP authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization), [A2A specification](https://a2a-protocol.org/latest/specification/), and [ChatGPT plugin quickstart](https://developers.openai.com/plugins/build/app-quickstart) | Establish tool and remote-agent protocols, authorization requirements and the ChatGPT integration surface. Check supported versions, account features and permissions in each lab. |
+| 09 | [OWASP MCP security guidance](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) | Map defensive controls to tool trust boundaries and test that fixture requests cannot bypass enforcement. |
+| 10–11 | [Temporal workflow definitions](https://docs.temporal.io/workflow-definition) and [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-agent-spans/) | Distinguish recorded workflow replay from nondeterministic model calls and trace the version and maturity of telemetry conventions. |
+| 11–12 | [Anthropic's agent evaluation practice](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) and [OpenAI trace grading](https://developers.openai.com/api/docs/guides/trace-grading) | Ground task, trial, grader and environmental outcome distinctions. Compare both process and result and reproduce the project's own quality and cost measurements. |
+| 12 | [Google Cloud agent platform engineering role](https://www.google.com/about/careers/applications/jobs/results/76801598340113094-staff-software-engineer-ai-agent-platform-google-cloud-business-platform) | An example of a staff-level role for calibrating design, delivery and technical leadership outcomes. Hiring expectations vary by team and role. |
+| Runtime | [Node.js releases](https://nodejs.org/en/about/previous-releases) and [TypeScript releases](https://github.com/microsoft/TypeScript/releases) | Establish LTS and stable compiler options at proposal time. Record actual compatibility with locked dependencies after implementation. |
+| Reference model | [OpenAI GPT-6.2 Sol model reference](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | Confirms the initial model's documented tool use and limits. Actual endpoint access and run-level behavior remain live checks. |
+
+### Implementation order after approval
+
+Register the live track index first. Proceed through Domains 01–12 in order, one leaf and affected indexes per unit, with the evidence recorded before its commit. Use domain-specific JavaScript references in addition to the initial calibration. The engine/host sample informs model/harness distinctions, sparse arrays informs observable contrasts among orchestration modes, and promise chaining informs traceable transitions and failure propagation. Every teaching leaf includes the required Common confusion, Performance note and Mentor note sections, then Cross-links when needed. Run each executable example in its declared environment and record simulated and live checks with their actual scope.
