@@ -36,4 +36,10 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Exchange task state and artifacts** — Run a loopback HTTP client against a representative A2A 1.0 task service.
 3. **Check task ownership and cancellation** — Verify that another caller cannot read a result and that a cancelled task carries no completed artifact.
 
+### [2.3. Google ADK and Microsoft Agent Framework Foundry](<sections/2. Tool and agent interoperability/2.3. Google ADK and Microsoft Agent Framework Foundry.md>)
+
+1. **Map one workflow to both SDKs** — Locate specialist roles, deterministic join rules and durable records in each implementation.
+2. **Adapt a representative A2A reviewer** — Read its advertised interface and return application-owned evidence from the completed task.
+3. **Choose hosting independently** — Distinguish SDK orchestration, protocol support and managed deployment obligations.
+
 [← Back to track](<../README.md>)
