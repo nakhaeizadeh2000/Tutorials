@@ -22,4 +22,12 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Check the returned artifact against the assignment** — Reject a result from the wrong revision or with a prohibited effect.
 3. **Preserve provenance during integration** — Keep the task, snapshot and evidence visible to the coordinator.
 
+## 2. Collaborative workflows
+
+### [2.1. Independent review and synthesis](<sections/2. Collaborative workflows/2.1. Independent review and synthesis.md>)
+
+1. **Collect first-pass findings independently** — Give reviewers the same question and evidence scope without peer conclusions.
+2. **Resolve disagreement with evidence** — Run a synthesis fixture that preserves dissent and recognizes conflicting approved sources.
+3. **Report unresolved claims accurately** — Keep source roles and limits visible in the final report.
+
 [← Back to track](<../README.md>)
