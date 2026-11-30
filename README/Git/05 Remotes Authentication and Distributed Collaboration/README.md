@@ -59,4 +59,12 @@ This domain is in progress; only implemented lessons are listed.
 2. **Distinguish an absent reference from an inaccessible destination:** Verify ls-remote outcomes and a server-side deletion refusal without changing the branch.
 3. **Turn ambiguous messages into a scoped diagnostic handoff:** Choose discriminating next observations and retain uncertainty after a lost response.
 
+## 4. Collaboration assessment
+
+### [4.1. Resolve a two-clone integration race](<sections/4. Collaboration assessment/4.1. Resolve a two-clone integration race.md>)
+
+1. **Define the publication target and preservation criteria:** Keep both writers' recorded work and the primary checkout's unfinished draft states.
+2. **Integrate, observe the second race and verify the final result:** Reproduce stale counts, handle another publication and test the exact shared result.
+3. **Give a handoff that distinguishes publication from local checkout state:** Use reference, ancestry and behavior evidence without claiming every clone synchronized.
+
 [← Back to Git and GitHub](<../README.md>)

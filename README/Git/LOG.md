@@ -1688,3 +1688,29 @@ Entries below record actual checks immediately after each unit, before advancing
   repair or protocol trace implied. All links, required sections and diff checks
   passed. No server rule bypassed.
 - Remaining: 100 units beginning G05-4.1, then every later row in revision 1.
+
+#### G05-4.1 — Resolve a two-clone integration race
+
+- Done: Wrote full collaboration assessment with two publication races, stale
+  count evidence, clean linked integration, final report/ancestry/publication
+  verification and preserved selected/working/untracked primary inputs.
+- Research/decisions: Before section 4 searched repo race/ahead-behind coverage
+  and read the actual domain-03 integration assessment to retain its mechanics
+  through links rather than repeat its conflict lesson. Evaluated current
+  fetch/push/merge/worktree references and Pro Git small-team race source map
+  carry forward; the second injected publication tests the no-reservation limit.
+  Reuse JavaScript promise-chaining calibration for ordered failure/retained-state
+  evidence. Scope is local exchange, not hosted review or deployment.
+- Files touched: New G05-4.1 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual assessment section/entry, precise fetch/push/worktree/
+  semantic-verification owners and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Stale count 1/0 became
+  1/1 after fetch. First merged report passed 09:00/contact, injected Alice update
+  caused second refusal, next merge passed 08:30/contact. All three intended
+  source commits remained ancestors; clean tested ID equaled actual shared main
+  after successful explicit publication. Shared file reads matched; primary main
+  stayed Bob's original ID with selected/unfinished draft and personal note intact.
+  Final MM/?? and graph matched; clean linked directory removed with branch retained.
+  Expected rejection stderr inspected. All links, required headings and diff
+  checks passed. No force, live host, full application suite or service action.
+- Remaining: 99 units beginning G05-5.1, then every later row in revision 1.
