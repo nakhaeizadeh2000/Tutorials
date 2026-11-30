@@ -1254,3 +1254,26 @@ Entries below record actual checks immediately after each unit, before advancing
   G03 rows and their logged verification. This is a constructed diagnostic packet,
   not an executed hosted check/recovery or proof the whole track is complete.
 - Remaining: 117 units beginning G04-1.1, then every later row in revision 1.
+
+#### G04-1.1 — Restore and unstage selected contents
+
+- Done: Began recovery domain with explicit source/destination choices, selective
+  unstage, tracked deletion recovery and earlier-file selection without ref movement.
+- Research/decisions: Before section 1 searched full README restore/reset/clean
+  coverage; retain snapshot vocabulary and prior diff/branch owners. Refined
+  current git-restore defaults, path removal and patch direction. Revisited Pro
+  Git Reset Demystified's state-oriented explanation, excluding its overbroad
+  claim that only hard reset can be dangerous and its legacy checkout recipes.
+  Reused Julia Evans terminology study for reset/revert/restore confusion.
+  JavaScript holes/undefined calibration transfers distinguishable state queries.
+- Files touched: New G04-1.1 leaf/domain 04 README, Git README and active LOG.
+- Links fixed / added: Actual track/domain/leaf chain, precise vocabulary/diff/
+  branch owners, primary/teaching/practitioner citations and return navigation.
+- Verification: Complete fence passed on Git 2.56.1/Bash 5.3.9. Selective unstage
+  reset only note index to Current, preserving Later working and Other selected.
+  Deliberate worktree restore/recovery produced Current; earlier source restored
+  both note destinations to Original without moving captured HEAD or disturbing
+  other's selected bytes. Final two staged-only paths matched. All root/Git links,
+  numbered required sections and diff checks passed. Discard of the lab's later
+  working text is an explicit exercise choice, not a general lossless recovery.
+- Remaining: 116 units beginning G04-1.2, then every later row in revision 1.
