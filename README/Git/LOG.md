@@ -1114,3 +1114,27 @@ Entries below record actual checks immediately after each unit, before advancing
   stderr inspected. All links, required headings and diff checks passed.
   No semantic application, remote or hosted integration claimed.
 - Remaining: 123 units beginning G03-2.2, then every later row in revision 1.
+
+#### G03-2.2 — Resolve content and path conflicts
+
+- Done: Wrote three-stage inspection, abort/retry/continue, Git 2.56 marker-aware
+  selection and combined modify-delete/rename-rename resolution with final tree.
+- Research/decisions: Section-2 DRY and integration vocabulary ownership carry
+  forward. Refined current git-merge conflict stages, diff3 presentation and abort/
+  continue behavior, plus git-add --resolved scope/restrictions. Pro Git conflict
+  walkthrough supplies the compare/decide/select teaching progression; extend it
+  with original path fixtures and current APIs. JavaScript promise-chaining
+  reference transfers tracing failures and explicit continuation boundaries.
+- Files touched: New G03-2.2 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Domain entry, integration/membership/snapshot-check owners,
+  primary/teaching citations and return navigation.
+- Verification: Both complete fences passed on Git 2.56.1/Bash 5.3.9. Text conflict
+  retained all three stated inputs; marker-aware add refused; abort restored exact
+  tip/content/clean state. Retry selected agreed 09:30, cleared unmerged entries,
+  continued with expected ordered parents. Path case reported DU/AU/DD/UA and
+  missing legacy stage 2; selected revised instruction, deleted unwanted names
+  and added agreed destination. Final recorded tree/text and clean state matched.
+  Inspected expected fatal marker diagnostic; no unexpected error. All root/Git
+  links, required numbered sections and diff checks passed. Business agreement
+  is supplied by the exercise, not inferred from a successful stage or merge.
+- Remaining: 122 units beginning G03-2.3, then every later row in revision 1.

@@ -28,4 +28,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Join diverged histories and inspect the parent order:** Diagnose fast-forward refusal and check target/source ancestry and combined contents.
 3. **Choose a visible integration boundary from the review contract:** Compare explicit graph policies and the limits of pre-commit stopping.
 
+### [2.2. Resolve content and path conflicts](<sections/2. Integrating histories/2.2. Resolve content and path conflicts.md>)
+
+1. **Inspect the three versions and choose continue or abort:** Diagnose a stopped merge and verify a clean-start abort.
+2. **Stage an intended resolution and finish the pending merge:** Exercise marker-aware staging and inspect the recorded agreement and parents.
+3. **Resolve existence and rename disagreements as a resulting tree:** Retain the intended content and destinations through modify/delete and rename/rename conflicts.
+
 [← Back to Git and GitHub](<../README.md>)
