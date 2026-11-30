@@ -9,4 +9,9 @@ Build authorization, provenance, privacy and approval controls for a tenant-scop
 1. **Draw people, services and data** — Identify trusted identities, untrusted content, storage and an external model supplier.
 2. **Choose an assurance check per boundary** — Convert each risk into a fixture with a meaningful expected state.
 
+### [1.2. Tool permissions and sandboxing](<sections/1. Security controls/1.2. Tool permissions and sandboxing.md>)
+
+1. **Constrain runtime authority** — Enforce actor, tenant, permitted operation and destination in the application and independently in deployment.
+2. **Prove that denials prevent effects** — Run a local permission fixture for a scoped read and several denied operations.
+
 [← Back to track](<../README.md>)
