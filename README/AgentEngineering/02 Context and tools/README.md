@@ -36,4 +36,10 @@ Build the context and tool boundaries for a support assistant. You will track wh
 2. **Enforce authority before mutation** — Capture a draft and demonstrate that a blocked operation leaves the original state unchanged.
 3. **Return an outcome the caller can verify** — Choose a useful alternative when the proposed action cannot run.
 
+### [2.3. Context compaction and provenance](<sections/2. Tools and structured results/2.3. Context compaction and provenance.md>)
+
+1. **Separate a summary from authoritative state** — Preserve tool limits and evidence identifiers independently of model context.
+2. **Resume a simulated long run** — Use compacted context and reload the current source before validating a claim.
+3. **Choose what must remain inspectable** — Plan how to recover exact sources and distinguish a provider's opaque state from application records.
+
 [← Back to track](<../README.md>)
