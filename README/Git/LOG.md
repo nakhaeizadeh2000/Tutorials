@@ -1661,3 +1661,30 @@ Entries below record actual checks immediately after each unit, before advancing
   operation occurred. All links, required headings and diff checks passed. No
   real helper/keychain/token, account registration or hosted permission verified.
 - Remaining: 101 units beginning G05-3.2, then every later row in revision 1.
+
+#### G05-3.2 — Transport and remote failures
+
+- Done: Wrote boundary-based diagnosis, local ls-remote/no-match/missing-repository
+  experiments, actual remote deletion denial and five explained constructed
+  transport/access/object cards with scoped handoffs.
+- Research/decisions: Section-3 repo/identity search carries forward; searched
+  Git transport/missing-object/ls-remote coverage and read complete existing network
+  diagnosis leaf. Current https://git-scm.com/docs/git-ls-remote DESCRIPTION,
+  --exit-code and OUTPUT plus version-matched 2.56.1 git-config receive.denyDeletes/
+  denyNonFastForwards and git-fsck DESCRIPTION ground boundaries. Prior primary
+  push output and evaluated Julia Evans error-message reasoning carry forward;
+  distinguish observations from root causes. JavaScript promise-chaining
+  calibration transfers the last established stage and unknown downstream effect.
+  Shallow/promisor internals and full integrity repair stay in their later owners.
+- Files touched: New G05-3.2 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual entry, precise access/push/lease/fetch/network owners,
+  primary citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Existing ref returned
+  expected ID; no-match returned 2 with --exit-code versus success without it;
+  missing local repo failed and remained absent. Server deletion policy produced
+  remote rejected/deletion prohibited; branch tip/local main/clean state stayed
+  intact. Expected stderr inspected. Read all five static cards and explained
+  handoff against supplied evidence; no live network/hosted identity, corruption
+  repair or protocol trace implied. All links, required sections and diff checks
+  passed. No server rule bypassed.
+- Remaining: 100 units beginning G05-4.1, then every later row in revision 1.

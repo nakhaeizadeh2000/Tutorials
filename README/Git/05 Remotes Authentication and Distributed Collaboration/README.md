@@ -53,4 +53,10 @@ This domain is in progress; only implemented lessons are listed.
 2. **Inspect HTTPS helper selection without exposing actual credentials:** Observe dummy helper context and path selection without contacting a host.
 3. **Verify SSH key selection and host trust as separate checks:** Derive a temporary public key and inspect an offline profile without granting server trust.
 
+### [3.2. Transport and remote failures](<sections/3. Access and diagnosis/3.2. Transport and remote failures.md>)
+
+1. **Find the last established boundary for the attempted operation:** Separate transport, identity, permission, ancestry and object evidence.
+2. **Distinguish an absent reference from an inaccessible destination:** Verify ls-remote outcomes and a server-side deletion refusal without changing the branch.
+3. **Turn ambiguous messages into a scoped diagnostic handoff:** Choose discriminating next observations and retain uncertainty after a lost response.
+
 [← Back to Git and GitHub](<../README.md>)
