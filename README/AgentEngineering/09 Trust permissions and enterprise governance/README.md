@@ -31,4 +31,9 @@ Build authorization, provenance, privacy and approval controls for a tenant-scop
 1. **Derive policy from the tenant and data class** — Authorize the lookup and evaluate provider, region and allowed fields together.
 2. **Test scoping, minimization and deletion** — Run a local fixture with colliding IDs and a scoped deletion.
 
+### [2.2. Approval and audit trails](<sections/2. Governance in practice/2.2. Approval and audit trails.md>)
+
+1. **Bind identity, scope and exact parameters** — Check proposal identity, document revision, destination and expiry at execution.
+2. **Reconstruct what the executor did** — Test a stable proposal, tampered destination and duplicate execution request.
+
 [← Back to track](<../README.md>)
