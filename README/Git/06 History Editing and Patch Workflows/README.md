@@ -20,4 +20,12 @@ lessons are linked below.
 2. **Choose whether to flatten or recreate the selected merge structure:** Compare parents and fixture contents while retaining the original graph.
 3. **Inspect other branch names before enabling automatic reference updates:** Verify middle/alias movements and the checked-out worktree exclusion.
 
+## 2. Preparing a change series
+
+### [2.1. Amend and interactive rebase](<sections/2. Preparing a change series/2.1. Amend and interactive rebase.md>)
+
+1. **Amend the current tip using an intentional selected snapshot:** Verify replacement contents, parent, author and message with the original still named.
+2. **Choose an interactive boundary and a dependency-aware replay plan:** Reorder, reword, drop and stop for editing through a reproducible real todo.
+3. **Verify the revised series and choose whether rewriting is appropriate:** Inspect exact records and retained originals before considering separate publication.
+
 [← Back to Git and GitHub](<../README.md>)

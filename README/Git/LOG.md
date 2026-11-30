@@ -1792,3 +1792,31 @@ Entries below record actual checks immediately after each unit, before advancing
   afterward without changing executable fences. Cousin alternatives/manual
   merge-resolution replay and scale timing are not executed claims.
 - Remaining: 96 units beginning G06-2.1, then every later row in revision 1.
+
+#### G06-2.1 — Amend and interactive rebase
+
+- Done: Wrote selected-content amendment with retained author/parent evidence and
+  a real interactive reorder/reword/drop/edit plan with original-series comparison.
+- Research/decisions: Before section 2 searched full README amend/interactive/
+  sequence-editor coverage. Read current git-commit amend/no-edit/reset-author/
+  only semantics and git-rebase interactive actions/ordering; read Pro Git
+  Rewriting History's last-commit, boundary, oldest-first and reorder/edit passages.
+  Sources: https://git-scm.com/docs/git-commit,
+  https://git-scm.com/docs/git-rebase,
+  https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History. Transfer practical
+  progression, not universal object-ID assumptions or uncoordinated shared rewrite
+  recipes. Reuse JavaScript promise-chaining calibration for a successful command
+  returning at a pending edit and subsequent continuation. Fixed-fixture editor
+  scripts exercise actual Git interfaces, not simulated rebase output.
+- Files touched: New G06-2.1 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual section/entry, exact selection/reference-scope/
+  interruption/lease owners, primary/teaching citations and return navigation.
+- Verification: Both full fences passed with Git 2.56.1/Bash 5.3.9. Amendment kept
+  parent/author/message, added selected guide and retained old omission/ref. Real
+  todo reordered independent guide, reworded settings, dropped experiment and
+  stopped cleanly at contact edit. Amended contact then continued; exact three
+  subjects/order/base and final contents matched, original four-record series
+  retained old contact/experiment, final state clean. Expected missing-path/edit
+  messages inspected. All links, numbered sections and diff checks passed. No
+  published replacement, production editor automation or signature verification.
+- Remaining: 95 units beginning G06-2.2, then every later row in revision 1.
