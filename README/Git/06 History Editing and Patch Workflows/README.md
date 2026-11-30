@@ -34,4 +34,10 @@ lessons are linked below.
 2. **Combine related corrections while retaining the reason for the result:** Exercise real fixup/squash markers and autosquash with checks at retained boundaries.
 3. **Choose content and message fixups explicitly and verify the boundaries:** Explain marker semantics, rationale retention and the limits of final-tree equality.
 
+### [2.3. Review revised series with range-diff](<sections/2. Preparing a change series/2.3. Review revised series with range-diff.md>)
+
+1. **Compare versions of a series rather than only their final snapshots:** Select actual bases and interpret heuristic correspondence.
+2. **Expose an unintended intermediate change despite equal final trees:** Verify boundary behavior and compare an intentional trailer-only revision.
+3. **Use correspondence as a review aid and retain independent evidence:** Interpret markers and review limits without parsing human output as a stable protocol.
+
 [← Back to Git and GitHub](<../README.md>)

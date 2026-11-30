@@ -1850,3 +1850,33 @@ Entries below record actual checks immediately after each unit, before advancing
   required headings and diff checks passed. No full application suite, all-marker
   matrix, live publication or speed comparison claimed.
 - Remaining: 94 units beginning G06-2.3, then every later row in revision 1.
+
+#### G06-2.3 — Review revised series with range-diff
+
+- Done: Wrote series-versus-final-tree review, a deliberately wrong intermediate
+  boundary with equal final files and a correct trailer-only revised series.
+- Research/decisions: Section-2 DRY search found no procedural range-diff owner.
+  Read actual current range-diff description/range selection, creation-factor,
+  merge inclusion, output-stability/example and algorithm passages:
+  https://git-scm.com/docs/git-range-diff. Read original GitHub 2.19 range-diff
+  introduction only (2018-09-10, updated 2021-03-12),
+  https://github.blog/open-source/git/highlights-from-git-2-19/, for the end-state
+  comparison gap. Current reference and 2.56.1 output settle options/limits. Read
+  matching installed 2.56.1 git-rebase --trailer description; integrates this
+  stable feature into its metadata-review owner, with neutral custom trailer
+  rather than implied review authority. Reuse JavaScript holes/undefined
+  calibration for equal-looking results/different retained records, plus promise
+  tracing for actual intermediate acceptance failure.
+- Files touched: New G06-2.3 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual entry, precise interactive/split/graph/metadata
+  owners, primary/engineering citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. v1/v2 final diff empty;
+  range-diff displayed old removals/new additions for these small unmatched
+  patches, as the lesson allows. Direct v1 first checkout passed 09:00 contract;
+  v2 first failed it at 08:00 while final v2 passed. v3 --trailer forced replay,
+  retained base/two-record boundaries and original v1 ref, added exact parsed
+  trailer to both messages, kept final trees equal and passed both behavior
+  checks. Second comparison showed matched message-only differences. Final clean
+  state, links, required headings and diff checks passed. No stable-output parser,
+  merge comparison, live review or scaling benchmark claimed.
+- Remaining: 93 units beginning G06-3.1, then every later row in revision 1.
