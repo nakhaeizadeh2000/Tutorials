@@ -22,4 +22,12 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Increase GPT reasoning effort from feedback** — Run a bounded OpenAI-only policy that escalates after a concrete verifier finding.
 3. **Keep failover inside policy** — Reject cross-provider data transfers and unsafe write retries.
 
+## 2. Tool and agent interoperability
+
+### [2.1. MCP client and server](<sections/2. Tool and agent interoperability/2.1. MCP client and server.md>)
+
+1. **Discover the compatible MCP revision** — Explain modern per-request metadata and distinguish it from legacy initialization.
+2. **Run a typed client and tool server** — Exchange JSON-RPC messages over a real local stdio connection.
+3. **Check application identity and tool output** — Test a rejected revision, a blocked role and the expected structured result.
+
 [← Back to track](<../README.md>)
