@@ -24,4 +24,11 @@ Build authorization, provenance, privacy and approval controls for a tenant-scop
 1. **Pin provenance and capabilities** — Review provenance, immutable package bytes and new permissions before activation.
 2. **Exercise a denied update and rollback** — Check the candidate before admission and restore a known-good fixture version.
 
+## 2. Governance in practice
+
+### [2.1. Tenant isolation retention and residency](<sections/2. Governance in practice/2.1. Tenant isolation retention and residency.md>)
+
+1. **Derive policy from the tenant and data class** — Authorize the lookup and evaluate provider, region and allowed fields together.
+2. **Test scoping, minimization and deletion** — Run a local fixture with colliding IDs and a scoped deletion.
+
 [← Back to track](<../README.md>)
