@@ -2053,3 +2053,33 @@ Entries below record actual checks immediately after each unit, before advancing
   state, links, numbered sections and diff checks passed. Hosted claims are freshly
   inspected documentation, not a live PR/UI integration test.
 - Remaining: 87 units beginning G07-1.3, then every later row in revision 1.
+
+#### G07-1.3 — Path history renames and simplification
+
+- Done: Wrote inferred rename/threshold comparison and a conflict-resolution
+  history whose default path view omits a retained main ancestor; contrasted
+  full-history/show-pulls and direct recorded relationships.
+- Research/decisions: Section-1 repo search found no existing follow/simplification
+  owner. Refined web search around missing file history/TREESAME; read current
+  git-log follow, rename and history-simplification/traversal/parent-rewriting
+  passages, https://git-scm.com/docs/git-log. Read Chelsea Troy's original
+  student-question investigation (2020-05-09, updated 2020-06-04),
+  https://chelseatroy.com/2020/05/09/question-how-does-git-detect-renames/.
+  Transfer the question-driven experiment and verify-first method, explicitly
+  rejecting patch-display-as-storage and incomplete rename/diff-algorithm inference.
+  Primary current semantics and local 2.56.1 fixtures settle behavior. Candidate
+  GitHub 2.27 highlights URL returned 404 and was not used. Reuse JavaScript holes/
+  undefined calibration for omitted display versus actual membership, and prior
+  parent/conflict owners for graph inputs without reteaching them.
+- Files touched: New G07-1.3 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual entry, precise membership/ancestry/comparison/conflict
+  owners, primary/original educational citations and return navigation.
+- Verification: Both full fences passed with Git 2.56.1/Bash 5.3.9. Plain new path
+  showed two records; follow included both old-name records; 100% threshold omitted
+  them; actual move inferred 89% and earlier object text remained readable. Default
+  merged-path view omitted main proposal/integration; full-history showed proposal,
+  show-pulls showed integrating merge. Captured parent IDs, retained-ancestor test,
+  direct old/new contents and clean state matched. Expected conflict output inspected.
+  All links, required headings and diff checks passed. No live file-history UI,
+  exhaustive rename cases or traversal-performance result claimed.
+- Remaining: 86 units beginning G07-2.1, then every later row in revision 1.

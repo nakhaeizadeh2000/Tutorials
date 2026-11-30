@@ -20,4 +20,10 @@ already recorded history.
 2. **Observe independent main changes in endpoint and proposal comparisons:** Verify changing views and the actual retained integration contents.
 3. **Interpret a GitHub comparison with its actual base and head context:** Use documented PR/Compare limits without treating a focused diff as a behavior check.
 
+### [1.3. Path history renames and simplification](<sections/1. Selecting history/1.3. Path history renames and simplification.md>)
+
+1. **Follow a current path across inferred renames:** Compare ordinary, followed and exact-only views with direct earlier contents.
+2. **Recognize path-history simplification at a merge:** Expose an omitted ancestor through full-history and the integrating merge through show-pulls.
+3. **Choose a broader view without mistaking it for raw parent evidence:** Record query settings and verify relationships outside a filtered display.
+
 [← Back to Git and GitHub](<../README.md>)
