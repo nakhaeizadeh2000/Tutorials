@@ -34,4 +34,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Stage an intended resolution and finish the pending merge:** Exercise marker-aware staging and inspect the recorded agreement and parents.
 3. **Resolve existence and rename disagreements as a resulting tree:** Retain the intended content and destinations through modify/delete and rename/rename conflicts.
 
+### [2.3. Verify semantic integration and reuse resolutions](<sections/2. Integrating histories/2.3. Verify semantic integration and reuse resolutions.md>)
+
+1. **Test the combined contract even after a clean textual merge:** Reproduce a new caller's runtime failure and verify the repaired interaction.
+2. **Reuse a recorded resolution while retaining a review step:** Distinguish rerere's working result from an explicitly selected resolution.
+3. **Distinguish a whole strategy from a conflicting-hunk preference:** Verify the different resulting trees of -s ours and -X ours.
+
 [← Back to Git and GitHub](<../README.md>)

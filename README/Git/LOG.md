@@ -1138,3 +1138,28 @@ Entries below record actual checks immediately after each unit, before advancing
   links, required numbered sections and diff checks passed. Business agreement
   is supplied by the exercise, not inferred from a successful stage or merge.
 - Remaining: 122 units beginning G03-2.3, then every later row in revision 1.
+
+#### G03-2.3 — Verify semantic integration and reuse resolutions
+
+- Done: Wrote three independent integration labs: clean-text runtime defect and
+  repair, reviewed rerere reuse, and strategy-versus-hunk preference tree contrast.
+- Research/decisions: Searched full README rerere/strategy/semantic coverage;
+  vocabulary retains semantic definitions. Refined current git-rerere commands,
+  autoupdate and git-merge strategy semantics. Read Martin Fowler's original
+  https://martinfowler.com/bliki/SemanticConflict.html (2011-08-04) for changed
+  assumptions across a clean merge, corroborated by an executed local Bash
+  function/caller fixture. Pro Git Rerere page was opened for navigation only;
+  its body was not used as evidence. JavaScript promise-chaining comparison
+  transfers failure tracing; holes/undefined supports two-location observations.
+- Files touched: New G03-2.3 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Domain entry, existing conflict/graph/snapshot/vocabulary
+  owners, original practitioner/current primary references and return navigation.
+- Verification: All three fences passed on Git 2.56.1/Bash 5.3.9. Both branches'
+  original callers passed; clean no-commit merge had no unmerged entries but new
+  caller failed; repaired combined callers passed. Rerere recorded/reused agreed
+  text, while UU/index remained until reviewed selection with autoupdate false.
+  -X ours retained incoming extra file, -s ours omitted it while retaining main
+  mode; assertions/tree matched. Expected diagnostics inspected. All root/Git
+  links, required headings and diff checks passed. Local contract test only;
+  no HTTP service, distributed integration or performance benchmark claimed.
+- Remaining: 121 units beginning G03-3.1, then every later row in revision 1.
