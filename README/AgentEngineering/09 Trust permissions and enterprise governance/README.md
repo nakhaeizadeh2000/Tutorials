@@ -19,4 +19,9 @@ Build authorization, provenance, privacy and approval controls for a tenant-scop
 1. **Preserve provenance through planning** — Give instructions an application authority and keep retrieved text labeled as content.
 2. **Verify only permitted proposals** — Exercise a defensive fixture for allowed scoped references and rejected unknown or malformed proposals.
 
+### [1.4. Plugin and skill supply chain](<sections/1. Security controls/1.4. Plugin and skill supply chain.md>)
+
+1. **Pin provenance and capabilities** — Review provenance, immutable package bytes and new permissions before activation.
+2. **Exercise a denied update and rollback** — Check the candidate before admission and restore a known-good fixture version.
+
 [← Back to track](<../README.md>)
