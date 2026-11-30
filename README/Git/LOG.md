@@ -1880,3 +1880,34 @@ Entries below record actual checks immediately after each unit, before advancing
   state, links, required headings and diff checks passed. No stable-output parser,
   merge comparison, live review or scaling benchmark claimed.
 - Remaining: 93 units beginning G06-3.1, then every later row in revision 1.
+
+#### G06-3.1 — Cherry-pick and backport individual changes
+
+- Done: Wrote missing-dependency clean-application failure, prerequisite plus
+  target-specific conflict adaptation, explicit source annotation and repeated/
+  intentionally empty change decisions.
+- Research/decisions: Before section 3 searched full README cherry-pick/backport
+  coverage; retain interruption/metadata/series owners. Read actual current
+  https://git-scm.com/docs/git-cherry-pick description, x/no-commit/mainline,
+  empty policies and sequencer controls. Read actual Pro Git Maintaining a
+  Project's individual-pick workflow passage,
+  https://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project, not its
+  whole signing/maintenance chapter. Transfer selected-change purpose, rejecting
+  universal date-only/SHA-1 ID explanations. Kernel backport process page timed
+  out after 12 seconds and was not read. Current manual plus executed target
+  contract establishes guidance; no inaccessible source claim. Reuse JavaScript
+  promise-chaining calibration for textual success followed by behavior failure
+  and holes/undefined for redundant versus intentionally empty inputs.
+- Files touched: New G06-3.1 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual section/entry, exact recovery/replay/metadata/series
+  owners, primary/teaching citations and return navigation.
+- Verification: Both full fences passed with Git 2.56.1/Bash 5.3.9. Naive -x pick
+  recorded source annotation but report failed missing helper. Target prerequisite
+  retained old 90 behavior; caller conflict stages matched, adapted result printed
+  Receipt:90, exact custom source trailer parsed and source main stayed unchanged
+  without source-fix ancestry. Repeated default stopped/skip retained tip; drop
+  retained tip; keep made same-tree child; allow-empty transferred intentional
+  marker as same-tree child. Expected runtime/conflict/empty diagnostics inspected.
+  All links, required headings and diff checks passed. Mainline/no-commit variants
+  are documented only; no live backport or supported-release policy verified.
+- Remaining: 92 units beginning G06-3.2, then every later row in revision 1.

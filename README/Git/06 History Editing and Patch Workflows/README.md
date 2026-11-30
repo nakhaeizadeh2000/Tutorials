@@ -40,4 +40,12 @@ lessons are linked below.
 2. **Expose an unintended intermediate change despite equal final trees:** Verify boundary behavior and compare an intentional trailer-only revision.
 3. **Use correspondence as a review aid and retain independent evidence:** Interpret markers and review limits without parsing human output as a stable protocol.
 
+## 3. Transferring changes
+
+### [3.1. Cherry-pick and backport individual changes](<sections/3. Transferring changes/3.1. Cherry-pick and backport individual changes.md>)
+
+1. **Select the source change and inspect its target dependencies:** Expose a cleanly applied caller change that lacks its helper.
+2. **Resolve target-specific conflicts and document the source honestly:** Preserve the maintenance contract while verifying ancestry and provenance limits.
+3. **Handle repeated and empty changes with an explicit decision:** Exercise stop/skip, drop, keep and intentional empty-marker transfer.
+
 [← Back to Git and GitHub](<../README.md>)
