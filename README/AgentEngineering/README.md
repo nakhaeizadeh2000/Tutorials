@@ -6,4 +6,8 @@ The first modules assume basic JavaScript, TypeScript, Git, and command-line lit
 
 The track is in progress. This index lists modules as their first lesson becomes available.
 
+| # | Module |
+| --- | --- |
+| 1 | [Foundations and a first agent](<01 Foundations and a first agent/README.md>) |
+
 [Approved curriculum and progress](<LOG.md>) · [← Back to Tutorials](<../../README.md>)
