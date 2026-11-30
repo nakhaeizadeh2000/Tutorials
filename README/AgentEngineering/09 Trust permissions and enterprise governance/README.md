@@ -36,4 +36,11 @@ Build authorization, provenance, privacy and approval controls for a tenant-scop
 1. **Bind identity, scope and exact parameters** — Check proposal identity, document revision, destination and expiry at execution.
 2. **Reconstruct what the executor did** — Test a stable proposal, tampered destination and duplicate execution request.
 
+## 3. Overlaps to avoid
+
+### [3.1. Security boundaries](<sections/3. Overlaps to avoid/3.1. Security boundaries.md>)
+
+1. **Connect each control to its owner** — Distinguish identity, model output validation, runtime containment and audit evidence.
+2. **Plan checks across several surfaces** — Use the same trust outcomes for a ChatGPT plugin, a repo tool and the document service.
+
 [← Back to track](<../README.md>)
