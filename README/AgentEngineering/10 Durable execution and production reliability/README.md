@@ -36,4 +36,11 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Identify queue time, model time and throttling** — Measure comparable populations and preserve the cost of failed attempts.
 2. **Reproduce a synthetic load comparison** — Use the same burst and acceptance results to isolate queue and cache changes.
 
+## 3. Overlaps to avoid
+
+### [3.1. Reliability boundaries](<sections/3. Overlaps to avoid/3.1. Reliability boundaries.md>)
+
+1. **Route reliability questions to the owning layer** — Locate the state, policy and observed effects needed to resolve a failure.
+2. **Design a minimal incident probe** — Recover one queued job through a rollback and show the retained result.
+
 [← Back to track](<../README.md>)
