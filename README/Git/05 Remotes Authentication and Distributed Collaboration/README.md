@@ -39,4 +39,10 @@ This domain is in progress; only implemented lessons are listed.
 2. **Compare the policies from the same starting history:** Verify learned references, recorded parents and combined contents across independent clones.
 3. **Preserve dirty work and choose a policy deliberately:** Diagnose refusal and configuration-dependent behavior without treating autostash as guaranteed conflict-free recovery.
 
+### [2.3. Coordinated rewritten updates and explicit leases](<sections/2. Exchanging work/2.3. Coordinated rewritten updates and explicit leases.md>)
+
+1. **State the expected remote value before replacing published history:** Reject a stale conditional update without changing the collaborator's publication.
+2. **Observe why background fetch changes an implicit lease:** Compare a retained explicit expectation with a newly learned tracking tip and preserve the collaborator's intended change.
+3. **Use lease safeguards within their actual limits:** Reproduce implicit-lease omission and includes-check refusal while distinguishing equality, incorporation and reviewed intent.
+
 [← Back to Git and GitHub](<../README.md>)

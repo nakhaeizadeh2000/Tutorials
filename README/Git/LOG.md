@@ -1600,3 +1600,30 @@ Entries below record actual checks immediately after each unit, before advancing
   links, required headings and diff checks passed; the final prose-only source
   qualification was inspected. No hosted or exhaustive autostash matrix claimed.
 - Remaining: 103 units beginning G05-2.3, then every later row in revision 1.
+
+#### G05-2.3 — Coordinated rewritten updates and explicit leases
+
+- Done: Wrote independent explicit/implicit lease experiments, reviewed rewrite
+  repair and force-if-includes contrast with retained original/collaborator refs.
+- Research/decisions: Section-2 DRY and push/fetch/recovery owners carry forward.
+  Read current git-push expected-value/implicit lease/background fetch/force/
+  includes-check passages, https://git-scm.com/docs/git-push. Reuse the actually
+  inspected proposal-stage Stack Overflow defaults question as misconception
+  discovery, not authority: https://stackoverflow.com/questions/30542491/push-force-with-lease-by-default.
+  Exact expected-value form is the stable recommended contract; implicit forms
+  are labeled experimental and used to demonstrate a failure, not as defaults.
+  Manual plus local 2.56.1 fixtures settle the condition/no-op/reflog distinction.
+  Reuse JavaScript promise-chaining calibration for retained state after refusal
+  and observable failure boundaries. No new hosted approval is implied.
+- Files touched: New G05-2.3 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual entry and precise push/pull/fetch/rescue owners,
+  primary/question citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Both stale explicit
+  pushes refused while retaining collaborator publication; fetch changed tracking
+  but not saved expectation. Explicit case transferred supplied collaborator
+  addition onto rewrite, verified contents/parent and conditionally published.
+  Implicit case includes check refused, then deliberately omitted review.txt via
+  implicit lease after fetch; retained local branch still read it. Expected stale,
+  includes and missing-path diagnostics inspected. All assertions, links,
+  required sections and diff checks passed. No live remote or global alias used.
+- Remaining: 102 units beginning G05-3.1, then every later row in revision 1.
