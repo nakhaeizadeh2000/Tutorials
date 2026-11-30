@@ -1235,3 +1235,22 @@ Entries below record actual checks immediately after each unit, before advancing
   matched, clean linked directories removed. All links, numbered sections and
   diff checks passed. No remote/release/service delivery claimed.
 - Remaining: 118 units beginning G03-5.1, then every later row in revision 1.
+
+#### G03-5.1 — Boundaries of branches and integration
+
+- Done: Wrote domain ownership map and old-check/current-revision packet with a
+  current-failure variation; completed all nine approved domain-03 leaves.
+- Research/decisions: Read current domain index and JavaScript Fundamentals
+  boundary again; transfer precise owner navigation, excluding its stale future-
+  track wording and imperfect links. Existing vocabulary, merge/worktree primary
+  evidence and evaluated integration reasoning anchor this synthesis. Upcoming
+  recovery/replay/policy/internals remain explicit prose routes, not absent links.
+- Files touched: New G03-5.1 leaf, domain 03 and Git READMEs, active LOG.
+- Links fixed / added: Actual overlap entry, precise existing operational owners,
+  prior boundary and vocabulary links; domain/track now truthfully mark 03 complete.
+- Verification: All root/Git relative links, numbered required sections and diff
+  checks passed. Read all promises and both packet variants for evidence limits,
+  preservation and correct next owner. Compared domain inventory against all nine
+  G03 rows and their logged verification. This is a constructed diagnostic packet,
+  not an executed hosted check/recovery or proof the whole track is complete.
+- Remaining: 117 units beginning G04-1.1, then every later row in revision 1.

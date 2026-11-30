@@ -3,7 +3,7 @@
 Develop independent changes, combine their histories and verify their behavior.
 Then use separate working trees to manage concurrent tasks. Complete the
 [deliberate-changes domain](<../02 Deliberate Changes and Reviewable Commits/README.md>)
-first. This domain is in progress; only implemented lessons are listed.
+first. All nine lessons in this domain are complete.
 
 ## 1. Branch state
 
@@ -61,5 +61,13 @@ first. This domain is in progress; only implemented lessons are listed.
 1. **Plan the target and preservation evidence before changing state:** Choose recorded bases and retain staged, unstaged and untracked feature work.
 2. **Integrate the urgent correction and resolve the feature by purpose:** Combine requirements through an inspected conflict and execute the resulting program.
 3. **Explain the resulting history and remaining local work:** Verify ordered parents, clean test context and an honest local handoff using the assessment rubric.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of branches and integration](<sections/5. Overlaps to avoid/5.1. Boundaries of branches and integration.md>)
+
+1. **Return to the operational explanation that owns the state:** Navigate precise branch, conflict and worktree owners.
+2. **Separate integration from undo, replay and team policy:** Identify the next workflow without confusing ancestry with behavior or delivery.
+3. **Narrow a cleanup request from the evidence it supplies:** Preserve unfinished work and distinguish old-revision checks from current integration evidence.
 
 [← Back to Git and GitHub](<../README.md>)
