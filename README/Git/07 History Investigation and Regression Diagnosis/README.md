@@ -2,7 +2,7 @@
 
 Select the right historical evidence, locate changes and test explanations of
 regressions. Complete [history editing and patch workflows](<../06 History Editing and Patch Workflows/README.md>)
-first. This domain is in progress; only implemented lessons are linked below.
+first. All ten approved lessons in this domain are complete.
 Basic pre-commit inspection remains in domain 02; this domain investigates
 already recorded history.
 
@@ -67,5 +67,13 @@ already recorded history.
 1. **Plan an investigation from a supplied contract and preservation constraints:** Define stable cases and historical-layout support before searching.
 2. **Execute the search and verify a narrow correction in an isolated checkout:** Find the exact status-matching boundary and preserve all unfinished primary inputs.
 3. **Explain the result and evaluate an interview answer:** Supply reproducible evidence, mechanism, correction and scoped uncertainty beyond command trivia.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of history investigation](<sections/5. Overlaps to avoid/5.1. Boundaries of history investigation.md>)
+
+1. **Return historical questions to their precise explanation:** Select the existing owner for ancestry, queries, search limits or review views.
+2. **Separate investigation from preparation, policy and runtime evidence:** Route new changes, publication, release and measurement to their proper responsibilities.
+3. **Write a scoped handoff from mixed historical evidence:** Preserve a source conclusion while keeping artifact, deployment, timing and skipped-boundary uncertainty explicit.
 
 [← Back to Git and GitHub](<../README.md>)

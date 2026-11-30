@@ -2278,3 +2278,28 @@ Entries below record actual checks immediately after each unit, before advancing
   git diff --check passed. No skipped-history mode, live issue/release, full
   production regression suite or timing benchmark executed.
 - Remaining: 80 units beginning G07-5.1, then every later row in revision 1.
+
+#### G07-5.1 — Boundaries of history investigation
+
+- Done: Wrote domain-ending ownership map, source/workflow/runtime/measurement
+  distinctions and constructed mixed-evidence handoff with artifact and skipped-
+  boundary variations. Completed all ten approved domain-07 leaves.
+- Research/decisions: Read complete current domain index, actual JavaScript
+  Fundamentals boundary and existing collaboration/release vocabulary boundary.
+  Transfer precise owner navigation, excluding stale planned-track wording and
+  imperfect historical reference links. Reuse evaluated current command and
+  experimental-reasoning evidence rather than introduce new service policy.
+  Existing operational/hypothesis owners are linked; upcoming hosted, release,
+  scale and integrity domains remain prose routes without absent-file links.
+- Files touched: New G07-5.1 leaf, domain 07 and Git READMEs, active LOG.
+- Links fixed / added: Actual boundary section/entry, precise existing query/
+  classifier/view/report/preparation/recovery/series/lease/vocabulary routes.
+  Domain and track completion markers now reflect actual inventory.
+- Verification: Root/Git links, required numbered sections and git diff --check
+  passed. Python inventory matched all ten G07 outcomes and their domain links.
+  Read each promise and packet variation against stated evidence: artifact mapping
+  does not establish deployment, and skipped-boundary ambiguity stays explicit.
+  This is a static reasoning exercise; no live release, deployment, integrity
+  recovery or performance measurement executed. Prior unit labs remain actual
+  execution evidence; no other track changed.
+- Remaining: 79 units beginning G08-1.1, then every later row in revision 1.
