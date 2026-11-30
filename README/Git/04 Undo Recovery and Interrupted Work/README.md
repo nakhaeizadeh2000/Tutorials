@@ -47,4 +47,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Distinguish application from consumption and handle a failed pop:** Preserve the entry, resolve its contents and record the correct operation result.
 3. **Choose a branch when the work needs a durable review context:** Reapply original work at its original base without moving corrected main.
 
+### [3.3. Diagnose an interrupted operation](<sections/3. Finding and preserving work/3.3. Diagnose an interrupted operation.md>)
+
+1. **Read operation state before treating a conflict as an ordinary edit:** Identify pending merge, cherry-pick and rebase context from actual status.
+2. **Choose continuation or cancellation from the original goal:** Verify clean-start abort and selected-resolution continuation for each operation.
+3. **Distinguish forgetting an operation from restoring its prior contents:** Observe quit retaining conflict material and choose an explicit subsequent path repair.
+
 [← Back to Git and GitHub](<../README.md>)

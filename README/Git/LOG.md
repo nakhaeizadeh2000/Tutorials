@@ -1398,3 +1398,28 @@ Entries below record actual checks immediately after each unit, before advancing
   count of excluded inputs; link/required-heading/diff checks passed afterward.
   No stash sharing, exhaustive option matrix or permanent-backup claim.
 - Remaining: 111 units beginning G04-3.3, then every later row in revision 1.
+
+#### G04-3.3 — Diagnose an interrupted operation
+
+- Done: Wrote operation recognition, clean-start abort and resolution continuation
+  for merge/cherry-pick/rebase, plus quit-retained-content diagnosis and repair.
+- Research/decisions: Existing section-3 DRY, conflict/stash/restore/ref owners
+  carry forward. Read current rebase mode controls, cherry-pick sequencer controls
+  and merge continue/abort/quit semantics. Evaluated original terminology/error
+  investigation remains the practitioner input for similar-looking messages.
+  Bounded replay setup is explained here; full range/series/replay policy remains
+  in domain 06. JavaScript promise-chaining calibration transfers failure-state
+  recognition and operation-specific continuation instead of generic retries.
+- Files touched: New G04-3.3 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Domain entry, exact conflict/stash/restore/rescue owners,
+  current primary references and return navigation.
+- Verification: Both full fences passed on Git 2.56.1/Bash 5.3.9. Inspected actual
+  status for three interrupted operations. Each abort restored original exact
+  tip/name/clean state; retry resolution continued and produced agreed recorded
+  text with expected two-parent merge or one-parent replay. Quit fixture retained
+  exact marker text/unmerged entries; continue correctly refused missing merge
+  state, then explicit path restore returned known main/clean contents. Expected
+  conflict/replay/fatal diagnostics inspected. All links, numbered sections and
+  diff checks passed. Autostash and other quit variants are documented limits,
+  not falsely reported as executed here.
+- Remaining: 110 units beginning G04-4.1, then every later row in revision 1.
