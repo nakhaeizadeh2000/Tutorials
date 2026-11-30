@@ -22,4 +22,12 @@ Build a decision memo in ChatGPT or Codex, then implement the same workflow as a
 2. **Handle a real evidence disagreement** — Mark equally scoped incompatible facts for reconciliation.
 3. **Record separate host and artifact checks** — Measure discovery and orchestration from the host, then verify the resulting memo.
 
+## 2. Multi-provider version
+
+### [2.1. ChatGPT front end and MCP tool bridge](<sections/2. Multi-provider version/2.1. ChatGPT front end and MCP tool bridge.md>)
+
+1. **Send a bounded drafting request** — Trace the tool boundary from a ChatGPT plugin through a NestJS Fastify route to an OpenAI-centered coordinator.
+2. **Run a locked local lab** — Verify discovery, a structured memo and input rejection through the real MCP and HTTP handler.
+3. **Connect the ChatGPT front end** — Identify the requirements for a deployable tool and verify the returned execution reference.
+
 [← Back to track](<../README.md>)
