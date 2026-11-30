@@ -13,4 +13,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Unstage one file while retaining its later edit and another selection:** Verify a path-limited preparation correction.
 3. **Replace only the intended working or prepared contents:** Recover a tracked deletion and select an earlier file without moving the branch.
 
+### [1.2. Preview cleanup and protect untracked work](<sections/1. Working-tree corrections/1.2. Preview cleanup and protect untracked work.md>)
+
+1. **Distinguish untracked cleanup from tracked-file restoration:** Identify why ignored or untracked inputs may still need preservation.
+2. **Preview each candidate set before choosing a bounded deletion:** Compare ordinary, ignored-inclusive and ignored-only scopes in a disposable fixture.
+3. **Verify preservation and understand what a preview cannot guarantee:** Keep a tracked edit, draft and local settings while removing only approved output paths.
+
 [← Back to Git and GitHub](<../README.md>)

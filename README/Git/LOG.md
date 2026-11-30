@@ -1277,3 +1277,26 @@ Entries below record actual checks immediately after each unit, before advancing
   numbered required sections and diff checks passed. Discard of the lab's later
   working text is an explicit exercise choice, not a general lossless recovery.
 - Remaining: 116 units beginning G04-1.2, then every later row in revision 1.
+
+#### G04-1.2 — Preview cleanup and protect untracked work
+
+- Done: Wrote candidate-set comparisons and path-limited disposable cleanup,
+  retaining tracked edits, an untracked draft and ignored dummy local settings.
+- Research/decisions: Section-1 DRY/ownership map carries forward. Read current
+  git-clean pathspec/force/exclusion semantics and Pro Git's actual cleaning
+  section for preview-first pedagogy. Reject equating ignored with disposable or
+  promoting a broad force-clean alias; retain prior Julia Evans diagnosis input
+  without adopting habitual destructive cleanup. JavaScript holes/undefined
+  comparison transfers explicit candidate-set differences and presence checks.
+- Files touched: New G04-1.2 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Domain entry, ignore/pathspec/restore/worktree owners,
+  primary/teaching citations and return navigation.
+- Verification: Full fence passed on Git 2.56.1/Bash 5.3.9. Ordinary preview listed
+  draft+scratch, -x added local settings/build, -X listed only ignored settings/
+  build. Presence assertions proved previews nondestructive. Scoped deletions
+  removed only scratch/build; force-required attempt refused and draft remained.
+  Final source edit, draft and ignored settings retained. Added labels to separate
+  later scoped previews and reran successfully. Expected refusal stderr inspected;
+  all links, numbered sections and diff checks passed. No nested-repository or
+  concurrent-generator deletion was performed; those limits are explicit.
+- Remaining: 115 units beginning G04-2.1, then every later row in revision 1.
