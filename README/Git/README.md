@@ -19,6 +19,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 2 | [Deliberate changes and reviewable commits](<02 Deliberate Changes and Reviewable Commits/README.md>) — complete |
 | 3 | [Branches merges conflicts and worktrees](<03 Branches Merges Conflicts and Worktrees/README.md>) — complete |
 | 4 | [Undo recovery and interrupted work](<04 Undo Recovery and Interrupted Work/README.md>) — complete |
-| 5 | [Remotes authentication and distributed collaboration](<05 Remotes Authentication and Distributed Collaboration/README.md>) — in progress |
+| 5 | [Remotes authentication and distributed collaboration](<05 Remotes Authentication and Distributed Collaboration/README.md>) — complete |
 
 [← Back to Tutorials](<../../README.md>)

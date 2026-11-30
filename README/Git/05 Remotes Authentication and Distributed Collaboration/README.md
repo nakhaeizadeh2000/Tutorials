@@ -3,7 +3,8 @@
 Follow references and intended updates across several repositories. Learn transfer,
 integration races and access diagnosis before hosted review. Complete
 [local recovery](<../04 Undo Recovery and Interrupted Work/README.md>) first.
-This domain is in progress; only implemented lessons are listed.
+This domain is complete for the track's initial baseline; its local and offline
+checks are distinguished from hosted access in each lesson.
 
 ## 1. Repository relationships
 
@@ -66,5 +67,13 @@ This domain is in progress; only implemented lessons are listed.
 1. **Define the publication target and preservation criteria:** Keep both writers' recorded work and the primary checkout's unfinished draft states.
 2. **Integrate, observe the second race and verify the final result:** Reproduce stale counts, handle another publication and test the exact shared result.
 3. **Give a handoff that distinguishes publication from local checkout state:** Use reference, ancestry and behavior evidence without claiming every clone synchronized.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of remote collaboration](<sections/5. Overlaps to avoid/5.1. Boundaries of remote collaboration.md>)
+
+1. **Separate repository exchange from hosted review and delivery:** Route each question to its precise owner and name the evidence needed.
+2. **Choose deeper study from the missing mechanism or recovery decision:** Distinguish series editing, protocol internals, scale and repository incidents.
+3. **Write a collaboration handoff with explicit evidence limits:** Interpret publication, stale approval, old clone state and an uncertain push outcome.
 
 [← Back to Git and GitHub](<../README.md>)

@@ -1714,3 +1714,26 @@ Entries below record actual checks immediately after each unit, before advancing
   Expected rejection stderr inspected. All links, required headings and diff
   checks passed. No force, live host, full application suite or service action.
 - Remaining: 99 units beginning G05-5.1, then every later row in revision 1.
+
+#### G05-5.1 — Boundaries of remote collaboration
+
+- Done: Wrote domain-ending ownership map and publication/review/clone/service
+  packet with disconnected-push and exposed-token variations. Completed all ten
+  approved domain-05 leaves; indexes truthfully mark this domain complete.
+- Research/decisions: Read actual domain index and precise vocabulary boundary;
+  reread JavaScript Fundamentals boundary at its rg-verified section-6 path
+  after an initial read used a nonexistent guessed section-7 path. Transfer exact
+  owner navigation, not its stale planned-track labels or imperfect links. Reuse
+  evaluated current exchange/credential/diagnostic evidence; no new service-policy
+  assertion. Future series/protocol/scale/incident owners are prose routes, not
+  links to absent lessons. The supplied packet is static reasoning evidence.
+- Files touched: New G05-5.1 leaf, domain 05 and Git READMEs, this active LOG.
+- Links fixed / added: Actual overlap entry and precise existing owners; domain/
+  track completion markers reflect the implemented inventory. Other tracks unchanged.
+- Verification: Root/Git links, required numbered sections and git diff --check
+  passed. Python inventory matched all ten approved G05 outcomes and each existing
+  leaf's domain entry. Read all three promises and packet/variations against
+  supplied facts; preserve local test evidence while narrowing review/publication/
+  deployment claims appropriately. No live review, deployment or credential
+  incident response executed. Per-unit prior labs remain the execution evidence.
+- Remaining: 98 units beginning G06-1.1, then every later row in revision 1.
