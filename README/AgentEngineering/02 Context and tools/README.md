@@ -16,4 +16,10 @@ Build the context and tool boundaries for a support assistant. You will track wh
 2. **Select evidence inside a measured limit** — Build a byte-bounded fixture that retains required context and skips oversized excerpts.
 3. **Respond when the evidence cannot fit** — Distinguish readable partial context from an unsafe silent omission.
 
+### [1.3. Retrieval citations and memory](<sections/1. Instructions and context/1.3. Retrieval citations and memory.md>)
+
+1. **Retrieve the version that applies** — Filter by caller scope and effective date before selecting evidence.
+2. **Check that a citation supports a claim** — Reject stale, unknown and mismatched sources in an executable fixture.
+3. **Give user memory an independent lifecycle** — Save and delete a preference without changing the source of the business rule.
+
 [← Back to track](<../README.md>)
