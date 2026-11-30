@@ -30,4 +30,10 @@ Turn a recurring documentation review into a versioned skill with a deterministi
 2. **Put local guidance near the work** — Scope a documentation rule to the directory where it applies.
 3. **Verify what a new session can discover** — Check command paths and compare the instruction sources for two starting directories.
 
+### [2.2. Headless Codex hooks and CI checks](<sections/2. Repository operations/2.2. Headless Codex hooks and CI checks.md>)
+
+1. **Run a read-only review with an explicit artifact** — Use non-interactive Codex and distinguish its process result from the report.
+2. **Check the report in ordinary code** — Run a local verifier on valid, malformed and empty results.
+3. **Use hooks and CI at their actual boundaries** — Place lifecycle feedback and merge requirements where they can be independently verified.
+
 [← Back to track](<../README.md>)
