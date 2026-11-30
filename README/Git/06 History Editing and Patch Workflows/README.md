@@ -54,4 +54,12 @@ lessons are linked below.
 2. **Inspect a stopped mailbox application before retrying or resolving it:** Exercise pending-patch inspection, three-way retry, abort and documented target adaptation.
 3. **Review patch contents and provenance before treating transfer as acceptance:** Distinguish supplied metadata, complete graph transfer and executable trust.
 
+## 4. History-editing assessment
+
+### [4.1. Rework a reviewed feature and backport a fix](<sections/4. History-editing assessment/4.1. Rework a reviewed feature and backport a fix.md>)
+
+1. **Turn feedback into a target series and maintenance contract:** Retain originals and define separate proposal/maintenance acceptance criteria.
+2. **Rebuild the proposal and verify its retained boundaries:** Fold the correction, compare distinct bases and document actual old-to-new mappings.
+3. **Backport only the required purpose and defend the rewrite decision:** Preserve maintenance behavior and justify replacement versus a follow-up commit.
+
 [← Back to Git and GitHub](<../README.md>)

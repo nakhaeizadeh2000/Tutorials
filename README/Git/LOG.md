@@ -1941,3 +1941,29 @@ Entries below record actual checks immediately after each unit, before advancing
   sections and diff checks passed. No email, binary/reject-mode matrix, sender
   authentication or live contribution action claimed.
 - Remaining: 91 units beginning G06-4.1, then every later row in revision 1.
+
+#### G06-4.1 — Rework a reviewed feature and backport a fix
+
+- Done: Wrote private-series assessment combining reproduced feedback, retained
+  reviewed/original heads, fixup folding on advanced main, exact boundary checks,
+  old/new range comparison/mapping and narrow maintenance adaptation verification.
+- Research/decisions: Before section 4 searched existing reviewed-feature/mapping/
+  backport coverage and read current domain index. Evaluated current rebase/
+  autosquash/range-diff/cherry-pick source map and original reviewer-purpose inputs
+  carry forward through precise owner links. Reuse JavaScript promise-chaining
+  calibration for an observed bad boundary followed by repair and independent
+  target verification. Feedback is explicitly a constructed packet, not live
+  hosted acceptance; publication and supported-release policy remain separate.
+- Files touched: New G06-4.1 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual assessment section/entry, exact autosquash/series/
+  backport/lease owners and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Baseline passed;
+  initial reviewed proposal rejected 09:00; later fixup made tip pass while original
+  boundary remained. Actual autosquash/exec verified 08:30/none then 08:30/contact;
+  revised two-record series followed exact advanced base and only expected policy
+  file differed at tips. Old refs retained, human range comparison inspected and
+  actual many-to-one mapping printed. Maintenance pick kept Legacy prefix/no
+  contact/no policy, passed report/check, recorded source annotation and left
+  proposal/main fixed. Final clean state, links, required headings and diff checks
+  passed. No push, actual review approval, release or deployment performed.
+- Remaining: 90 units beginning G06-5.1, then every later row in revision 1.
