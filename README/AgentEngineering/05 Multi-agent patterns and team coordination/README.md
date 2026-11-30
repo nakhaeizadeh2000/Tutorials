@@ -36,4 +36,10 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Verify bounded writes in a disposable repository** — Run Git to compare observed changes with the implementer's assigned scope.
 3. **Integrate only after checking the actual diff** — Separate workspace separation, enforcement and integration evidence.
 
+### [2.3. Single agent versus multi-agent comparison](<sections/2. Collaborative workflows/2.3. Single agent versus multi-agent comparison.md>)
+
+1. **Use comparable tasks and budgets** — Keep the task snapshot, expected result and limits constant across topologies.
+2. **Calculate quality cost and elapsed time** — Run a comparison against recorded fixture outcomes and preserve failures in the denominator.
+3. **Choose a design from the measured trade-off** — Explain where specialist coverage earns extra cost and where a single agent is sufficient.
+
 [← Back to track](<../README.md>)
