@@ -1212,3 +1212,26 @@ Entries below record actual checks immediately after each unit, before advancing
   sections and diff checks passed. Existing-repository migration, older-client,
   symlink/case conditions and external service isolation are not executed claims.
 - Remaining: 119 units beginning G03-4.1, then every later row in revision 1.
+
+#### G03-4.1 — Integrate a feature while delivering a hotfix
+
+- Done: Wrote full worktree/merge assessment with seeded draft states, recorded
+  hotfix, meaningful feature conflict, executable combined report and review rubric.
+- Research/decisions: Section-4 DRY check found prior hotfix/worktree owners;
+  current merge/worktree evidence and evaluated integration/feedback practitioner
+  map carry forward. JavaScript promise-chaining calibration supports tracing
+  state through successful and interrupted steps. Reuse canonical mechanics
+  through exact links; deliver locally to main only, with hosted delivery outside
+  this fixture's evidence. No new command semantics introduced.
+- Files touched: New G03-4.1 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Actual synthesis section/entry and three exact operational
+  owner routes plus return navigation.
+- Verification: Complete fence passed on Git 2.56.1/Bash 5.3.9. Baseline, feature,
+  hotfix and combined reports met 10:00/off, 10:00/on, 09:00/off and 09:00/on
+  assertions. Main first equaled hotfix, conflict stages matched, combined repair
+  cleared unmerged entries and recorded ordered hotfix/feature parents. Recorded
+  main retained baseline draft; clean integration check passed. Primary feature
+  tip, selected/working draft and untracked note retained; final MM/?? and graph
+  matched, clean linked directories removed. All links, numbered sections and
+  diff checks passed. No remote/release/service delivery claimed.
+- Remaining: 118 units beginning G03-5.1, then every later row in revision 1.

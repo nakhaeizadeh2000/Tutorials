@@ -54,4 +54,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Set an actual worktree override and inspect its effective origin:** Compare shared local defaults with extension-enabled worktree configuration.
 3. **Distinguish location conditions from worktree overrides and finish cleanly:** Exercise a current location-based include and preserve the recorded hotfix for integration.
 
+## 4. Applied synthesis
+
+### [4.1. Integrate a feature while delivering a hotfix](<sections/4. Applied synthesis/4.1. Integrate a feature while delivering a hotfix.md>)
+
+1. **Plan the target and preservation evidence before changing state:** Choose recorded bases and retain staged, unstaged and untracked feature work.
+2. **Integrate the urgent correction and resolve the feature by purpose:** Combine requirements through an inspected conflict and execute the resulting program.
+3. **Explain the resulting history and remaining local work:** Verify ordered parents, clean test context and an honest local handoff using the assessment rubric.
+
 [← Back to Git and GitHub](<../README.md>)
