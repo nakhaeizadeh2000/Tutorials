@@ -1374,3 +1374,27 @@ Entries below record actual checks immediately after each unit, before advancing
   numbered sections and diff checks passed. No expiry/prune, backup, remote-log
   transfer or never-recorded edit recovery was performed or claimed.
 - Remaining: 112 units beginning G04-3.2, then every later row in revision 1.
+
+#### G04-3.2 — Stash selected work and recover conflicts
+
+- Done: Wrote selected path/untracked scope, distinct index restoration, apply/
+  drop, conflicting pop retention and original-base branch recovery comparisons.
+- Research/decisions: Section-3 DRY/ref/selection/worktree ownership carries
+  forward. Refined current git-stash pathspec, index, pop failure and branch
+  semantics; read Pro Git stashing/index/branch passages for scenario progression.
+  Optional push variants are accurately labeled documentation choices rather
+  than claiming all combinations executed. JavaScript promise-chaining reference
+  transfers application failure versus retained state and explicit continuation.
+- Files touched: New G04-3.2 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Domain entry, precise restore/conflict/worktree/reflog
+  owners, current primary/teaching citations and return navigation.
+- Verification: Both full fences passed with Git 2.56.1/Bash 5.3.9. Path-limited
+  -u stashed note/draft, leaving other edit/cache; apply --index restored selected
+  versus working bytes and retained entry until verified drop. Conflicting pop
+  retained original ID and UU entries; resolution normal commit had one parent.
+  Stash branch started at original base, restored original experiment, consumed
+  selected entry, and subsequent commit left corrected main unchanged. All
+  assertions/output matched. Corrected mentor wording to avoid an inaccurate
+  count of excluded inputs; link/required-heading/diff checks passed afterward.
+  No stash sharing, exhaustive option matrix or permanent-backup claim.
+- Remaining: 111 units beginning G04-3.3, then every later row in revision 1.

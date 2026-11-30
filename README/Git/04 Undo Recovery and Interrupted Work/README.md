@@ -41,4 +41,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Create a rescue name before deciding how to reintegrate:** Preserve a displaced correction without overwriting newer working edits.
 3. **Distinguish a usable recovery record from a retention promise:** Explain local logs, expiration, reachability and never-recorded input limits.
 
+### [3.2. Stash selected work and recover conflicts](<sections/3. Finding and preserving work/3.2. Stash selected work and recover conflicts.md>)
+
+1. **Choose what to retain and inspect the stash before applying it:** Limit paths, account for untracked/ignored contents and verify index restoration.
+2. **Distinguish application from consumption and handle a failed pop:** Preserve the entry, resolve its contents and record the correct operation result.
+3. **Choose a branch when the work needs a durable review context:** Reapply original work at its original base without moving corrected main.
+
 [← Back to Git and GitHub](<../README.md>)
