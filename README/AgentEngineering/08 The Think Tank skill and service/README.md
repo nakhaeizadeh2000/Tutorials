@@ -16,4 +16,10 @@ Build a decision memo in ChatGPT or Codex, then implement the same workflow as a
 2. **Change reasoning effort based on feedback** — Use several GPT roles and escalate only for a named unresolved judgment.
 3. **Deliver a cited decision memo** — Record the decision, dissent, available execution evidence and next checks.
 
+### [1.3. Test when the skill should activate](<sections/1. ChatGPT and Codex experience/1.3. Test when the skill should activate.md>)
+
+1. **Exercise direct, ambiguous and delegated routes** — Test the role plan using observable intent and host capability.
+2. **Handle a real evidence disagreement** — Mark equally scoped incompatible facts for reconciliation.
+3. **Record separate host and artifact checks** — Measure discovery and orchestration from the host, then verify the resulting memo.
+
 [← Back to track](<../README.md>)
