@@ -36,4 +36,10 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Admit and settle each step** — Test token, spending and tool-call limits without contacting a model.
 3. **Replay a decision from recorded inputs** — Demonstrate the same admission decision while keeping external effects out of replay.
 
+### [2.3. Small harness design review](<sections/2. Runtime controls/2.3. Small harness design review.md>)
+
+1. **Compare control and runtime responsibilities** — Contrast a fixed pipeline, a single dynamic loop and SDK orchestration on one support task.
+2. **Test a representative difference** — Check whether a fixed and selective route return the same facts with different tool-call counts.
+3. **Record the decision and its trigger for change** — Use the observed result to choose a design and specify what new evidence would change it.
+
 [← Back to track](<../README.md>)
