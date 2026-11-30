@@ -2216,3 +2216,35 @@ Entries below record actual checks immediately after each unit, before advancing
   git diff --check passed. No universal algorithm ranking, original conflict
   transcript, broad behavior equivalence or timing benchmark claimed.
 - Remaining: 82 units beginning G07-3.2, then every later row in revision 1.
+
+#### G07-3.2 — Explain a regression through an evidence packet
+
+- Done: Wrote source/range/query/observation packet, exact boundary and controlled
+  arithmetic correction, explained report and source-versus-release limitations.
+- Research/decisions: Section-3 DRY search exposed existing vocabulary owners;
+  read full reproduction/hypothesis and reproducible-issue leaves and linked them
+  rather than reteaching their terminology. Read Zeller's current published
+  Introduction to Debugging scientific-method/prediction/observation passages
+  (page last-change 2024-10-15), https://www.debuggingbook.org/html/Intro_Debugging.html,
+  and Chris Jones's original Google SRE chapter theory/common-pitfalls/problem-
+  report passages, https://sre.google/sre-book/effective-troubleshooting/.
+  Transfer discriminating experiment and correlation limits, not the Python
+  parsing exercise, production procedures or universal diagnosis terminology.
+  GNU Shell Arithmetic node timed out and was not retrieved; actual Bash 5.3.9
+  fixture directly demonstrates the supplied small integer arithmetic. Prior
+  current log/show/ancestry semantics and JavaScript explicit-contract/isolation
+  calibration carry forward. No monetary-system implementation is recommended.
+- Files touched: New G07-3.2 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual entry, exact hypothesis/report/search/bisect/view
+  owners, primary educational/practitioner citations and return navigation.
+- Verification: Full fence passed on Git 2.56.1/Bash 5.3.9. Pickaxe found exact
+  rearrangement; ordinary blame named later formatter. Previous and parent
+  outputs199, candidate/affected190, one-expression correction199; contrasting
+  round-number100 and corrected zero0 passed. Saved four-record range, source
+  IDs/environment, actual observations, candidate patch and correction; main
+  stayed affected while correction child was clean. Strengthened observation
+  helper to resolve parent expressions to full IDs and reran successfully. Read
+  all report fields and both static variations against actual limits. All links,
+  required headings and git diff --check passed. No artifact/deployment/exposure,
+  other runtime, large-number behavior or full regression suite claimed.
+- Remaining: 81 units beginning G07-4.1, then every later row in revision 1.

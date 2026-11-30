@@ -54,4 +54,10 @@ already recorded history.
 2. **Use filtered views as aids and recover the omitted evidence:** Reproduce an empty whitespace view that hides changed program output.
 3. **Choose a merge comparison from the question about integration:** Compare combined, first-parent, separate-parent and remerge evidence with direct recorded files.
 
+### [3.2. Explain a regression through an evidence packet](<sections/3. Historical evidence/3.2. Explain a regression through an evidence packet.md>)
+
+1. **Preserve the reproduction and the exact historical question:** Capture source points, queries and actual boundary results for an arithmetic regression.
+2. **Explain the mechanism and the intervention separately from correlation:** Connect a narrow correction to the failed rule and contrasting cases.
+3. **State the affected range and preserve unanswered questions:** Distinguish tested source points from published artifacts and untested supported variants.
+
 [← Back to Git and GitHub](<../README.md>)
