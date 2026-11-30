@@ -10,4 +10,10 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Match only eligible workers** — Use a local registry to filter candidates before ranking them.
 3. **Handle a missing capability explicitly** — Decide what the user can receive when no eligible worker is available.
 
+### [1.2. Dynamic spawn and scale-down](<sections/1. Allocation policies/1.2. Dynamic spawn and scale-down.md>)
+
+1. **Decide when another worker adds value** — Distinguish a missing capability from duplicate effort.
+2. **Reuse capacity and cancel surplus work** — Exercise direct handling, worker reuse, specialist launch and cancellation.
+3. **Close the lifecycle from observed state** — Release the slot only after cleanup or a recorded terminal worker outcome.
+
 [← Back to track](<../README.md>)
