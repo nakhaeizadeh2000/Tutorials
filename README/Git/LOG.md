@@ -2342,3 +2342,48 @@ Entries below record actual checks immediately after each unit, before advancing
   enforcement were not executed or authorized against an actual account. They are
   labeled documentation procedures/constructed evidence, not live integration tests.
 - Remaining: 78 units beginning G08-1.2, then every later row in revision 1.
+
+#### G08-1.2 — GitHub CLI and web workflows
+
+- Done: Wrote tool/authentication/effective-target guidance, executed offline
+  help/no-account contrast, documented explicit repository/issue/PR reads and
+  classified local/hosted/credential effects including current logout behavior.
+- Research/decisions: Section-1 full repo CLI/env search found only orientation;
+  reused credential/access owners. Reread full JavaScript Node essentials for
+  executable/version/context diagnosis; reject stale calendar/runtime assumptions.
+  Read current cli.github.com manual sections for auth login/status/logout,
+  environment/exit-codes, repo view, issue list, pr view/checkout/create and project
+  installation/2.106.0 release record. URLs cited inline. Current expiring preference,
+  status refresh/no-refresh, JSON status semantics, PR checkout worktree and OAuth
+  revocation belong here at initial authorship, within standing approved scope.
+  Authenticated procedures are explicitly distinguished from offline execution.
+- Runtime: System gh absent. Official latest-release API and release page identified
+  2.106.0 published2026-11-25. Direct release archive timed out30s; API asset route
+  timed out25s; neither supplied an executable. Official apt Packages index at
+  https://cli.github.com/packages/dists/stable/main/binary-amd64/Packages identified
+  pool/main/g/gh/gh_2.106.0_amd64.deb. Downloaded from that official package URL,
+  SHA256 d76d387b8fe7619b9b7bfdf40883fa2b38f6e80cf773a3f4b1fcd5e8070ab346
+  matched index; extracted with dpkg-deb under /tmp/tutorial-gh-runtime/current,
+  no system installation. Executed version2.106.0. Digest matching is not an
+  attestation/signature verification claim. Git runtime remains separately2.56.1.
+- Source evaluation: Read Mislav Marohnic's original Scripting with GitHub CLI
+  selected API/structured-output passages (2021-03-11, updatedMay14),
+  https://github.blog/engineering/engineering-principles/scripting-with-github-cli/.
+  Transfer selected-data motivation, not old table-scraping alias or general PAT/
+  automation prescriptions. Search discovered read-file/read-dir release claims;
+  actual2.106.0 read-file help explicitly says preview, so excluded from stable
+  default teaching. Search snippets were discovery, not fresh whole-page reads.
+- Files touched: New G08-1.2 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual entry, precise role/credential/failure/worktree/view
+  owners, current CLI reference and original engineering citations, returns.
+- Verification: Complete Bash fence passed with CLI2.106.0/Git2.56.1/Bash5.3.9.
+  Empty isolated config plus cleared token variables yielded ordinary status1,
+  JSON status0 with empty hosts, and repo read refusal4. All seven help commands
+  succeeded and named current fields/flags were present. Inspected expected
+  diagnostics; no normal credentials read/changed, authenticated API request,
+  browser login, checkout of hosted PR, hosted write or logout/revocation executed.
+  Authenticated console procedure is documentation-checked only, not a passed live
+  run; constructed JSON is clearly labeled with descriptive invalid ID. Read all
+  four promises and effects table against primary semantics. All root/Git links,
+  required sections and git diff --check passed.
+- Remaining: 77 units beginning G08-2.1, then every later row in revision 1.

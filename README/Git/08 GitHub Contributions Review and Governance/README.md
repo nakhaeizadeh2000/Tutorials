@@ -15,4 +15,11 @@ and plan eligibility remain specific to each feature.
 2. **Connect existing history and verify the destination separately from access:** Rehearse an exact local import and scope what it establishes about a hosted setup.
 3. **Assign access from the required operation and verify its effective scope:** Compare personal and organization permissions, current Moderate role and pending versus accepted access.
 
+### [1.2. GitHub CLI and web workflows](<sections/1. Hosting and access/1.2. GitHub CLI and web workflows.md>)
+
+1. **Verify the tool and select authentication deliberately:** Check current CLI features, credential sources, scope and storage conditions.
+2. **Distinguish missing authentication from a successful status report:** Execute isolated help/no-account checks and explain JSON status zero versus authenticated access.
+3. **Inspect hosted records with explicit targets and compare the web view:** Read repository, issue and PR records while preserving query and revision scope.
+4. **Classify the effects before choosing a terminal or web action:** Separate reads, local checkout, hosted writes and current logout revocation.
+
 [← Back to Git and GitHub](<../README.md>)
