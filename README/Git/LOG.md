@@ -950,3 +950,28 @@ Entries below record actual checks immediately after each unit, before advancing
   results. All root/Git links and required headings passed; diff whitespace check
   passed. No binary-format validation or application correctness claim.
 - Remaining: 130 units beginning G02-3.2, then every later row in revision 1.
+
+#### G02-3.2 — Commit scope messages and metadata
+
+- Done: Wrote coherent scope/rationale guidance and a two-file recording lab
+  with distinct author/committer metadata and a neutral parsed trailer.
+- Research/decisions: Section-3 DRY search and snapshot/configuration owners
+  carry forward. Refined current git-commit author/date/message/trailer controls
+  and git-interpret-trailers parsing documentation. Read Chris Beams's original
+  https://cbea.ms/git-commit/ (2014-08-31) for rationale and subject/body clarity;
+  treat style/length suggestions as conventions, and reject extrapolating its
+  historical IDE opinion into present guidance. Compared the previously read
+  Goal-Oriented Git message discussion; current command semantics and fixture
+  corroborate the application. JavaScript promise-chaining calibration transfers
+  tracing a complete result and explaining the evidence boundary.
+- Files touched: New G02-3.2 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Actual domain entry, diff/configuration/workflow owners,
+  primary and original practitioner citations and return navigation.
+- Verification: Executed complete fence with Git 2.56.1/Bash 5.3.9. Observed two
+  selected modifications and matching 09:00 contents; fuller display showed
+  synthetic Writer/Recorder, explicitly different Nov 29/30 dates, subject/body
+  and trailer. Parser returned only Lab-case: saturday-hours. Both recorded
+  files matched; final status empty. Promises, coherence argument and metadata
+  limits inspected. All root/Git relative links, required headings and diff
+  whitespace checks passed. No actual review endorsement, signing or hosting.
+- Remaining: 129 units beginning G02-3.3, then every later row in revision 1.

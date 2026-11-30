@@ -41,4 +41,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Read patch headers and context before judging changed lines:** Identify earlier/later inputs, ranges, markers and contextual limits.
 3. **Recognize binary limits and check new whitespace:** Diagnose a deliberate whitespace error and distinguish a narrow check from content validation.
 
+### [3.2. Commit scope messages and metadata](<sections/3. Reviewing and recording/3.2. Commit scope messages and metadata.md>)
+
+1. **Choose a coherent change rather than a convenient file group:** Justify a boundary from dependencies and the complete result.
+2. **Explain the reason and limits in the recorded message:** Preserve rationale without mistaking style conventions for universal Git requirements.
+3. **Inspect attribution and trailers without overstating their evidence:** Distinguish author, committer, dates and structured claims.
+
 [← Back to Git and GitHub](<../README.md>)
