@@ -1043,3 +1043,27 @@ Entries below record actual checks immediately after each unit, before advancing
   This boundary leaf is a constructed reasoning exercise, not live history
   removal, transport or delivery verification.
 - Remaining: 126 units beginning G03-1.1, then every later row in revision 1.
+
+#### G03-1.1 — Create switch rename and delete branches
+
+- Done: Began domain 03 with branch movement, dirty-switch refusal/preservation,
+  rename/deletion checks and current upstream-aware cleanup preview/exemption.
+- Research/decisions: Searched full README branch/detached/worktree coverage and
+  read the complete existing branches/tags/remotes vocabulary owner. Refined
+  current git-branch and git-switch semantics, including Git 2.56 --delete-merged
+  eligibility, dry-run and deleteMerged exemptions; read Pro Git's branching
+  scenario for purpose-first sequencing. Reused Julia Evans error-message study
+  for diagnosis, excluding destructive habitual retries. Actual target-binary
+  experiments corroborate current semantics. JavaScript promise-chaining reference
+  transfers state/failure tracing; reference definitions stay in IT Vocabulary.
+- Files touched: New G03-1.1 leaf and domain 03 README, Git README, active LOG.
+- Links fixed / added: Track/domain/actual leaf chain, existing vocabulary,
+  configuration and graph owners, primary/practitioner citations and returns.
+- Verification: Both full fences executed on Git 2.56.1/Bash 5.3.9. Only selected
+  proposal advanced; switch refused overwriting 10:00, preserved branch/content
+  assertions passed; new local branch committed edit, rename succeeded, unmerged
+  delete refused, disposable name deleted. Cleanup preview retained both names;
+  actual deletion removed eligible local-upstream name and exempted keep name.
+  Expected stderr inspected. All root/Git links, required headings and diff checks
+  passed. Remote freshness/refspec variants explicitly remain unexecuted here.
+- Remaining: 125 units beginning G03-1.2, then every later row in revision 1.
