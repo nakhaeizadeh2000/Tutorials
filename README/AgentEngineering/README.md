@@ -18,5 +18,6 @@ The track is in progress. This index lists modules as their first lesson becomes
 | 8 | [The Think Tank skill and service](<08 The Think Tank skill and service/README.md>) |
 | 9 | [Trust permissions and enterprise governance](<09 Trust permissions and enterprise governance/README.md>) |
 | 10 | [Durable execution and production reliability](<10 Durable execution and production reliability/README.md>) |
+| 11 | [Agent evaluation and observability](<11 Agent evaluation and observability/README.md>) |
 
 [Approved curriculum and progress](<LOG.md>) · [← Back to Tutorials](<../../README.md>)
