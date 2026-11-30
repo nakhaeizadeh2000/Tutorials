@@ -1989,3 +1989,34 @@ Entries below record actual checks immediately after each unit, before advancing
   backup-like names. No publication/recovery/incident action executed in this
   static exercise. Prior per-unit labs remain actual execution evidence.
 - Remaining: 89 units beginning G07-1.1, then every later row in revision 1.
+
+#### G07-1.1 — Revision expressions ancestry and merge bases
+
+- Done: Began investigation domain with verified revision resolution, ordered
+  parent navigation, first-parent/all-parent contrast, actual two-base criss-cross
+  graph and captured-ID-versus-changing-name evidence.
+- Research/decisions: Before section 1 searched full README ancestry/merge-base/
+  first-parent/resolution coverage; prior graph/recovery definitions stay linked.
+  Read current gitrevisions parent/type syntax, merge-base definition/all/criss-
+  cross/ancestor status and Pro Git Revision Selection's actual ancestry examples.
+  Sources: https://git-scm.com/docs/gitrevisions,
+  https://git-scm.com/docs/git-merge-base,
+  https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection. Read installed
+  version-matched 2.56.1 rev-parse verify/type/end-of-options and log first-parent
+  passages. Do not transfer historical fixed-SHA-1/collision anecdotes or assume
+  log ordering proves ancestry. Reuse JavaScript holes/undefined calibration for
+  view omission versus actual graph membership and engine/host distinctions for
+  changing name versus required recorded object.
+- Files touched: New G07-1.1 leaf/domain 07 README, Git README and active LOG.
+- Links fixed / added: Actual track/domain/leaf chain, exact merge/basic-view/
+  reflog/replay owners, primary/educational citations and returns.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Ordered parents and
+  caret/tilde results matched captured A/C/B IDs. First-parent count/view had
+  M1/A/B versus four all-parent records. Two equal-tree opposite-parent merges
+  produced exactly A/C best bases, each ancestor of both tips and neither ancestor
+  of the other. Verified main resolved; missing candidate refused; later branch
+  movement left captured merge inspectable. Expected missing-revision diagnostic
+  inspected; final clean state, links, numbered sections and diff checks passed.
+  Mermaid graph manually checked against actual captured relationships; no
+  timestamp-based inference, remote exchange or scaling claim.
+- Remaining: 88 units beginning G07-1.2, then every later row in revision 1.
