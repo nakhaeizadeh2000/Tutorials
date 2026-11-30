@@ -24,4 +24,10 @@ Trace a small support assistant from a user request to a result you can verify. 
 2. **Run the same read-only task three ways** — Compare a ChatGPT attachment, a local Codex file and an explicit API input.
 3. **Diagnose setup and access failures** — Separate setup, identity and transport errors from an incorrect answer.
 
+### [2.2. First TypeScript agent with one tool](<sections/2. First execution/2.2. First TypeScript agent with one tool.md>)
+
+1. **Define one tool and its observation** — Give a read-only order lookup a typed result and a call identifier.
+2. **Connect two model turns through the harness** — Run a TypeScript fixture that feeds an observation back and returns the resulting artifact.
+3. **Verify which calls actually occurred** — Assert the order of events and stop invalid proposals before lookup.
+
 [← Back to track](<../README.md>)
