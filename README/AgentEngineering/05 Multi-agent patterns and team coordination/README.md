@@ -10,4 +10,10 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Trace the two ownership patterns** — Run a local fixture that sends only the intended context and records the final speaker.
 3. **Compare native and programmable delegation** — Ask for bounded workers on a supported host and record their contributions.
 
+### [1.2. Sequential concurrent and supervisor patterns](<sections/1. Roles and orchestration patterns/1.2. Sequential concurrent and supervisor patterns.md>)
+
+1. **Choose from task dependencies** — Identify when work must be sequenced, can overlap or needs a supervisor.
+2. **Start independent workers and join explicitly** — Run two concurrent reviews and preserve a failed worker's scope.
+3. **Define partial success before dispatch** — Separate required and optional findings and prevent false completion.
+
 [← Back to track](<../README.md>)
