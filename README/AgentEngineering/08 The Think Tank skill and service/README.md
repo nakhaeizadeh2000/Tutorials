@@ -30,4 +30,10 @@ Build a decision memo in ChatGPT or Codex, then implement the same workflow as a
 2. **Run a locked local lab** — Verify discovery, a structured memo and input rejection through the real MCP and HTTP handler.
 3. **Connect the ChatGPT front end** — Identify the requirements for a deployable tool and verify the returned execution reference.
 
+### [2.2. Per-role models and adaptive membership](<sections/2. Multi-provider version/2.2. Per-role models and adaptive membership.md>)
+
+1. **Compare an all-GPT run with a mixed team** — Give both alternatives the same question, sources, verifier and admission rule.
+2. **Add or release a reviewer from feedback** — Use evidence and reserved capacity to decide whether another role has useful work.
+3. **Interpret the comparison at the right level** — Separate policy correctness from real provider quality and usage.
+
 [← Back to track](<../README.md>)
