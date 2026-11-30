@@ -11,5 +11,6 @@ The track is in progress. This index lists modules as their first lesson becomes
 | 1 | [Foundations and a first agent](<01 Foundations and a first agent/README.md>) |
 | 2 | [Context and tools](<02 Context and tools/README.md>) |
 | 3 | [Agent loops and harness internals](<03 Agent loops and harness internals/README.md>) |
+| 4 | [Skill engineering and repository harnesses](<04 Skill engineering and repository harnesses/README.md>) |
 
 [Approved curriculum and progress](<LOG.md>) · [← Back to Tutorials](<../../README.md>)
