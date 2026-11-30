@@ -40,4 +40,10 @@ already recorded history.
 2. **Make an observed manual decision and run the same predicate automatically:** Locate a seeded numerical regression while retaining classifications.
 3. **Preserve the observations and choose the exit checkout deliberately:** Verify ordinary cleanup and current automatic original/found reset behavior.
 
+### [2.3. Bisect limits and semantic regression](<sections/2. Locating a cause/2.3. Bisect limits and semantic regression.md>)
+
+1. **Separate an unstable predicate from a changing product property:** Observe inconsistent external state and an introduction/fix/reintroduction history.
+2. **Keep an ambiguous skipped boundary ambiguous:** Reproduce an inconclusive search and state what runtime evidence cannot settle.
+3. **Explain a bad merge through the interaction of its good parents:** Compare search scopes and validate a repair for the incompatible caller.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -2146,3 +2146,37 @@ Entries below record actual checks immediately after each unit, before advancing
   diagnostic and actual first-bad output. All links, required headings and diff
   checks passed. No replay, broad compiler failure policy or speedup benchmark.
 - Remaining: 84 units beginning G07-2.3, then every later row in revision 1.
+
+#### G07-2.3 — Bisect limits and semantic regression
+
+- Done: Wrote controlled unstable-predicate contrast, introduction/fix/reintro
+  history, actual skipped-boundary ambiguity and all-parent/first-parent searches
+  finding a semantic merge interaction with a verified local repair.
+- Research/decisions: Refined section-2 research around flaky/non-monotonic/merge
+  limits; read current bisect skip/first-parent controls and Couder's actual
+  good-ancestry/merge-base discussion. Read primary research abstract only for
+  Bendik/Benes/Cerna Finding Regressions (2017-08-22),
+  https://arxiv.org/abs/1708.06623, for multiple regression points, not its algorithm
+  or performance evaluation. Read current kernel bisection guide at
+  https://www.kernel.org/doc/html/latest/admin-guide/bug-bisect.html for preserved
+  configuration, reliable labels and complementary candidate validation; no
+  kernel workflow executed. Primary Git sources:
+  https://git-scm.com/docs/git-bisect and
+  https://git-scm.com/docs/git-bisect-lk2009. Read full existing failure/regression
+  vocabulary owner; reuse newly read JavaScript isolation/determinism calibration
+  without copying weak retries/timing examples or universal policies.
+- Files touched: New G07-2.3 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual entry, exact regression/bisect/semantic/ancestry/
+  revert owners, primary/research/operational citations and return navigation.
+- Verification: Three full fences passed with Git 2.56.1/Bash 5.3.9. Same-revision
+  stateful double produced opposite statuses; not used for classification. Stable
+  predicate observed earlier bad and intervening good, then search identified
+  exact later reintroduction. Separate skipped syntax boundary produced actual
+  inconclusive status2 and both expected candidates/log, then reset cleanly.
+  Semantic fixture tested baseline/both parents successfully, clean-text merge
+  failed new worker, both search scopes identified exact merge, and new child
+  repair passed both receipt checks while original main remained at merge.
+  Expected syntax/missing-command/inconclusive diagnostics inspected; all links,
+  required headings and diff checks passed. No statistical flake procedure,
+  proposed research algorithm, kernel build or production causal claim executed.
+- Remaining: 83 units beginning G07-3.1, then every later row in revision 1.
