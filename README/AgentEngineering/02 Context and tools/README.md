@@ -22,4 +22,12 @@ Build the context and tool boundaries for a support assistant. You will track wh
 2. **Check that a citation supports a claim** — Reject stale, unknown and mismatched sources in an executable fixture.
 3. **Give user memory an independent lifecycle** — Save and delete a preference without changing the source of the business rule.
 
+## 2. Tools and structured results
+
+### [2.1. Tool and output schemas](<sections/2. Tools and structured results/2.1. Tool and output schemas.md>)
+
+1. **Define contracts at both boundaries** — Distinguish a tool argument schema from the format of a user-facing answer.
+2. **Validate shape and meaning** — Run malformed, structurally invalid and semantically unsupported cases through independent checks.
+3. **Handle refusals and incomplete results** — Decide what the application may do when a structured answer is unavailable.
+
 [← Back to track](<../README.md>)
