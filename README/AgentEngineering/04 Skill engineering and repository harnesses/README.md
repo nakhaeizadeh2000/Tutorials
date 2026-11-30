@@ -22,4 +22,12 @@ Turn a recurring documentation review into a versioned skill with a deterministi
 2. **Test explicit and automatic invocation independently** — Observe skill selection and execution on positive and adjacent prompts.
 3. **Package shared use with clear dependencies** — Document permissions and differences across local and hosted surfaces.
 
+## 2. Repository operations
+
+### [2.1. AGENTS.md as a repository map](<sections/2. Repository operations/2.1. AGENTS.md as a repository map.md>)
+
+1. **Make the root entry point useful** — Write a small repository map with architecture, verification and evidence ownership.
+2. **Put local guidance near the work** — Scope a documentation rule to the directory where it applies.
+3. **Verify what a new session can discover** — Check command paths and compare the instruction sources for two starting directories.
+
 [← Back to track](<../README.md>)
