@@ -42,4 +42,11 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Adapt a representative A2A reviewer** — Read its advertised interface and return application-owned evidence from the completed task.
 3. **Choose hosting independently** — Distinguish SDK orchestration, protocol support and managed deployment obligations.
 
+## 3. Overlaps to avoid
+
+### [3.1. Provider and protocol boundaries](<sections/3. Overlaps to avoid/3.1. Provider and protocol boundaries.md>)
+
+1. **Name who owns each decision** — Separate model selection, tool authorization, remote task ownership and hosting.
+2. **Diagnose an incomplete specialist result** — Use observable evidence to change the right layer without replaying work.
+
 [← Back to track](<../README.md>)
