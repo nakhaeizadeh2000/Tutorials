@@ -14,4 +14,9 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Reconcile before repeating an external effect** — Use a stable scoped idempotency key and retrieve the status of an earlier request.
 2. **Replay Temporal history without calling the tool** — Run two histories in a pinned local server and check activity counts during replay.
 
+### [1.3. Human in the loop events and cancellation](<sections/1. State and recovery/1.3. Human in the loop events and cancellation.md>)
+
+1. **Resume from a correlated event** — Validate the exact pending record and make duplicate and stale events harmless.
+2. **Cancel without accepting late work** — Restore simulated wait state, validate a new session's approval and abort a downstream task.
+
 [← Back to track](<../README.md>)
