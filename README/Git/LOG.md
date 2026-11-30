@@ -822,3 +822,30 @@ Entries below record actual checks immediately after each unit, before advancing
   is a constructed decision exercise, not an executed recovery/deployment.
   `git diff --check` passed.
 - Remaining: 135 units beginning G02-1.1, then every later row in revision 1.
+
+#### G02-1.1 — Tracked untracked ignored and removed paths
+
+- Done: Began domain 02 with file-membership/lifecycle and shell-versus-Git
+  matching labs; created an existing-content-only domain index and track entry.
+- Research/decisions: Before G02 section 1 searched the repo for pathspec,
+  untracked, rm and mv; retained vocabulary and G01 workflow/quoting owners.
+  Evaluated https://git-scm.com/docs/git-rm, gitglossary#def_pathspec and
+  git-add#_examples for removal safeguards and pattern expansion; inspected
+  Pro Git Recording Changes for lifecycle sequencing. Also read the original NUS
+  snapshot-selection lesson at
+  https://nus-tic2002-ay2526s1.github.io/website/book/gitAndGithub/stage/index.html;
+  it is prior-semester teaching material, not current command authority.
+  Current 2.56.1 behavior and official docs corroborate selected examples.
+  Comparable JavaScript array-creation leaf contrasts similar-looking operations
+  and checks membership; its legacy species/performance claims are not reused.
+- Files touched: New G02-1.1 leaf and domain 02 README; Git README; active LOG.
+- Links fixed / added: Track → existing domain 02 → actual first leaf; links to
+  foundations quoting/workflow, vocabulary and return navigation.
+- Verification: Both complete fences executed on Git 2.56.1/Bash 5.3.9. Observed
+  notes-only index despite empty directory, deletion/untracked rename pair,
+  inferred exact rename, cached removal preserving draft, ordinary removal plus
+  retained HEAD contents; then two root text files from shell expansion versus
+  all three including nested archive/older.txt from Git matching. All outputs
+  matched the explanations. Relative links and numbered required sections passed;
+  `git diff --check` passed. No deletion/history rewrite occurred outside fixtures.
+- Remaining: 134 units beginning G02-1.2, then every later row in revision 1.
