@@ -1466,3 +1466,26 @@ Entries below record actual checks immediately after each unit, before advancing
   unit checks. This constructed boundary exercise runs no remote transfer,
   service/data restoration or backup verification.
 - Remaining: 108 units beginning G05-1.1, then every later row in revision 1.
+
+#### G05-1.1 — Clone remote URLs and tracking configuration
+
+- Done: Began collaboration domain with two independent clones, a bare local
+  destination, inspected/renamed remote/upstream config and local-only progress.
+- Research/decisions: Before section 1 searched full README remote-tracking/
+  relationship coverage; previously read vocabulary owner remains canonical.
+  Refined current git-clone bare/no-local/origin setup and git-remote inspection/
+  rename semantics. Read Pro Git's actual name/URL/local-remote teaching passages;
+  do not copy its dated global pull-default recommendation. Reuse Julia Evans
+  original tracking-terminology investigation. JavaScript engines/runtimes/hosts
+  calibration transfers layer attribution across similar names and destinations.
+- Files touched: New G05-1.1 leaf/domain 05 README, Git README and active LOG.
+- Links fixed / added: Existing-content-only track/domain/leaf chain; vocabulary,
+  bare/init and identity owners; primary/teaching/practitioner citations and returns.
+- Verification: Complete fence passed on Git 2.56.1/Bash 5.3.9. Bare true; Alice
+  origin and Bob team pointed at the same scratch repository; branch upstream
+  queries differed by local remote name. Rename updated Bob tracking to classroom;
+  fetch/push URLs stayed equal. Adding a missing-path remote configured it without
+  creating a repository, then removed cleanly. Alice commit changed only local
+  main; three baseline ref/content assertions elsewhere stayed fixed. All links,
+  numbered sections and diff checks passed. No network/hosted/access test claimed.
+- Remaining: 107 units beginning G05-1.2, then every later row in revision 1.
