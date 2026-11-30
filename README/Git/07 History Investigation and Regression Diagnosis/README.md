@@ -34,4 +34,10 @@ already recorded history.
 2. **Observe occurrence-count searches and changed-line searches separately:** Locate a changed value while explaining generic S and G differences.
 3. **Use annotation to recover context without assigning fault:** Compare formatting attribution, ignored revisions and line history with unchanged runtime behavior.
 
+### [2.2. Manual and automated bisect](<sections/2. Locating a cause/2.2. Manual and automated bisect.md>)
+
+1. **Define the property and verify the search bounds:** Distinguish contract failure, untestable revision and harness failure.
+2. **Make an observed manual decision and run the same predicate automatically:** Locate a seeded numerical regression while retaining classifications.
+3. **Preserve the observations and choose the exit checkout deliberately:** Verify ordinary cleanup and current automatic original/found reset behavior.
+
 [← Back to Git and GitHub](<../README.md>)

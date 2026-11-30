@@ -2114,3 +2114,35 @@ Entries below record actual checks immediately after each unit, before advancing
   runtime stayed120 and final state clean. All links, required headings and diff
   checks passed. No root-cause/defect/person-fault or performance claim inferred.
 - Remaining: 85 units beginning G07-2.2, then every later row in revision 1.
+
+#### G07-2.2 — Manual and automated bisect
+
+- Done: Wrote verified good/bad/untestable bounds, external deterministic probe,
+  observed manual classification plus automated continuation, saved observations
+  and ordinary/automatic original/found cleanup checks.
+- Research/decisions: Section-2 repo search found only vocabulary-level bisect
+  mentions. Read current git-bisect manual/run/status/skip/no-checkout/first-parent/
+  reset-when-found controls, https://git-scm.com/docs/git-bisect, and current 2.56.1
+  help. Read Christian Couder's first-party Fighting regressions overview,
+  automatic-driving and untestable-commit passages (original 2009 context),
+  https://git-scm.com/docs/git-bisect-lk2009. A truncated selected passage was
+  reread bounded; no whole-article claim or historical maintenance percentages
+  transferred. Current primary controls and actual runs settle behavior.
+- JavaScript calibration: Read actual Testing and Tooling Essentials 1.2 Anatomy
+  of a test AAA naming isolation and determinism and 4.2 Determinism fake timers
+  race timeouts retries and flake hygiene in full. Transfer explicit outcome,
+  isolated inputs and stable predicate; reject numeric template rules, weak
+  timer assertion/stale API labels and universal quarantine/retry prescriptions.
+- Files touched: New G07-2.2 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual entry, exact exit/revision/search/worktree owners,
+  primary/first-party teaching citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Endpoint probes
+  returned good0, syntax-unavailable125 and bad1. Known unavailable revision was
+  labeled skip after direct observation; manual step classified actual candidate,
+  run found exact seeded factor2->3 commit and observations were saved. Ordinary
+  reset restored original main/tip. Independent automatic original cleanup restored
+  main and removed bad ref; automatic found cleanup retained exact culprit detached
+  with search ref removed, then switched back cleanly. Inspected expected syntax
+  diagnostic and actual first-bad output. All links, required headings and diff
+  checks passed. No replay, broad compiler failure policy or speedup benchmark.
+- Remaining: 84 units beginning G07-2.3, then every later row in revision 1.
