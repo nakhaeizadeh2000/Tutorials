@@ -2020,3 +2020,36 @@ Entries below record actual checks immediately after each unit, before advancing
   Mermaid graph manually checked against actual captured relationships; no
   timestamp-based inference, remote exchange or scaling claim.
 - Remaining: 88 units beginning G07-1.2, then every later row in revision 1.
+
+#### G07-1.2 — Two-dot and three-dot for log and diff
+
+- Done: Wrote commit-set versus file-endpoint comparison, independent main/topic
+  fixture, base advancement and actual integration evidence, plus scoped GitHub
+  PR/Compare interpretation.
+- Research/decisions: Section-1 DRY/ancestry owners carry forward. Read actual
+  gitrevisions dotted-set rules, git-diff two-dot endpoint/three-dot base semantics
+  and Pro Git Revision Selection double/triple-dot examples. Sources:
+  https://git-scm.com/docs/gitrevisions, https://git-scm.com/docs/git-diff,
+  https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection. Reuse JavaScript
+  holes/undefined calibration for identical syntax/different operations and
+  observable comparison scope. Primary behavior plus fixture controls guidance.
+- Research service recovery: web__run search succeeded again on this unit after
+  the earlier outage. Opened and read current GitHub branch comparison and PR
+  reference sections on 2026-11-30:
+  https://docs.github.com/en/pull-requests/reference/branches and
+  https://docs.github.com/en/pull-requests/reference/pull-requests. Documented
+  three-dot focus and PR/Compare possible base differences; do not equate the
+  local model with every hosted page or import broad workflow preferences.
+  Earlier inaccessible-page limitations remain historical accurate evidence.
+- Files touched: New G07-1.2 leaf, domain 07 README and active LOG.
+- Links fixed / added: Actual entry, exact ancestry/diff/series/semantic owners,
+  current primary/educational/hosted citations and return navigation.
+- Verification: Full fence passed with Git 2.56.1/Bash 5.3.9. Directional counts
+  1/2 and symmetric 3 matched logs/markers. Endpoint comparison showed contact,
+  backward hours and policy deletion; topic three-dot showed contact only, reverse
+  showed hours/policy. New main-only commit changed endpoint but not topic-base
+  patch. Actual merge retained hours/policy/contact, had expected parents and
+  made endpoint/three-dot diffs equal with two topic-range records. Final clean
+  state, links, numbered sections and diff checks passed. Hosted claims are freshly
+  inspected documentation, not a live PR/UI integration test.
+- Remaining: 87 units beginning G07-1.3, then every later row in revision 1.
