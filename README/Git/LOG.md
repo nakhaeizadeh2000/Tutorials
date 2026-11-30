@@ -750,3 +750,26 @@ Entries below record actual checks immediately after each unit, before advancing
   against the declared output. All relative links and required headings passed
   the checker; `git diff --check` passed. Normal global/system files untouched.
 - Remaining: 138 units beginning G01-3.1, then every later row in revision 1.
+
+#### G01-3.1 — Record inspect and change a first snapshot
+
+- Done: Wrote and ran the first complete edit/select/inspect/record/verify loop,
+  with two commits and an evidence-scoped handoff; indexed the new section/leaf.
+- Research/decisions: Before section 3 searched prior staged/working/commit
+  coverage, read the already calibrated vocabulary owner and existing G01
+  context; retained its complete three-state explanation as canonical. Current
+  https://git-scm.com/docs/git-add, /docs/git-commit and /docs/git-diff establish
+  staging time, ordinary recording and diff endpoints, including unborn cached
+  diff behavior. Reused the evaluated Julia Evans terminology investigation for
+  cached/index confusion. Checked 2026-11-30. Comparable JavaScript promise
+  chaining traces values across a sequence; this lab traces selected contents.
+- Files touched: New G01-3.1 leaf, domain 01 README and this active LOG.
+- Links fixed / added: Domain section/entry, precise vocabulary/configuration
+  and orientation links, primary citations and return navigation.
+- Verification: Executed the complete fence on Git 2.56.1/Bash 5.3.9; checked
+  ?? then A status, initial staged new-file patch, first snapshot text, unstaged
+  modification and matching correction hunks, second recorded text, both commit
+  subjects and empty final short status. Actual output matches each described
+  transition. Navigation and numbered required-section checks passed;
+  `git diff --check` passed. No hosting, delivery or application test claimed.
+- Remaining: 137 units beginning G01-3.2, then every later row in revision 1.

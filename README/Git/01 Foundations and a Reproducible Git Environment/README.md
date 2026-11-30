@@ -38,4 +38,12 @@ or hosting account is required. This domain is in progress.
 2. **Follow included settings instead of editing the first visible file:** Distinguish origin, scope and persistence when a repository includes another file.
 3. **Separate recorded identity from authentication:** Choose appropriate metadata without confusing it with service access or rewriting existing commits.
 
+## 3. First complete workflow
+
+### [3.1. Record inspect and change a first snapshot](<sections/3. First complete workflow/3.1. Record inspect and change a first snapshot.md>)
+
+1. **Prepare and inspect the first snapshot:** Select an intended file and inspect exactly what will enter history.
+2. **Record a correction as a new step in history:** Trace edit, diff, staging and commit through two related snapshots.
+3. **Verify the result and report its actual scope:** Read recorded contents and history without claiming unperformed sharing or delivery.
+
 [← Back to Git and GitHub](<../README.md>)
