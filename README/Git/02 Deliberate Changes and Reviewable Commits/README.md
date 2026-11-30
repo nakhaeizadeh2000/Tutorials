@@ -27,4 +27,10 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Split a displayed hunk and select the intended edit:** Use patch selection to separate a correction from an experiment.
 3. **Verify the selected snapshot separately from the working file:** Preserve remaining edits and identify which contents a test actually exercises.
 
+### [2.2. File content edge cases during staging](<sections/2. Preparing the index/2.2. File content edge cases during staging.md>)
+
+1. **Distinguish recorded executable state from working permissions:** Inspect an index mode change and the separate local permission needed to run a script.
+2. **Inspect a symbolic link and a selected deletion:** Identify stored target text and a resulting snapshot with a missing target.
+3. **Distinguish intent-to-add from prepared file contents:** Review a new file before selecting its bytes and recognize content-filter boundaries.
+
 [← Back to Git and GitHub](<../README.md>)

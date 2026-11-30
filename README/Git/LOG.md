@@ -901,3 +901,27 @@ Entries below record actual checks immediately after each unit, before advancing
   `git diff --check` passed. No claim that testing working files validates a
   different staged program snapshot.
 - Remaining: 132 units beginning G02-2.2, then every later row in revision 1.
+
+#### G02-2.2 — File content edge cases during staging
+
+- Done: Wrote executable-state, symbolic-link/removed-target and intent-to-add
+  comparisons with direct index evidence; indexed the actual leaf.
+- Research/decisions: Refined current https://git-scm.com/docs/git-add for
+  index-only --chmod and intent-to-add semantics; consulted git-ls-files for
+  stage display. Existing section-2 source evaluation and file/link vocabulary
+  ownership carry forward. Comparable JavaScript holes/undefined distinguishes
+  membership from selected contents through observations. Linux filesystem
+  assumptions are explicit; portable differences and filters stay in domain 10.
+- Files touched: New G02-2.2 leaf, domain 02 README and this active LOG.
+- Links fixed / added: Domain entry, existing file/link, lifecycle and partial
+  staging owners, primary references and return navigation.
+- Verification: Recovered the complete LOG, revision/approval and disk/Git after
+  compaction; reconciled this uncommitted unit before advancing. Executed the
+  complete fence with Git 2.56.1/Bash 5.3.9: index mode 100755 while working script
+  remained non-executable, then hello after chmod; symlink mode 120000 with target
+  spelling; intent-to-add working patch with no cached path, then selected bytes;
+  final A future.txt, A shortcut, D target.txt, M tool.sh. Outputs match the
+  explanations. Initial checker invocation used unavailable `python`; retry with
+  python3 passed all root/Git links and required section numbering/order.
+  `git diff --check` passed. No Windows or content-filter execution claimed.
+- Remaining: 131 units beginning G02-3.1, then every later row in revision 1.
