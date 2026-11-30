@@ -19,4 +19,12 @@ first. This domain is in progress; only implemented lessons are listed.
 2. **Explain matching rules and directory exceptions:** Repair a negation that fails because its parent directory is excluded.
 3. **Diagnose a rule and stop tracking deliberately:** Find the matching source, inspect tracked-file policy and preserve working contents while selecting a removal.
 
+## 2. Preparing the index
+
+### [2.1. Whole-file and partial staging](<sections/2. Preparing the index/2.1. Whole-file and partial staging.md>)
+
+1. **Choose commit contents from the change's purpose:** Distinguish a file boundary or displayed hunk from a coherent change.
+2. **Split a displayed hunk and select the intended edit:** Use patch selection to separate a correction from an experiment.
+3. **Verify the selected snapshot separately from the working file:** Preserve remaining edits and identify which contents a test actually exercises.
+
 [← Back to Git and GitHub](<../README.md>)

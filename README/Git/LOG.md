@@ -872,3 +872,32 @@ Entries below record actual checks immediately after each unit, before advancing
   final status matched three additions plus staged deletion. All relative links
   and required-section order/numbering passed; `git diff --check` passed.
 - Remaining: 133 units beginning G02-2.1, then every later row in revision 1.
+
+#### G02-2.1 — Whole-file and partial staging
+
+- Done: Wrote a coherent-change selection lesson with a combined hunk split
+  into accepted priority and declined debug edits; verified the prepared,
+  recorded and remaining working contents and indexed the actual section.
+- Research/decisions: Before section 2 searched full README coverage for partial
+  staging/add-p/hunks; only orientation references existed. Current git-add
+  interactive/patch documentation anchors s/y/n/q and editing limitations.
+  Evaluated George Brocklehurst's original Goal-Oriented Git (2016-01-15),
+  https://books.thoughtbot.com/assets/goal-oriented-git.pdf, specifically the
+  purposeful-commit/patch-selection chapter and split-hunk discussion, not the
+  entire book. Transfer its outcome-oriented explanation; current docs and run
+  establish prompts rather than treating a 2016 toolchain as current. Comparable
+  JavaScript holes/undefined contrasts similar-looking states; full existing
+  staging semantics stay linked to the foundations/vocabulary owner.
+- Files touched: New G02-2.1 leaf, domain 02 README and this active LOG.
+- Links fixed / added: New section/entry, existing selection/assessment owners,
+  source references and return navigation.
+- Verification: Executed complete fixture on Git 2.56.1/Bash 5.3.9. Observed
+  initial combined hunk, actual split into two, accepted priority-only cached
+  diff, declined debug-only working diff, prepared priority=2/debug=off and MM
+  status. After commit, recorded debug remains off, working debug remains on
+  and status is unstaged-only. Supplied stdin answers exercise the actual Git
+  patch interface for a fixed fixture; not a simulated selection or generic
+  automation API. Required headings and all relative links passed;
+  `git diff --check` passed. No claim that testing working files validates a
+  different staged program snapshot.
+- Remaining: 132 units beginning G02-2.2, then every later row in revision 1.
