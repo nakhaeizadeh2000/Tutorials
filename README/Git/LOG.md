@@ -700,3 +700,28 @@ Entries below record actual checks immediately after each unit, before advancing
   and every root/Git relative link passed. Reviewed promises and expected stdout
   against actual results; no repository operations or hosted tests implied.
 - Remaining: 140 units beginning G01-2.1, then every later row in revision 1.
+
+#### G01-2.1 — Initialize and inspect a repository
+
+- Done: Wrote the first repository setup lab with explicit initial branch,
+  unborn HEAD, nested-directory discovery, reinitialization and a bare repository.
+- Research/decisions: Before section 2 searched the full README tree for init,
+  bare repository, metadata and configuration coverage; the existing vocabulary
+  owner remains canonical. Refined primary init documentation and inspected
+  https://git-scm.com/docs/gitrepository-layout for .git-file/working-tree layout.
+  Revisited https://jvns.ca/blog/2024/01/26/inside-git/ for observable metadata
+  pedagogy, limiting its loose-file examples against current primary guidance.
+  Checked 2026-11-30; comparable JavaScript Engines/runtimes/hosts distinguishes
+  nearby kinds, and holes/undefined models the query/variation approach.
+- Files touched: New G01-2.1 leaf, domain 01 README and this active LOG.
+- Links fixed / added: Section-2 domain entry; existing Bash/vocabulary owners
+  and return link. Future clone/worktree lessons remain prose-only guidance.
+- Verification: Executed the complete Bash fence on Git 2.56.1/Bash 5.3.9.
+  Observed ?? hours.txt, main, absent first commit, matching parent metadata paths,
+  true/false work-tree/bare flags, preserved Sunday contents after reinit and
+  intentional bare-status failure. Initial run warned that reinit ignored its
+  repeated branch option; removed that redundant option and reran successfully.
+  Only expected bare-status stderr remained. All root/Git relative links and
+  numbered required headings passed; `git diff --check` passed. Actual output
+  matched the lesson's state/role explanation; no remote service contacted.
+- Remaining: 139 units beginning G01-2.2, then every later row in revision 1.

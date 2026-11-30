@@ -24,4 +24,12 @@ or hosting account is required. This domain is in progress.
 2. **Control arguments and file writes deliberately:** Quote paths, distinguish replacement from appending and repair a split-path failure.
 3. **Read the operation's status before choosing the next step:** Capture the intended exit status and separate it from printed output.
 
+## 2. Repository setup
+
+### [2.1. Initialize and inspect a repository](<sections/2. Repository setup/2.1. Initialize and inspect a repository.md>)
+
+1. **Initialize an explicit location and inspect the empty history:** Explain untracked contents and the initial branch before its first commit.
+2. **Identify the repository from inside a nested directory:** Use Git's queries instead of inferring the metadata location from a folder name.
+3. **Distinguish editable checkouts from bare repository storage:** Recognize an expected working-tree operation failure and choose the appropriate repository role.
+
 [← Back to Git and GitHub](<../README.md>)
