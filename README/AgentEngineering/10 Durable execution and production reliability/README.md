@@ -31,4 +31,9 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Version new and existing runs separately** — Persist the full decision policy needed to complete pending work.
 2. **Deploy a local tenant-scoped service and roll it back** — Exercise the three running versions over real loopback requests.
 
+### [2.3. Performance and capacity decisions](<sections/2. Serving and operating/2.3. Performance and capacity decisions.md>)
+
+1. **Identify queue time, model time and throttling** — Measure comparable populations and preserve the cost of failed attempts.
+2. **Reproduce a synthetic load comparison** — Use the same burst and acceptance results to isolate queue and cache changes.
+
 [← Back to track](<../README.md>)
