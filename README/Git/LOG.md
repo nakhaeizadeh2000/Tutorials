@@ -1539,3 +1539,29 @@ Entries below record actual checks immediately after each unit, before advancing
   matched, team main unchanged and team proposal ref absent. All links, numbered
   sections and diff checks passed. No registered hosted fork/PR/access test.
 - Remaining: 105 units beginning G05-2.1, then every later row in revision 1.
+
+#### G05-2.1 — Push destinations and non-fast-forward rejection
+
+- Done: Wrote explicit repository/source/destination selection, a different-files
+  two-writer rejection, inspected merge publication and differently named branch
+  creation without switching the current branch.
+- Research/decisions: Before section 2 searched full README push/rejection/default
+  coverage and read the existing relationship/index context. Read current
+  https://git-scm.com/docs/git-push selection, output, push rules and fast-forward
+  passages from the directly fetched document. Read Pro Git Contributing to a
+  Project's actual small-team different-files race; transfer its state progression,
+  not historical branch names/strategy or broad pull-default assumptions. Sources
+  checked 2026-11-30 via the documented curl fallback. Current 2.56.1 execution
+  corroborates behavior. Reuse JavaScript promise-chaining calibration for failure
+  boundaries and holes/undefined for distinct observed reference states.
+- Files touched: New G05-2.1 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual section/entry, fetch/triangle/merge/semantic owners,
+  current primary/teaching citations and return navigation.
+- Verification: Complete fence passed with Git 2.56.1/Bash 5.3.9. Bob's push was
+  rejected (fetch first), preserving local Bob and remote Alice tips. Fetch showed
+  1/1 divergence; merge had the expected ordered parents and both intended files.
+  Dry run retained remote Alice tip; actual push published exact merge while
+  Alice's local main stayed fixed. Different-name creation updated co/review only
+  while Bob remained on main. All assertions, links, numbered sections and diff
+  checks passed. No hosted-policy, WAN performance or reservation claim.
+- Remaining: 104 units beginning G05-2.2, then every later row in revision 1.

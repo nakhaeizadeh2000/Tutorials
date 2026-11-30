@@ -25,4 +25,12 @@ This domain is in progress; only implemented lessons are listed.
 2. **Synchronize a clean main through separate learning and publication steps:** Fetch from the team, integrate deliberately and update the contributor copy explicitly.
 3. **Publish an isolated proposal without claiming original-project integration:** Set the topic's tracking relationship while verifying the team target stays unchanged.
 
+## 2. Exchanging work
+
+### [2.1. Push destinations and non-fast-forward rejection](<sections/2. Exchanging work/2.1. Push destinations and non-fast-forward rejection.md>)
+
+1. **Choose the repository, source and destination explicitly:** Publish a selected branch under an intentional remote name and explain configuration-dependent defaults.
+2. **Read a rejection as evidence about the attempted update:** Distinguish ancestry rejection from remote refusal and verify preserved state.
+3. **Integrate both changes before retrying publication:** Reproduce a two-clone race, inspect a dry run and preserve both writers' changes.
+
 [← Back to Git and GitHub](<../README.md>)
