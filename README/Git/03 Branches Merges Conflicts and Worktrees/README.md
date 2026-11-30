@@ -14,4 +14,10 @@ first. This domain is in progress; only implemented lessons are listed.
 3. **Rename and delete local names with an explicit retention check:** Inspect ancestry and understand the upstream used by deletion safeguards.
 4. **Preview upstream-aware cleanup on the current baseline:** Exercise Git 2.56 cleanup eligibility and a retained-branch exemption.
 
+### [1.2. Detached and unborn HEAD in practice](<sections/1. Branch state/1.2. Detached and unborn HEAD in practice.md>)
+
+1. **Distinguish a branch awaiting its first commit from a detached checkout:** Query the selected name and existing revision separately.
+2. **Preserve a detached experiment before leaving it:** Name the new tip while verifying main remains unchanged.
+3. **Start an independent root without confusing it with erasure:** Inspect orphan checkout and parentless recording while retaining the original history.
+
 [← Back to Git and GitHub](<../README.md>)

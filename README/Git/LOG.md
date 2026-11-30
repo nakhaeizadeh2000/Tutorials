@@ -1067,3 +1067,25 @@ Entries below record actual checks immediately after each unit, before advancing
   Expected stderr inspected. All root/Git links, required headings and diff checks
   passed. Remote freshness/refspec variants explicitly remain unexecuted here.
 - Remaining: 125 units beginning G03-1.2, then every later row in revision 1.
+
+#### G03-1.2 — Detached and unborn HEAD in practice
+
+- Done: Wrote name-versus-revision diagnosis, retained detached experiment and
+  independent-root lab with explicit preservation/erasure distinctions.
+- Research/decisions: Section-1 vocabulary/DRY/source map carries forward.
+  Inspected current git-switch detached/orphan behavior and git-checkout's full
+  detached-HEAD lifecycle section; use switch for the operations and avoid
+  generalizing checkout's different orphan behavior. Evaluated Julia Evans
+  terminology/error pedagogy remains relevant. Comparable JavaScript holes/
+  undefined reference distinguishes two empty-looking states through queries.
+- Files touched: New G03-1.2 leaf, domain 03 README and this active LOG.
+- Links fixed / added: Domain entry, exact vocabulary/lifecycle/init/parent
+  owners, current primary citations and return navigation.
+- Verification: Complete fence executed with Git 2.56.1/Bash 5.3.9. Named initial
+  main had no revision; detached view had no branch label and original contents;
+  experiment commit did not move main, new branch retained it. Orphan removed
+  tracked note, awaited first commit, then recorded a parentless notice; main
+  tip/content retained and final status empty. All assertions, output explanations,
+  relative links, required sections and diff checks passed. Reflog/expiry behavior
+  is an explicit later owner, not a simulated recovery claim here.
+- Remaining: 124 units beginning G03-2.1, then every later row in revision 1.
