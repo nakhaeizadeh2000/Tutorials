@@ -16,4 +16,10 @@ Turn a recurring documentation review into a versioned skill with a deterministi
 2. **Create a small portable skill package** — Separate the core procedure, a reference and an executable checker.
 3. **Test the package at the appropriate boundary** — Run good and bad checker inputs and define what a later host test must observe.
 
+### [1.3. Skill invocation and distribution](<sections/1. Skill design/1.3. Skill invocation and distribution.md>)
+
+1. **Install locally and verify discovery** — Put the sample in a disposable repository and confirm the client lists the intended package.
+2. **Test explicit and automatic invocation independently** — Observe skill selection and execution on positive and adjacent prompts.
+3. **Package shared use with clear dependencies** — Document permissions and differences across local and hosted surfaces.
+
 [← Back to track](<../README.md>)
