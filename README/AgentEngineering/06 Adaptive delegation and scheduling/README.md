@@ -36,4 +36,10 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Reject late or incompatible results** — Simulate duplicate submission, expiry, cancellation and a failed join.
 3. **Keep usable partial evidence** — Report verified branches without implying the whole task passed.
 
+### [2.3. Compare fixed dynamic and single agent runs](<sections/2. Scheduler under pressure/2.3. Compare fixed dynamic and single agent runs.md>)
+
+1. **Compare policies on the same review set** — Define a single worker, a fixed team and an adaptive condition under equal ceilings.
+2. **Measure the effect of a missed escalation** — Run a fixture comparison with normal, complex and misclassified requests.
+3. **Tune a policy from failures as well as successes** — Explain when to add a worker and when more work changes little.
+
 [← Back to track](<../README.md>)
