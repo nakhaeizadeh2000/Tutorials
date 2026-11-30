@@ -3,7 +3,7 @@
 Select the files and contents that belong to a change, inspect the proposed
 snapshot and leave an understandable record for a reviewer. Complete the
 [foundations domain](<../01 Foundations and a Reproducible Git Environment/README.md>)
-first. This domain is in progress; only implemented lessons are listed.
+first. All nine lessons in this domain are complete.
 
 ## 1. Selecting project contents
 
@@ -60,5 +60,13 @@ first. This domain is in progress; only implemented lessons are listed.
 1. **Set acceptance criteria from the requested result:** Preserve unrelated work and exclude generated output while recording two justified purposes.
 2. **Diagnose the prepared result independently of working files:** Expose a staged defect despite a passing working-script check and repair selection deliberately.
 3. **Record two purposes and give an evidence-based handoff:** Verify recorded contents, remaining local work and the exact scope of checks.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of snapshot preparation](<sections/5. Overlaps to avoid/5.1. Boundaries of snapshot preparation.md>)
+
+1. **Use the precise owner for a preparation question:** Route selection, comparisons, metadata and recorded inspection to their full explanations.
+2. **Separate preparation from recovery and collaboration:** Identify later workflows without inferring shared or historical results from local selection.
+3. **Route a mixed request using the supplied evidence:** Distinguish latest-snapshot membership, historical retention and another clone's revision.
 
 [← Back to Git and GitHub](<../README.md>)

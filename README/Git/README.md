@@ -16,6 +16,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | # | Module |
 |---|---|
 | 1 | [Foundations and a reproducible Git environment](<01 Foundations and a Reproducible Git Environment/README.md>) — complete |
-| 2 | [Deliberate changes and reviewable commits](<02 Deliberate Changes and Reviewable Commits/README.md>) — in progress |
+| 2 | [Deliberate changes and reviewable commits](<02 Deliberate Changes and Reviewable Commits/README.md>) — complete |
 
 [← Back to Tutorials](<../../README.md>)

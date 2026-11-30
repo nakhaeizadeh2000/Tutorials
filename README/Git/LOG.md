@@ -1022,3 +1022,24 @@ Entries below record actual checks immediately after each unit, before advancing
   assertions and explained output matched. All root/Git relative links, required
   headings and diff checks passed. No broader suite or hosted checks claimed.
 - Remaining: 127 units beginning G02-5.1, then every later row in revision 1.
+
+#### G02-5.1 — Boundaries of snapshot preparation
+
+- Done: Wrote the domain-ending ownership map and evidence-routing packet with
+  a teammate-revision variation; completed all nine approved domain-02 leaves.
+- Research/decisions: Read domain 02 index and prior foundations boundary;
+  existing snapshot/integration vocabulary and evaluated primary command taxonomy
+  anchor the boundaries. Reuse the full earlier operational explanations. The
+  comparable JavaScript Fundamentals boundary calibration supplies precise owner
+  navigation. Future recovery/collaboration/history domains remain prose routes
+  without absent-file links. No new version-sensitive operation introduced.
+- Files touched: New G02-5.1 leaf, domain 02 README, Git README and active LOG.
+- Links fixed / added: Actual overlap entry and precise existing owners; domain
+  and track truthfully mark domain 02 complete. No other track changed.
+- Verification: All root/Git relative links and numbered required sections passed
+  the checker; git diff --check passed. Read all three promises and reasoned both
+  packet variants against the stated evidence. Compared domain inventory against
+  the nine approved G02 rows and their unit evidence; no missing leaf is indexed.
+  This boundary leaf is a constructed reasoning exercise, not live history
+  removal, transport or delivery verification.
+- Remaining: 126 units beginning G03-1.1, then every later row in revision 1.
