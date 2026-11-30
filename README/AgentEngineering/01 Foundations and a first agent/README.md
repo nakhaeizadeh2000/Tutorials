@@ -30,4 +30,10 @@ Trace a small support assistant from a user request to a result you can verify. 
 2. **Connect two model turns through the harness** — Run a TypeScript fixture that feeds an observation back and returns the resulting artifact.
 3. **Verify which calls actually occurred** — Assert the order of events and stop invalid proposals before lookup.
 
+### [2.3. Diagnose the first failed run](<sections/2. First execution/2.3. Diagnose the first failed run.md>)
+
+1. **Locate the last established outcome** — Distinguish a policy decision, a failed lookup and a supported or unsupported claim.
+2. **Reproduce failure with a small trace** — Inject distinct failures and assert which tool calls and observations actually occurred.
+3. **Choose a recovery action from the evidence** — Decide when to clarify, retry a read or reject the answer.
+
 [← Back to track](<../README.md>)
