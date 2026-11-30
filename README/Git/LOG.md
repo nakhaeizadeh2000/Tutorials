@@ -1967,3 +1967,25 @@ Entries below record actual checks immediately after each unit, before advancing
   proposal/main fixed. Final clean state, links, required headings and diff checks
   passed. No push, actual review approval, release or deployment performed.
 - Remaining: 90 units beginning G06-5.1, then every later row in revision 1.
+
+#### G06-5.1 — Boundaries of history editing
+
+- Done: Wrote domain-ending operation/verification map and matching-tree/rejected-
+  publication/maintenance-provenance packet with target-check and moved-original
+  variations. Completed all nine approved domain-06 leaves.
+- Research/decisions: Read current domain index and searched repository-wide
+  history-editing/filtering coverage. Reuse previously read JavaScript Fundamentals
+  boundary calibration for precise owner navigation, excluding stale planned-track
+  claims. Existing primary series/lease/reference/metadata evidence supports this
+  synthesis; future investigation/review/release/filtering domains remain explicit
+  prose study routes without absent-file links. No new service policy asserted.
+- Files touched: New G06-5.1 leaf, domain 06 and Git READMEs, active LOG.
+- Links fixed / added: Actual overlap entry and exact existing operational/
+  vocabulary owners; domain and track truthfully mark 06 complete.
+- Verification: Root/Git links, required numbered sections and git diff --check
+  passed. Python inventory matched all nine approved G06 outcomes and actual
+  domain entries. Read all three promises and packet variations against stated
+  evidence: target check narrows only target uncertainty, and actual IDs override
+  backup-like names. No publication/recovery/incident action executed in this
+  static exercise. Prior per-unit labs remain actual execution evidence.
+- Remaining: 89 units beginning G07-1.1, then every later row in revision 1.

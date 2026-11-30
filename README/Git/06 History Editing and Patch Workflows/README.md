@@ -3,8 +3,8 @@
 Revise and transfer a change series while preserving its purpose and recovery
 evidence. Complete [remote collaboration](<../05 Remotes Authentication and Distributed Collaboration/README.md>)
 first, especially the distinction between ordinary integration and coordinated
-replacement of published history. This domain is in progress; only existing
-lessons are linked below.
+replacement of published history. This domain is complete for the track's
+initial baseline. Its execution evidence covers local series and patch workflows.
 
 ## 1. Replay and relocation
 
@@ -61,5 +61,13 @@ lessons are linked below.
 1. **Turn feedback into a target series and maintenance contract:** Retain originals and define separate proposal/maintenance acceptance criteria.
 2. **Rebuild the proposal and verify its retained boundaries:** Fold the correction, compare distinct bases and document actual old-to-new mappings.
 3. **Backport only the required purpose and defend the rewrite decision:** Preserve maintenance behavior and justify replacement versus a follow-up commit.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of history editing](<sections/5. Overlaps to avoid/5.1. Boundaries of history editing.md>)
+
+1. **Route series corrections to the precise operation and verification owner:** Distinguish retained originals, selection, revised records and transfer artifacts.
+2. **Separate local preparation from publication, release policy and whole-repository operations:** Choose the required collaboration/recovery evidence without expanding a local rewrite claim.
+3. **Explain a revised-series handoff without discarding useful evidence:** Interpret matching final trees, a rejected shared update and unverified maintenance attribution.
 
 [← Back to Git and GitHub](<../README.md>)
