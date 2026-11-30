@@ -42,4 +42,12 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Test a representative difference** — Check whether a fixed and selective route return the same facts with different tool-call counts.
 3. **Record the decision and its trigger for change** — Use the observed result to choose a design and specify what new evidence would change it.
 
+## 3. Overlaps to avoid
+
+### [3.1. Runtime boundaries](<sections/3. Overlaps to avoid/3.1. Runtime boundaries.md>)
+
+1. **Route asynchronous and service questions** — Find the owners of concurrency, signal propagation and idempotent API contracts.
+2. **Diagnose a cancelled run without guessing** — Identify the active boundary from a trace with a lost response and an unknown effect.
+3. **Choose an appropriate replay and run check** — Decide what can be verified locally and what needs service evidence.
+
 [← Back to track](<../README.md>)
