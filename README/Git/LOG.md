@@ -725,3 +725,28 @@ Entries below record actual checks immediately after each unit, before advancing
   numbered required headings passed; `git diff --check` passed. Actual output
   matched the lesson's state/role explanation; no remote service contacted.
 - Remaining: 139 units beginning G01-2.2, then every later row in revision 1.
+
+#### G01-2.2 — Configuration scopes identity and effective settings
+
+- Done: Wrote a synthetic global/local/command precedence lab, included-file
+  origin example and identity/authentication distinction; indexed the leaf.
+- Research/decisions: Refined section-2 configuration source selection using
+  https://git-scm.com/docs/git-config (scopes, includes, environment, current
+  set/get forms) and https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+  (identity motivation and origin inspection). Read original practitioner survey
+  https://jvns.ca/blog/2024/02/16/popular-git-config-options/ for personal/work
+  identity and preference trade-offs; corroborated with current config reference
+  rather than adopting its favorite settings. All checked 2026-11-30. Modern
+  worktree include conditions are acknowledged and owned by G03-3.2. Comparable
+  JavaScript reference: Engines/runtimes/hosts for layer attribution, plus the
+  holes distinction for a one-condition variation. No unrelated owner changed.
+- Files touched: New G01-2.2 leaf, domain 01 README and this active LOG.
+- Links fixed / added: Domain entry, preceding initialization and editor/pager
+  owner links, primary/practitioner citations and return link.
+- Verification: Executed the full Bash fence on Git 2.56.1/Bash 5.3.9. Observed
+  Global Demo → local Local Demo → command One Command Demo → Local Demo;
+  included email reports local scope and the scratch file origin; unsetting the
+  local name restores Global Demo. Compared origin/scope tabs and dynamic paths
+  against the declared output. All relative links and required headings passed
+  the checker; `git diff --check` passed. Normal global/system files untouched.
+- Remaining: 138 units beginning G01-3.1, then every later row in revision 1.

@@ -32,4 +32,10 @@ or hosting account is required. This domain is in progress.
 2. **Identify the repository from inside a nested directory:** Use Git's queries instead of inferring the metadata location from a folder name.
 3. **Distinguish editable checkouts from bare repository storage:** Recognize an expected working-tree operation failure and choose the appropriate repository role.
 
+### [2.2. Configuration scopes identity and effective settings](<sections/2. Repository setup/2.2. Configuration scopes identity and effective settings.md>)
+
+1. **Choose a setting's scope and inspect the effective value:** Trace global, local and command-specific values without changing normal user configuration.
+2. **Follow included settings instead of editing the first visible file:** Distinguish origin, scope and persistence when a repository includes another file.
+3. **Separate recorded identity from authentication:** Choose appropriate metadata without confusing it with service access or rewriting existing commits.
+
 [← Back to Git and GitHub](<../README.md>)
