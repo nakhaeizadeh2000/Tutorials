@@ -42,4 +42,12 @@ Turn a recurring documentation review into a versioned skill with a deterministi
 2. **Score recorded runs independently** — Report selection errors separately from missing process and artifact evidence.
 3. **Protect the interface across upgrades** — Compare revisions on preserved cases before changing the description, script or result format.
 
+## 3. Overlaps to avoid
+
+### [3.1. Skill and repository boundaries](<sections/3. Overlaps to avoid/3.1. Skill and repository boundaries.md>)
+
+1. **Identify portable and host-specific inputs** — Place skill procedures, invocation settings and workspace permissions with their owners.
+2. **Diagnose a packaging or policy failure** — Use a concrete review to locate discovery, runtime dependencies and enforcement.
+3. **Plan a transfer between surfaces** — Choose which artifact to keep and which assumptions to test again.
+
 [← Back to track](<../README.md>)
