@@ -30,4 +30,10 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Run a typed client and tool server** — Exchange JSON-RPC messages over a real local stdio connection.
 3. **Check application identity and tool output** — Test a rejected revision, a blocked role and the expected structured result.
 
+### [2.2. A2A remote-agent tasks](<sections/2. Tool and agent interoperability/2.2. A2A remote-agent tasks.md>)
+
+1. **Discover a remote agent's contract** — Read its advertised interface, skill and authentication requirement.
+2. **Exchange task state and artifacts** — Run a loopback HTTP client against a representative A2A 1.0 task service.
+3. **Check task ownership and cancellation** — Verify that another caller cannot read a result and that a cancelled task carries no completed artifact.
+
 [← Back to track](<../README.md>)
