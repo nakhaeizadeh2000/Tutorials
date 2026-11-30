@@ -675,3 +675,28 @@ Entries below record actual checks immediately after each unit, before advancing
   checks; `git diff --check` passed. Platform installs and GUI windows were not
   executed; they are labeled documentation guidance, not tested integrations.
 - Remaining: 141 units beginning G01-1.3, then every later row in revision 1.
+
+#### G01-1.3 — Command-line essentials for isolated Git labs
+
+- Done: Wrote the Bash prerequisite with temporary folders, quoting, replacement
+  versus append, deliberate failure and immediate exit-status interpretation.
+- Research/decisions: Refined shell-prerequisite search and read existing files/
+  locations and streams/exit-code vocabulary owners. Bash manual search content
+  at https://www.gnu.org/software/bash/manual/bash.html supplied quoting,
+  redirection and status semantics; a separate Quoting node request timed out,
+  so no claim to have retrieved that node. Inspected Software Carpentry's original
+  https://swcarpentry.github.io/shell-novice/03-create.html for staged filesystem
+  practice; selected file-operation pedagogy, not a general shell curriculum.
+  Relevant passages compared with Bash 5.3.9 execution. JavaScript holes versus
+  undefined is the variation/observable-difference reference; its legacy engine
+  performance claims were not transferred.
+- Files touched: New G01-1.3 leaf, domain 01 README and this active LOG.
+- Links fixed / added: Domain entry, prior environment lesson and two precise
+  existing file/process vocabulary targets; all targets exist.
+- Verification: `/tmp/tutorial-git-check.py <leaf>` executed both complete Bash
+  fences in a temporary outer cwd with Bash 5.3.9. Observed generated path, original
+  Sunday contents, intended two missing-path diagnostics, failure branch, replaced
+  Sunday/appended Monday contents and read status 0. Required headings/numbering
+  and every root/Git relative link passed. Reviewed promises and expected stdout
+  against actual results; no repository operations or hosted tests implied.
+- Remaining: 140 units beginning G01-2.1, then every later row in revision 1.

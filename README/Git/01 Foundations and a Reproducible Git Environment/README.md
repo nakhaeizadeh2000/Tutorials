@@ -18,4 +18,10 @@ or hosting account is required. This domain is in progress.
 2. **Find help without confusing a viewer failure with a Git failure:** Distinguish available commands, compact usage and full documentation.
 3. **Verify an editor and a pager you can operate:** Test scratch-file editing and inspect Git's command-specific selections.
 
+### [1.3. Command-line essentials for isolated Git labs](<sections/1. Tools and environment/1.3. Command-line essentials for isolated Git labs.md>)
+
+1. **Create an isolated execution context:** Use a fresh temporary folder and understand the limits of a subshell.
+2. **Control arguments and file writes deliberately:** Quote paths, distinguish replacement from appending and repair a split-path failure.
+3. **Read the operation's status before choosing the next step:** Capture the intended exit status and separate it from printed output.
+
 [← Back to Git and GitHub](<../README.md>)
