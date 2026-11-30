@@ -36,4 +36,10 @@ Build a decision memo in ChatGPT or Codex, then implement the same workflow as a
 2. **Add or release a reviewer from feedback** — Use evidence and reserved capacity to decide whether another role has useful work.
 3. **Interpret the comparison at the right level** — Separate policy correctness from real provider quality and usage.
 
+### [2.3. Evidence arbitration and a review handoff](<sections/2. Multi-provider version/2.3. Evidence arbitration and a review handoff.md>)
+
+1. **Reproduce the supporting citation** — Check the exact source version and observation before accepting a claim.
+2. **Preserve genuine disagreement** — Return a blocked decision when two equally scoped records disagree.
+3. **Pause before publishing** — Bind a proposed action to the reviewed memo and require explicit authorization.
+
 [← Back to track](<../README.md>)
