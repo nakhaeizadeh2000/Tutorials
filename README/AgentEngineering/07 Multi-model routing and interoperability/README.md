@@ -16,4 +16,10 @@ Choose a compatible model and effort for each task. Start with a GPT-only policy
 2. **Test three adapters with recorded shapes** — Normalize provider-specific text and failure results without credentials.
 3. **Run and verify a single-provider smoke test** — Use explicit authorization and versions, and keep wire behavior visible.
 
+### [1.3. Escalation fallback and failover](<sections/1. Selecting and swapping models/1.3. Escalation fallback and failover.md>)
+
+1. **Respond to the cause of failure** — Distinguish a missing source, a reasoning failure, provider pressure and unknown mutation outcome.
+2. **Increase GPT reasoning effort from feedback** — Run a bounded OpenAI-only policy that escalates after a concrete verifier finding.
+3. **Keep failover inside policy** — Reject cross-provider data transfers and unsafe write retries.
+
 [← Back to track](<../README.md>)
