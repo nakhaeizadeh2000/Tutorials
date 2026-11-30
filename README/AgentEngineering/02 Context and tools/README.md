@@ -42,4 +42,12 @@ Build the context and tool boundaries for a support assistant. You will track wh
 2. **Resume a simulated long run** — Use compacted context and reload the current source before validating a claim.
 3. **Choose what must remain inspectable** — Plan how to recover exact sources and distinguish a provider's opaque state from application records.
 
+## 3. Overlaps to avoid
+
+### [3.1. Context and tool boundaries](<sections/3. Overlaps to avoid/3.1. Context and tool boundaries.md>)
+
+1. **Route source, format and permission questions** — Find the existing owners of retrieval, JSON contracts and authorization.
+2. **Diagnose a mixed request in order** — Use separate evidence for source currency, structured output and action authority.
+3. **Choose where to deepen the harness** — Identify which improvements belong to the loop and which belong to the evidence layer.
+
 [← Back to track](<../README.md>)
