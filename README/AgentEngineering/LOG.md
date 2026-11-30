@@ -239,3 +239,16 @@ Sources were consulted for the proposal on 2026-12-01. Pin versions and refine t
 ### Implementation order after approval
 
 Register the live track index first. Proceed through Domains 01–12 in order, one leaf and affected indexes per unit, with the evidence recorded before its commit. Use domain-specific JavaScript references in addition to the initial calibration. The engine/host sample informs model/harness distinctions, sparse arrays informs observable contrasts among orchestration modes, and promise chaining informs traceable transitions and failure propagation. Every teaching leaf includes the required Common confusion, Performance note and Mentor note sections, then Cross-links when needed. Run each executable example in its declared environment and record simulated and live checks with their actual scope.
+
+## [2026-12-01 00:17] Session 2 — Implement the approved curriculum
+
+- Status: IN PROGRESS
+- Context read: Complete root PROMPT.md, AGENTS.md, README.md, .tutorial/WORKFLOW.md, .tutorial/QUALITY.md, the tutorial-continue skill and AgentEngineering/LOG.md. Verified revision 1 against commit 5a353927 and confirmed the track has only a proposal log on disk. The track index, domain indexes and teaching files are absent.
+- Plan: Phase: EXECUTION. First publish the track index and the root entry. Then implement all 83 outcomes from revision 1 in Domains 01–12 in their recorded order. Each leaf and affected indexes are verified, logged and committed before the next unit.
+- Approval: Approved in the 2026-12-01 user turn, which explicitly approves revision 1, starts Agent and Harness Engineering in the same order and directs completion of the full program. The user also explicitly directs the program to use several practical projects and requests a ChatGPT/OpenAI-only example that assigns GPT models and reasoning effort based on task, difficulty and feedback.
+- Done: Recovered the complete approved proposal and verified the starting Git and disk state.
+- Decisions: Exercise the approved outcomes with a read-only order or support assistant (01–03), a documentation/CI review skill on a disposable repository (04–05), a support triage queue (06), GPT-only routing with task and feedback-based effort escalation (07–08), the native and cross-provider Think Tank (08), a durable document review service (09–10), and a comparative evaluation suite and operational case study (11–12). Keep the ChatGPT-native controls distinct from the programmatic Responses API policy. Use local fixtures for repeatable checks and identify any live checks separately. These exercise contexts preserve the approved sequence and outcomes.
+- Files touched: README/AgentEngineering/LOG.md.
+- Links fixed / added: None yet.
+- Verification: Verified clean starting worktree and staging, proposal commit 5a353927 and absence of the track index or lessons. Node.js reports v24.22.3.
+- Next steps: Register the track index, then implement 01.1.1 Model, workflow, agent and harness.
