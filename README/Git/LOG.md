@@ -1446,3 +1446,23 @@ Entries below record actual checks immediately after each unit, before advancing
   sections and diff checks passed. No repair commit or recovery of an unsaved
   buffer claimed; remaining selected scope is explicitly part of the handoff.
 - Remaining: 109 units beginning G04-5.1, then every later row in revision 1.
+
+#### G04-5.1 — Boundaries of local recovery
+
+- Done: Wrote preservation/custody ownership map and scoped recovery handoff
+  packet with clone-receipt variation; completed all nine approved domain-04 leaves.
+- Research/decisions: Read complete domain index and existing collaboration/
+  release boundary. Reuse evaluated source-versus-external-state evidence and
+  precise local owners; do not copy the vocabulary boundary's now-historical
+  planned-Git wording. JavaScript Fundamentals boundary calibration transfers
+  exact navigation and fitting next study. Future remote/integrity/backup work
+  remains prose guidance without absent-file links.
+- Files touched: New G04-5.1 leaf, domain 04 and Git READMEs, active LOG.
+- Links fixed / added: Actual overlap entry and precise existing owners; domain
+  and track truthfully mark recovery complete. Other tracks remain unchanged.
+- Verification: All root/Git links, required numbered sections and diff checks
+  passed. Read all promises and packet variants against supplied evidence;
+  inspected domain inventory against nine approved G04 outcomes and recorded
+  unit checks. This constructed boundary exercise runs no remote transfer,
+  service/data restoration or backup verification.
+- Remaining: 108 units beginning G05-1.1, then every later row in revision 1.

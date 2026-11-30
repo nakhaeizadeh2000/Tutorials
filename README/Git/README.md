@@ -18,6 +18,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 1 | [Foundations and a reproducible Git environment](<01 Foundations and a Reproducible Git Environment/README.md>) — complete |
 | 2 | [Deliberate changes and reviewable commits](<02 Deliberate Changes and Reviewable Commits/README.md>) — complete |
 | 3 | [Branches merges conflicts and worktrees](<03 Branches Merges Conflicts and Worktrees/README.md>) — complete |
-| 4 | [Undo recovery and interrupted work](<04 Undo Recovery and Interrupted Work/README.md>) — in progress |
+| 4 | [Undo recovery and interrupted work](<04 Undo Recovery and Interrupted Work/README.md>) — complete |
 
 [← Back to Tutorials](<../../README.md>)

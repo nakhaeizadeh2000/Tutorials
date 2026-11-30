@@ -3,7 +3,7 @@
 Choose repairs from the state to preserve, then verify what actually changed.
 Distinguish file corrections, recorded-history corrections and recovery evidence.
 Complete [branches and integration](<../03 Branches Merges Conflicts and Worktrees/README.md>)
-first. This domain is in progress; only implemented lessons are listed.
+first. All nine lessons in this domain are complete.
 
 ## 1. Working-tree corrections
 
@@ -60,5 +60,13 @@ first. This domain is in progress; only implemented lessons are listed.
 1. **Inventory the records and state the preservation contract:** Identify recorded, prepared, working and absent recovery inputs.
 2. **Rescue the correction and replace only its intended destinations:** Repair a report/instructions and remove accidental generated selection without losing other work.
 3. **Give a scoped handoff and reject a destructive shortcut:** Verify retained states and explain why a blind hard-reset alias fails the task.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of local recovery](<sections/5. Overlaps to avoid/5.1. Boundaries of local recovery.md>)
+
+1. **Choose the existing owner from what must be preserved:** Route file, reference, compensation and interruption repairs precisely.
+2. **Separate local records from shared custody and external effects:** Distinguish collaboration, repository integrity and service/data recovery.
+3. **Revise a recovery claim only as far as the evidence supports:** Keep proven local progress while identifying remaining clone, artifact and missing-input questions.
 
 [← Back to Git and GitHub](<../README.md>)
