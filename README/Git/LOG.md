@@ -1300,3 +1300,27 @@ Entries below record actual checks immediately after each unit, before advancing
   all links, numbered sections and diff checks passed. No nested-repository or
   concurrent-generator deletion was performed; those limits are explicit.
 - Remaining: 115 units beginning G04-2.1, then every later row in revision 1.
+
+#### G04-2.1 — Reset modes and their preservation boundaries
+
+- Done: Wrote isolated soft/mixed/hard state comparison, path-limited index
+  form, ORIG_HEAD/retained-reference checks and untracked obstruction overwrite.
+- Research/decisions: Before section 2 searched complete repo for Git-reset/
+  ORIG_HEAD coverage; existing restore/diff/branch owners remain linked. Refined
+  current git-reset mode/path/ORIG_HEAD and --merge/--keep preconditions. Pro Git
+  Reset Demystified supplies state progression; explicitly reject its overbroad
+  hard-only danger statement and branch-erasure shortcuts. Julia Evans terminology
+  input remains relevant. JavaScript holes/undefined calibration transfers
+  same-input, one-operation variation with observed state tables.
+- Files touched: New G04-2.1 leaf, domain 04 README and this active LOG.
+- Links fixed / added: Actual recorded-history section/entry, restore/cleanup/
+  branch/diff owners, primary/teaching citations and return navigation.
+- Verification: Both full fences passed on Git 2.56.1/Bash 5.3.9. Path reset kept
+  HEAD=v2/work=v4 while index=v1; reseeded cases gave soft v1/v3/v4, mixed
+  v1/v1/v4 and hard v1/v1/v1. Each ORIG_HEAD and retained branch still identified
+  committed v2; unobstructing draft survived. Separate hard reset overwrote the
+  untracked returning path with its target's recorded content. Every assertion
+  and explained status matched. All root/Git links, numbered sections and diff
+  checks passed. Actual loss was intentional dummy fixture content only; no
+  external refs or shared history changed.
+- Remaining: 114 units beginning G04-2.2, then every later row in revision 1.
