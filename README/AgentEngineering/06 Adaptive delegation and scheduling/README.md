@@ -16,4 +16,10 @@ Build a support triage scheduler that chooses workers by capability and expected
 2. **Reuse capacity and cancel surplus work** — Exercise direct handling, worker reuse, specialist launch and cancellation.
 3. **Close the lifecycle from observed state** — Release the slot only after cleanup or a recorded terminal worker outcome.
 
+### [1.3. Concurrency depth time and spend caps](<sections/1. Allocation policies/1.3. Concurrency depth time and spend caps.md>)
+
+1. **Bound separate dimensions of work** — Define the effect of concurrency, nesting, inherited deadlines and spending.
+2. **Reserve before starting a child** — Test overlapping admissions against the same budget.
+3. **Settle usage and reject exhausted work** — Release capacity at observed completion and keep actual charges.
+
 [← Back to track](<../README.md>)
