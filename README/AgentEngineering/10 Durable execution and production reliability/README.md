@@ -9,4 +9,9 @@ Turn the document reviewer into a recoverable, observable service with persisted
 1. **Persist the evidence needed to resume** — Store tenant, run, policy version, status and artifact in an atomic checkpoint.
 2. **Restart a process after a committed checkpoint** — Run a local on-disk fixture and check the owner, artifact and revision recovered by a different process.
 
+### [1.2. Idempotency orchestration history and replay](<sections/1. State and recovery/1.2. Idempotency orchestration history and replay.md>)
+
+1. **Reconcile before repeating an external effect** — Use a stable scoped idempotency key and retrieve the status of an earlier request.
+2. **Replay Temporal history without calling the tool** — Run two histories in a pinned local server and check activity counts during replay.
+
 [← Back to track](<../README.md>)
