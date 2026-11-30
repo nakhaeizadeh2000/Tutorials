@@ -42,4 +42,11 @@ Build a decision memo in ChatGPT or Codex, then implement the same workflow as a
 2. **Preserve genuine disagreement** — Return a blocked decision when two equally scoped records disagree.
 3. **Pause before publishing** — Bind a proposed action to the reviewed memo and require explicit authorization.
 
+## 3. Overlaps to avoid
+
+### [3.1. Think Tank boundaries](<sections/3. Overlaps to avoid/3.1. Think Tank boundaries.md>)
+
+1. **Locate where each Think Tank rule belongs** — Place discovery, worker policy, evidence and approvals in independently testable components.
+2. **Choose a mode for three projects** — Match the runtime and safeguards to scope and consequences.
+
 [← Back to track](<../README.md>)
