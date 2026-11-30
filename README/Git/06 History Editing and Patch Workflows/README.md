@@ -28,4 +28,10 @@ lessons are linked below.
 2. **Choose an interactive boundary and a dependency-aware replay plan:** Reorder, reword, drop and stop for editing through a reproducible real todo.
 3. **Verify the revised series and choose whether rewriting is appropriate:** Inspect exact records and retained originals before considering separate publication.
 
+### [2.2. Split squash fixup and autosquash](<sections/2. Preparing a change series/2.2. Split squash fixup and autosquash.md>)
+
+1. **Split a mixed commit without losing its unrecorded remainder:** Detect a broken selected boundary and record two checked purposes.
+2. **Combine related corrections while retaining the reason for the result:** Exercise real fixup/squash markers and autosquash with checks at retained boundaries.
+3. **Choose content and message fixups explicitly and verify the boundaries:** Explain marker semantics, rationale retention and the limits of final-tree equality.
+
 [← Back to Git and GitHub](<../README.md>)

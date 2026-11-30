@@ -1820,3 +1820,33 @@ Entries below record actual checks immediately after each unit, before advancing
   messages inspected. All links, numbered sections and diff checks passed. No
   published replacement, production editor automation or signature verification.
 - Remaining: 95 units beginning G06-2.2, then every later row in revision 1.
+
+#### G06-2.2 — Split squash fixup and autosquash
+
+- Done: Wrote a mixed-commit split with intentional selected-snapshot failure/
+  repair and a fixup+squash autosquash series with rationale retained and checks
+  at each resulting boundary. Documented distinct content/message marker choices.
+- Research/decisions: Section-2 ownership and selected/reset/interactive owners
+  carry forward; searched split/autosquash/fixup coverage. Read actual git-commit
+  fixup/amend/reword/squash descriptions, git-rebase autosquash/exec placement and
+  Pro Git Rewriting History's splitting passage. Sources:
+  https://git-scm.com/docs/git-commit,
+  https://git-scm.com/docs/git-rebase,
+  https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History. Current primary rules
+  and actual 2.56.1 runs corroborate the worked sequence; documented amend/reword
+  alternatives are not claimed as additional executions. Reuse JavaScript
+  promise-chaining calibration for failure boundary and explicit selected-snapshot
+  evidence rather than mental execution.
+- Files touched: New G06-2.2 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual entry, exact partial-selection/assessment/reset/
+  interactive owners, primary/teaching citations and return navigation.
+- Verification: Both full fences passed with Git 2.56.1/Bash 5.3.9. Working check
+  passed 09:00/on while incomplete selected opening/guide failed; repaired first
+  boundary passed 09:00/off, second 09:00/on. Two records retained exact original
+  final tree/ref. Real autosquash moved fixup/confirmation to target, kept contact
+  separate, ran two actual exec checks at 08:30 and retained final rationale/
+  decision file; final tree equaled original and retained old series. Expected
+  mismatch and missing-contact-at-parent diagnostics inspected. All links,
+  required headings and diff checks passed. No full application suite, all-marker
+  matrix, live publication or speed comparison claimed.
+- Remaining: 94 units beginning G06-2.3, then every later row in revision 1.
