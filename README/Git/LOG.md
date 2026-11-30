@@ -1763,3 +1763,32 @@ Entries below record actual checks immediately after each unit, before advancing
   skip/drop and empty-stop diagnostics. All links, required numbered sections
   and diff checks passed. No rewritten publication, full suite or scale timing.
 - Remaining: 97 units beginning G06-1.2, then every later row in revision 1.
+
+#### G06-1.2 — Rebase onto and preserve graph intent
+
+- Done: Wrote three independent labs for broad-versus-explicit selection,
+  flattening versus recreated merges and worktree-aware related branch updates.
+- Research/decisions: Section-1 repo search/ownership carries forward. Read actual
+  git-rebase onto/keep-base/fork-point/rebase-merges/cousin/update-refs passages and
+  Pro Git's stacked independent topic example; https://git-scm.com/docs/git-rebase
+  and https://git-scm.com/book/en/v2/Git-Branching-Rebasing. Read original GitHub
+  https://github.blog/open-source/git/highlights-from-git-2-38/ dependent-branch
+  section (2022 release context) for review-stack motivation, not whole-article
+  review or a mandate to enable its global preference. Current manual and 2.56.1
+  fixtures corroborate scope and checked-out exclusion. Reuse JavaScript holes/
+  undefined calibration for equal contents/different structure and promise tracing
+  for selected-state transitions. No automatic remote publication implied.
+- Files touched: New G06-1.2 leaf, domain 06 README and active LOG.
+- Links fixed / added: Actual entry, prior replay/merge/worktree/lease owners,
+  primary/educational/engineering citations and return navigation.
+- Verification: Three full fences passed with Git 2.56.1/Bash 5.3.9. Broad replay
+  included server and three records; explicit boundary moved two independent client
+  records and omitted server while retaining originals. Flattened head had one
+  parent; recreated merge had two/new ID with both parents descended from main,
+  equal fixture tree and retained original merge. Update-refs moved middle/alias
+  to exact new records; checked-out original branch/worktree stayed at old ID and
+  clean, without new-main file. Clean worktree removed retaining branch. All links,
+  required headings and diff checks passed. Added inspected source-only motivation
+  afterward without changing executable fences. Cousin alternatives/manual
+  merge-resolution replay and scale timing are not executed claims.
+- Remaining: 96 units beginning G06-2.1, then every later row in revision 1.
