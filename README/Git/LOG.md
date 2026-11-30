@@ -1512,3 +1512,30 @@ Entries below record actual checks immediately after each unit, before advancing
   inspected. All links, numbered sections and diff checks passed. Fixture seed
   push and bare-HEAD change are local simulation; no hosted migration claimed.
 - Remaining: 106 units beginning G05-1.3, then every later row in revision 1.
+
+#### G05-1.3 — Multiple remotes forks and triangular workflows
+
+- Done: Wrote three-repository contributor workflow with explicit learn/integrate/
+  publish boundaries and isolated proposal publication/tracking.
+- Research/decisions: Section-1 DRY and complete vocabulary ownership carry
+  forward. Current git-push refspec/set-upstream and git-remote distinct-destination
+  semantics anchor the operation. Read actual forking/contribution passages of
+  Pro Git Contributing to a Project for separate publication remote/topic purpose;
+  use current commands and no real mail. JavaScript engines/runtimes/hosts
+  calibration transfers repository-role versus local-name distinctions.
+- Research limitation/recovery: web__run began returning tool-level HTTP 404 on
+  open and retry search; alternate connector returned Unknown tool. Direct
+  urllib requests returned 403/timeouts. Read current git-push and Pro Git article
+  successfully via curl HTML/text extraction instead; GitHub fork page timed out
+  and was not freshly read. Hosted relationship/policies are not tested or newly
+  asserted; the explicitly labeled local model uses already-read vocabulary.
+- Files touched: New G05-1.3 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Domain entry, clone/fetch/vocabulary/review owners,
+  current primary/teaching citations and return navigation.
+- Verification: Complete fence passed on Git 2.56.1/Bash 5.3.9. Origin/upstream
+  URLs identified different bare repos; fetched team tip differed from old fork,
+  local FF then explicit fork-main push updated only intended boundaries. Topic
+  publication/tracking selected origin/co/proposal; contributor ref/content
+  matched, team main unchanged and team proposal ref absent. All links, numbered
+  sections and diff checks passed. No registered hosted fork/PR/access test.
+- Remaining: 105 units beginning G05-2.1, then every later row in revision 1.

@@ -19,4 +19,10 @@ This domain is in progress; only implemented lessons are listed.
 2. **Prune obsolete tracking names within the intended mapping:** Distinguish stale deletion from a branch outside a restricted fetch scope.
 3. **Handle a remote default-branch change without silently retargeting work:** Fetch the new alias target while keeping local branch/upstream decisions explicit.
 
+### [1.3. Multiple remotes forks and triangular workflows](<sections/1. Repository relationships/1.3. Multiple remotes forks and triangular workflows.md>)
+
+1. **Name the original project, contributor repository and local clone:** Inspect both remotes and their distinct learned branch states.
+2. **Synchronize a clean main through separate learning and publication steps:** Fetch from the team, integrate deliberately and update the contributor copy explicitly.
+3. **Publish an isolated proposal without claiming original-project integration:** Set the topic's tracking relationship while verifying the team target stays unchanged.
+
 [← Back to Git and GitHub](<../README.md>)
