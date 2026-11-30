@@ -572,3 +572,42 @@ engineering evidence together justify the domain boundaries and learning order.
   recover the full plan and verify current baseline/context, then begin G01-1.1
   and complete the track using the one-unit verification/log/commit loop. Do not
   ask for curriculum approval again or start any implementation work while waiting.
+
+## [2026-11-30 12:16] Session 3 — Execute the approved Git and GitHub curriculum
+
+- Status: IN PROGRESS
+- Context read: Complete PROMPT.md, AGENTS.md, shared WORKFLOW and QUALITY,
+  tutorial-continue SKILL, root README and this complete LOG in bounded chunks.
+  Recovered revision 1 and Session 2's standing approval from disk/Git. Read the
+  JavaScript index, Fundamentals index and calibration lessons identified in
+  Session 1; their pedagogy remains the comparison, not a factual authority.
+  Git track/domain indexes and lessons are absent; there is no partial unit.
+- Plan: Phase EXECUTION. Complete the entire approved revision 1 in its recorded
+  order: all 143 unit rows G01-1.1 through G15-4.1 in Session 1, across all 15
+  domains, including assessments, overlaps, ancestor navigation and verification.
+  Begin G01-1.1 and commit each verified leaf/index/log unit before the next.
+- Approval: APPROVED; carry forward the user's 2026-10-22 approval of the full
+  curriculum and subsequent in-track recommendations. The user's 2026-11-30
+  "continue" is the start instruction and releases WAITING_FOR_USER_START.
+  No renewed curriculum gate is pending. Other tracks and live external service
+  mutations remain outside authorship scope.
+- Done: Recovery verified; no implementation unit completed at opening.
+- Decisions: Official install listing checked 2026-11-30 reports Git 2.56.1,
+  a patch advance from the proposed 2.56.0 baseline. Integrate current stable
+  guidance into topical owners during initial authorship. System Git remains
+  2.53.0 and Bash is 5.3.9 on Linux x86_64; obtain a separate current binary for
+  current-version demonstrations and record the actual executed versions.
+  Direct execution; no delegation was authorized. Existing vocabulary ownership
+  and proposal boundaries carry forward; research is refined per section.
+- Files touched: Appended this execution entry to README/Git/LOG.md.
+- Links fixed / added: None at opening.
+- Verification: Starting `git status --short` was empty; `rg --files README/Git`
+  returned only LOG.md. Recent Git history matches the proposal and approval
+  checkpoints through `3c827091`. No examples or hosted tests run at opening.
+- Next steps: Commit opening; refine G01 section 1 sources/overlap, implement
+  G01-1.1 with existing-content-only ancestor indexes, verify and commit, then
+  advance in the complete approved order. Preserve closed Sessions 1 and 2.
+
+### Session 3 unit evidence
+
+Entries below record actual checks immediately after each unit, before advancing.
