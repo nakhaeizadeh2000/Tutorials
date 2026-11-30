@@ -1565,3 +1565,38 @@ Entries below record actual checks immediately after each unit, before advancing
   while Bob remained on main. All assertions, links, numbered sections and diff
   checks passed. No hosted-policy, WAN performance or reservation claim.
 - Remaining: 104 units beginning G05-2.2, then every later row in revision 1.
+
+#### G05-2.2 — Pull as an explicit integration choice
+
+- Done: Wrote independent policy comparisons for behind-only, unconfigured
+  divergence, explicit ff-only, merge, rebase and squash, plus dirty merge/rebase
+  refusal and preservation. Distinguished learned state from integration result.
+- Research/decisions: Section-2 ownership/repo search and evaluated Pro Git
+  small-team fetch/inspection reasoning carry forward. Read current
+  https://git-scm.com/docs/git-pull selection, ff/rebase/squash and autostash
+  passages. Actual 2.56.1 test distinguished unconfigured reconciliation request
+  from explicit ff-only refusal; initial squash-only attempt failed with the same
+  policy request. Corrected to --no-rebase --squash and removed assumed config
+  behavior not demonstrated. No failed attempt reported as passing.
+- Documentation cross-check: Raw v2.56.1 source timed out; versioned git-scm
+  2.56.0 route redirected to 2.55.0 and showed the same summary. Downloaded and
+  extracted matching git-man package (no install), version
+  1:2.56.1-0ppa1~ubuntu26.04.1, from the same Git-recommended PPA:
+  https://ppa.launchpadcontent.net/git-core/ppa/ubuntu/pool/main/g/git/git-man_2.56.1-0ppa1~ubuntu26.04.1_all.deb
+  SHA256 fbb2cd8d9bccbc9fcf77b5f95d0e9c99b204050d065fedf086c2802a176ef438.
+  Read git-pull's actual 2.56.1 man DESCRIPTION; it also summarizes default as
+  ff-only. Lesson explicitly separates that shorthand from observed diagnostics;
+  no claim that the website alone is ahead of installed docs. Reuse JavaScript
+  promise-chaining calibration for failure boundaries/retained state.
+- Files touched: New G05-2.2 leaf, domain 05 README and this active LOG.
+- Links fixed / added: Actual entry and precise fetch/push/stash/interruption
+  owners, primary/teaching citations and return navigation.
+- Verification: Corrected full fence passed with Git 2.56.1/Bash 5.3.9 across eight
+  clones. Refusals learned remote tip without moving local main; FF reused shared
+  ID; merge retained ordered parents; rebase replaced local ID with shared parent;
+  squash retained HEAD until ordinary single-parent commit, omitting incoming
+  ancestry. All successful contents and clean states matched; dirty cases retained
+  original index/tip and local edit; shared destination stayed fixed. All root/Git
+  links, required headings and diff checks passed; the final prose-only source
+  qualification was inspected. No hosted or exhaustive autostash matrix claimed.
+- Remaining: 103 units beginning G05-2.3, then every later row in revision 1.

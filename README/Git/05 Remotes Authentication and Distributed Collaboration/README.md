@@ -33,4 +33,10 @@ This domain is in progress; only implemented lessons are listed.
 2. **Read a rejection as evidence about the attempted update:** Distinguish ancestry rejection from remote refusal and verify preserved state.
 3. **Integrate both changes before retrying publication:** Reproduce a two-clone race, inspect a dry run and preserve both writers' changes.
 
+### [2.2. Pull as an explicit integration choice](<sections/2. Exchanging work/2.2. Pull as an explicit integration choice.md>)
+
+1. **Separate learning from the integration policy:** Identify the current destination branch and select fast-forward-only, merge, replay or squash intentionally.
+2. **Compare the policies from the same starting history:** Verify learned references, recorded parents and combined contents across independent clones.
+3. **Preserve dirty work and choose a policy deliberately:** Diagnose refusal and configuration-dependent behavior without treating autostash as guaranteed conflict-free recovery.
+
 [← Back to Git and GitHub](<../README.md>)
