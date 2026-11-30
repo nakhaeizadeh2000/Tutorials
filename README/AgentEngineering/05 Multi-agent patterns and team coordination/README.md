@@ -16,4 +16,10 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Start independent workers and join explicitly** — Run two concurrent reviews and preserve a failed worker's scope.
 3. **Define partial success before dispatch** — Separate required and optional findings and prevent false completion.
 
+### [1.3. Role and artifact contracts](<sections/1. Roles and orchestration patterns/1.3. Role and artifact contracts.md>)
+
+1. **Give each role one responsibility** — Define different inputs, permissions and verifiable artifacts for four roles.
+2. **Check the returned artifact against the assignment** — Reject a result from the wrong revision or with a prohibited effect.
+3. **Preserve provenance during integration** — Keep the task, snapshot and evidence visible to the coordinator.
+
 [← Back to track](<../README.md>)
