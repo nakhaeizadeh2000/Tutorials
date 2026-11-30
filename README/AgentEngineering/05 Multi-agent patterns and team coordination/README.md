@@ -42,4 +42,12 @@ Build a documentation review team whose roles, evidence and final ownership are 
 2. **Calculate quality cost and elapsed time** — Run a comparison against recorded fixture outcomes and preserve failures in the denominator.
 3. **Choose a design from the measured trade-off** — Explain where specialist coverage earns extra cost and where a single agent is sufficient.
 
+## 3. Overlaps to avoid
+
+### [3.1. Team orchestration boundaries](<sections/3. Overlaps to avoid/3.1. Team orchestration boundaries.md>)
+
+1. **Route each coordination question** — Distinguish loop rules, topology, dynamic assignment and Git operations.
+2. **Diagnose an incomplete team result** — Use worker identity, scope and snapshot before deciding on a retry.
+3. **Prepare for adaptive scheduling** — Identify what additional evidence is needed to justify adding a worker.
+
 [← Back to track](<../README.md>)
