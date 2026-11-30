@@ -2303,3 +2303,42 @@ Entries below record actual checks immediately after each unit, before advancing
   recovery or performance measurement executed. Prior unit labs remain actual
   execution evidence; no other track changed.
 - Remaining: 79 units beginning G08-1.1, then every later row in revision 1.
+
+#### G08-1.1 — Repository creation visibility and collaborator access
+
+- Done: Began hosted-collaboration domain with owner/visibility/import decisions,
+  current personal/organization access comparison, documented creation/invitation
+  procedures, constructed access packet and executed local import. Published only
+  this actual leaf in new domain/track navigation.
+- Research/decisions: Before section 1 searched full README visibility/role/access
+  coverage; read full existing branches/forks vocabulary (reread truncated opening)
+  and principal/role/permission owner. JavaScript engines/runtimes/hosts calibration
+  supplies layer distinctions; local workflows stay in domain05. Current GitHub
+  docs read on 2026-11-30: repositories creating-a-new-repository, about-repositories,
+  setting-repository-visibility, personal permission-levels and inviting-collaborators,
+  and organizations repository-roles-for-an-organization. Canonical URLs are cited
+  in the leaf. An old personal-permissions URL was inaccessible; searched and read
+  actual current repository-access-and-collaboration route instead. One attempted
+  click failed; no claim it supplied content. A guessed security-folder read failed;
+  rg found/read actual Security Identity and Privacy owner.
+- Current stable integration: Role matrix now includes Moderate. Read its original
+  GA notice https://github.blog/changelog/2026-10-28-moderate-role-for-github-issues-generally-available/
+  (Oct28, availability update Nov12). Integrate here under existing approved access
+  outcome, covered by standing in-track recommendation approval. Read Jon Peck's
+  original collaboration-readiness guide's visibility/role passages only (2023-08-04,
+  updated2024-05-14), https://github.blog/enterprise-software/collaboration/a-checklist-and-guide-to-get-your-repository-collaboration-ready/.
+  Transfer purposeful access design; reject universal private/internal preferences,
+  old five-role list and shorthand organization-wide internal audience. Current
+  primary docs control eligibility/permissions. No full-guide review claim.
+- Files touched: New G08-1.1 leaf/domain08 README; Git README; active LOG.
+- Links fixed / added: Actual track/domain/leaf navigation; exact identity, roles,
+  licensing, remote, fork, diagnosis and evidence owners plus primary citations.
+- Verification: Full local Bash fence passed on Git2.56.1/Bash5.3.9: explicit empty
+  destination received exact source ID, upstream matched origin/main, independent
+  fresh transfer clone matched ID/README and primary was clean. All links, required
+  headings and git diff --check passed; inspected three promises, documented web
+  steps and four role cards against current primary pages. Hosted creation, account
+  login, real invitations, effective permission changes and organization/enterprise
+  enforcement were not executed or authorized against an actual account. They are
+  labeled documentation procedures/constructed evidence, not live integration tests.
+- Remaining: 78 units beginning G08-1.2, then every later row in revision 1.

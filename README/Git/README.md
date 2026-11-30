@@ -22,5 +22,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 5 | [Remotes authentication and distributed collaboration](<05 Remotes Authentication and Distributed Collaboration/README.md>) — complete |
 | 6 | [History editing and patch workflows](<06 History Editing and Patch Workflows/README.md>) — complete |
 | 7 | [History investigation and regression diagnosis](<07 History Investigation and Regression Diagnosis/README.md>) — complete |
+| 8 | [GitHub contributions review and governance](<08 GitHub Contributions Review and Governance/README.md>) — in progress |
 
 [← Back to Tutorials](<../../README.md>)
