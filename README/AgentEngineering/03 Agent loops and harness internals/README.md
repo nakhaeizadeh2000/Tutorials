@@ -22,4 +22,12 @@ Build the runtime that chooses, executes and verifies agent steps. Start with a 
 2. **Use verifier feedback to repair a draft** — Run the same loop with a correctable draft and with a writer that makes no progress.
 3. **Stop when another attempt cannot help** — Distinguish a fix, a repeated failure and a spent repair budget.
 
+## 2. Runtime controls
+
+### [2.1. Deadlines retries and cancellation](<sections/2. Runtime controls/2.1. Deadlines retries and cancellation.md>)
+
+1. **Share a deadline across attempts** — Define the total time budget and distinguish it from a per-call timeout.
+2. **Forward cancellation to real work** — Prove that a stopped run interrupts a signal-aware local operation.
+3. **Retry only eligible reads within the budget** — Reject exhausted and permanent failures without starting avoidable attempts.
+
 [← Back to track](<../README.md>)
