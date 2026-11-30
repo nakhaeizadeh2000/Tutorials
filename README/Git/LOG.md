@@ -611,3 +611,32 @@ engineering evidence together justify the domain boundaries and learning order.
 ### Session 3 unit evidence
 
 Entries below record actual checks immediately after each unit, before advancing.
+
+#### G01-1.1 — Git and hosting in the development workflow
+
+- Done: Wrote the orientation and constructed opening-hours evidence exercise;
+  created truthful domain/track indexes and linked the existing track from root.
+- Research/decisions: Refined section 1 search for Git versus hosting/local
+  recording. Read existing IT Vocabulary repository/staging and integration/PR
+  leaves; definitions remain there. Reviewed official
+  https://docs.github.com/en/get-started/using-git/about-git for hosting roles and
+  https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F for local operations.
+  Both checked 2026-11-30; avoid their overbroad full-copy/recovery generalizations.
+  Revisited https://jvns.ca/blog/2023/11/01/confusing-git-terminology/ for ambiguity
+  discovery and https://missing.csail.mit.edu/2020/version-control/ for model-first
+  teaching; current official data model corroborates terms. JavaScript Engines,
+  runtimes and hosts is the comparable distinction/diagnosis reference.
+- Files touched: New G01-1.1 leaf, domain 01 README, Git README; root README row 4;
+  this active LOG. No other track changed.
+- Links fixed / added: Root → Git → domain → leaf and return links; precise
+  existing vocabulary cross-links. Only one existing domain/leaf is indexed.
+- Verification: The first Python link check failed because the new leaf used
+  five parent steps instead of four for IT Vocabulary. Corrected all three
+  targets and reran the link/heading check successfully before advancing.
+  The initial unit commit was amended to retain one complete verified unit.
+  The repeated check covers every relative link in root/Git Markdown and all
+  seven numbered leaf sections, including required-section order; PASS.
+  `git diff --check` passed. Read each index promise against the leaf and manually
+  evaluated both packet variations and their explained answers. This is a
+  constructed reading exercise, not an executed Git or hosted integration test.
+- Remaining: 142 units beginning G01-1.2, then every later row in revision 1.

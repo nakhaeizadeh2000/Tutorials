@@ -1,0 +1,20 @@
+# Git and GitHub track
+
+Learn to record deliberate changes, collaborate, recover mistakes and eventually
+maintain and teach substantial projects. Start with ordinary file familiarity;
+the first domain teaches the command-line basics needed here. A GitHub account
+is unnecessary for the local lessons.
+
+The initial baseline is Git 2.56.1, verified on 2026-11-30 against the
+[official install listing](https://git-scm.com/install/). Individual lessons name
+their actual tested tools and environments. GitHub instructions identify their
+service verification date separately.
+
+This track is in progress. Only existing material is linked below; the complete
+approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
+
+| # | Module |
+|---|---|
+| 1 | [Foundations and a reproducible Git environment](<01 Foundations and a Reproducible Git Environment/README.md>) |
+
+[← Back to Tutorials](<../../README.md>)
