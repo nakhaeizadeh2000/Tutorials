@@ -22,4 +22,10 @@ states its actual environment and verification limits.
 3. **Separate executable/link records from their local representation:** Observe clean nonexecutable state and a plain-file symlink checkout under explicit configuration.
 4. **Set a filename policy for the supported toolchain:** Assess reserved names, Unicode/path constraints and actual target verification limits.
 
+### [1.3. Diff merge and clean-smudge filters](<sections/1. Portable contents/1.3. Diff merge and clean-smudge filters.md>)
+
+1. **Locate the operation and its driver** by identifying what each attribute selects and where commands are configured.
+2. **Demonstrate an unstable round trip and repair it** by comparing stored, materialized and restaged bytes.
+3. **Inspect a projection and a clean merge for omitted evidence** by testing an omitted detail and a singleton field.
+
 [← Back to Git and GitHub](<../README.md>)

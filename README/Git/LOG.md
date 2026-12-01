@@ -3214,3 +3214,30 @@ Entries below record actual checks immediately after each unit, before advancing
   four promises against source/evidence limits. No platform remount, protection
   bypass, actual Windows/macOS or performance test claimed.
 - Remaining: 56 revision2 units beginning G10-1.3, then every later original row.
+
+#### G10-1.3 — Diff merge and clean-smudge filters
+
+- Done: Added driver-selection guidance, a failing and repaired round trip,
+  required clean refusal, a lossy textconv view and a union merge that violates
+  the supplied singleton contract.
+- Research: Reused the existing path attribute and semantic integration owners
+  after the repository overlap search. Read Git's current gitattributes filter,
+  textconv and merge driver passages and Pro Git's original attribute examples
+  on 2026-12-01. Transferred the separation between config and path selection.
+  Used repository-local toy commands in place of shared global configuration
+  and avoided the book's branch-wide phrasing for a path-level driver. The
+  previously read JavaScript holes/undefined example supplies the comparison
+  of presentation and underlying state.
+- Files touched: New G10-1.3 leaf, domain10 index and this active log.
+- Links: Indexed the new leaf and linked attribute, diff presentation and
+  semantic integration owners.
+- Verification: Initial forced checkout-index call left the existing working
+  file in place. Removed only the synthetic file in each checkout experiment
+  and reran both Bash fences under Git 2.56.1/Bash 5.3.9. Observed the added
+  footer, stable restaging after repair, and failed clean with unchanged staged
+  bytes and retained working edits. The empty projection hid the changed detail.
+  Union produced west and east without unmerged entries and failed the singleton
+  check. The supplied east resolution passed and left the checkout clean.
+  Link, numbered section and whitespace checks passed. No process-filter
+  performance, custom merge program or hosted service was tested.
+- Remaining: 55 revision2 units beginning G10-2.1, then every later original row.
