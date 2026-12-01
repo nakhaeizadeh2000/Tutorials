@@ -36,4 +36,9 @@ states its actual environment and verification limits.
 2. **Initialize the exact selected revisions through the dependency chain** and verify detached component checkouts.
 3. **Reproduce an unavailable pin and prove a fresh checkout can obtain it** by publishing the component to the prescribed destination first.
 
+### [2.2. Change synchronize and remove submodules](<sections/2. Repository composition/2.2. Change synchronize and remove submodules.md>)
+
+1. **Synchronize a URL and record a deliberate branch-following update** while preserving local edits and distinguishing deinitialization from removal.
+2. **Resolve a parent conflict by integrating the component histories** and verify that a fresh reader obtains the resolved pin.
+
 [← Back to Git and GitHub](<../README.md>)

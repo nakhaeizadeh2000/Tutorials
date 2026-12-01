@@ -3268,3 +3268,31 @@ Entries below record actual checks immediately after each unit, before advancing
   passed. Push recursion options are documentation guidance. No hosted access
   checks or performance measurements ran.
 - Remaining: 54 revision2 units beginning G10-2.2, then every later original row.
+
+#### G10-2.2 — Change synchronize and remove submodules
+
+- Done: Added URL synchronization, branch-following versus pin-based update,
+  dirty protection, local deinit versus committed removal, and a resolved
+  divergent gitlink backed by published component history.
+- Research: Extended the section2 overlap map from G10-2.1. Read current
+  git-submodule set-branch/set-url/sync/update options, git-rm submodule rules
+  and ort gitlink behavior on 2026-12-01. The first targeted sync search did
+  not match its wording. Used the current manual passage and actual command.
+  Read Pro Git's original tracking and merge-stage walkthrough for its
+  check-the-component-before-staging approach. Avoided treating its historical
+  pull defaults or suggested raw index update as universal guidance.
+  Reused JavaScript state and contract calibration.
+- Files touched: New G10-2.2 leaf, domain10 index and this active log.
+- Links: Added the implemented entry and precise pin, conflict and remote owners.
+- Verification: Ran both fences with Git 2.56.1/Bash 5.3.9. Initial second
+  fence failed because git merge has no --no-recurse-submodules option.
+  Removed it and reran both fences. Old remote remained until sync, checkout
+  retained the pin, --remote advanced to stable without staging, dirty deinit
+  refused and preserved the edit. After copying the edit and restoring the
+  fixture, deinit retained the pin, reinit restored contents, and git rm
+  selected both tracking changes. Divergent parent stages matched all three
+  captured component IDs. Component integration retained both parents and
+  values, and publishing it enabled a fresh recursive parent clone to
+  retrieve the chosen pin. Links, required sections and whitespace passed.
+  No live remote, host behavior or timing was tested.
+- Remaining: 53 revision2 units beginning G10-2.3, then every later original row.
