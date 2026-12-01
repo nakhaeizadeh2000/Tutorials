@@ -3062,3 +3062,36 @@ Entries below record actual checks immediately after each unit, before advancing
   No hosted release/registry deletion or withdrawal, immutable enforcement,
   consumer installation, production data correction or recovery-time test ran.
 - Remaining: 60 revision2 units beginning G09-4.1, then every later original row.
+
+#### G09-4.1 — Maintain two supported versions through a hotfix
+
+- Done: Wrote integrative acceptance criteria, full multi-worktree main/two-line
+  correction and candidate-package solution, per-line packets, rollback critique,
+  changed-support/contract variations and a concrete outcome-based review rubric.
+- Research/decisions: Before section4 searched existing supported-version/
+  release-packet/hotfix coverage; reused actual domain policy, backport, tag,
+  notes, asset and correction owners through precise links. Their evaluated
+  current primary/project-process source maps carry forward; this assessment
+  adds integration, not new hosted behavior or another command reference. Reread
+  full JavaScript test-anatomy leaf; transfer requirement-focused isolation and
+  discriminating boundaries, rejecting numeric AAA quotas/naming absolutes.
+  Existing support and operational-recovery vocabulary boundaries remain owners.
+- Files touched: New G09-4.1 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual assessment section/entry/four promises; precise
+  policy, maintenance, worktree, transfer, notes, assets, correction and support
+  routes. No absent future lesson or live hosted action was introduced.
+- Verification: Full fence passed twice with Git2.56.1/Bash5.3.9/tar1.35 and
+  uutils sha256sum0.10.0; second run follows output/prose-spacing clarification.
+  Both seeded support checkouts rejected capacity-boundary input2 as expected.
+  Mainline fix, focused line2 pick and explicitly annotated legacy adaptation
+  passed requests1/2/3 with exact per-version formats. Target parents/source
+  annotation/non-ancestry, old tags unchanged, maintenance next-major exclusion
+  and clean target checkouts passed. Main FF equaled tested child and retained
+  selected/working draft, recorded baseline and untracked reminder. Both tagged
+  archives extracted independently, passed same contracts and digest checks;
+  per-line IDs/ranges/notes/digests saved outside repository. Expected mismatch
+  stderr and final MM/?? inspected; linked directories removed. Links, required
+  headings and git diff --check passed. Read rubric/claim/variations against
+  supplied policy. No real review, hosted release/attestation, installation,
+  request replay, data reconciliation or timing test claimed.
+- Remaining: 59 revision2 units beginning G09-5.1, then every later original row.

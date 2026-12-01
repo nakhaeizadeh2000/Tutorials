@@ -60,4 +60,13 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Rehearse a correction without rewriting the bad version:** Preserve later work and old package evidence while demonstrating unchanged external state.
 4. **Communicate affected scope, consumer action and remaining work:** Write an accurate correction notice and respond to a still-defective replacement asset.
 
+## 4. Release assessment
+
+### [4.1. Maintain two supported versions through a hotfix](<sections/4. Release assessment/4.1. Maintain two supported versions through a hotfix.md>)
+
+1. **Turn the maintenance request into acceptance criteria:** Specify per-line behavior, supported scope, preserved unfinished work and release evidence.
+2. **Execute the supplied solution and inspect each target:** Correct two layouts, retain mainline coverage and check separately extracted candidate packages.
+3. **Review the release packet and the misleading rollback claim:** Distinguish local preparation, publication, adoption and external reconciliation.
+4. **Evaluate the reasoning rather than a command transcript:** Apply a concrete outcome rubric and adapt decisions when support or compatibility changes.
+
 [← Back to Git and GitHub](<../README.md>)
