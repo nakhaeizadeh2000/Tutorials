@@ -14,4 +14,9 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Connect the skill, policy, verification and state** — Trace a scoped decision from user request through the configured roles to an exact approval.
 2. **Run the local deployment and inspect the artifacts** — Exercise the service and recovery locally with or without a network socket.
 
+### [1.3. Comparative evaluation and failure drill](<sections/1. Build and defend/1.3. Comparative evaluation and failure drill.md>)
+
+1. **Compare three topologies under equal ceilings** — Run the same evidence cutoff and acceptance oracle across every policy.
+2. **Inject five faults and prove the recovery state** — Use the executed fixture to verify side effects, time bounds and old results.
+
 [← Back to track](<../README.md>)
