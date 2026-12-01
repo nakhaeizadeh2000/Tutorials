@@ -575,7 +575,7 @@ engineering evidence together justify the domain boundaries and learning order.
 
 ## [2026-11-30 12:16] Session 3 — Execute the approved Git and GitHub curriculum
 
-- Status: IN PROGRESS
+- Status: DONE
 - Context read: Complete PROMPT.md, AGENTS.md, shared WORKFLOW and QUALITY,
   tutorial-continue SKILL, root README and this complete LOG in bounded chunks.
   Recovered revision 1 and Session 2's standing approval from disk/Git. Read the
@@ -4460,3 +4460,45 @@ Entries below record actual checks immediately after each unit, before advancing
   the exact contributor workflow YAML with actionlint 1.7.12. The map
   itself has no executable sample. Hosted enforcement was documented.
 - Remaining: Zero revision2 units. Verify committed scope and close.
+
+### Session 3 closeout — 2026-12-01
+
+- Done: Approved revision 2 is complete through G15-4.1 in `23b280a5`.
+  Delivered the 143 approved outcomes plus the recorded in-scope stacked PR
+  outcome, across 15 domains. No remaining implementation or approval gate.
+- Coverage: Reconciled the two curriculum tables with the exact 144 lesson IDs,
+  titles and section paths, the 144 corresponding evidence entries, and the
+  144 distinct, ordered creation commits. Each commit contains its own lesson,
+  domain index and contemporaneous LOG entry. Checked all 15 completed domain
+  links and the root Git row, and ran the track-local link and required heading
+  checks. The domain counters from 01 through 15 are 8, 9, 9, 9, 10, 9, 10,
+  13, 9, 10, 12, 10, 9, 9 and 8.
+- Verification: Per-unit entries above record actual executed commands,
+  expected failure assertions, source inspections and static checks. At the
+  final domain boundary the six executable leaves ran again as eight Bash
+  blocks and the exact domain 15 workflow passed actionlint. Domain 11's
+  completion check linted its eight workflow examples. Tightened per-fence
+  failure detection and reran the 21 earlier multifence labs recorded above.
+  The Linux monitor daemon reached the inotify watch limit in its fixture.
+  The independent cache checks passed. No cold-filesystem timing is claimed.
+- Evidence boundary: Local fixtures exercised Git 2.56.1, with recorded tool
+  versions and platform limits. Hosted workflows and enforcement were
+  documented against primary sources and tested locally where applicable.
+  Public hosted reads were performed as recorded. No live hosted PR, workflow,
+  ruleset, release or account change was performed for a lesson.
+- Final lesson sources: The official [Git install listing](https://git-scm.com/install/)
+  confirmed the version on 2026-12-01. The [Git workflow guide](https://git-scm.com/docs/gitworkflows)
+  informed the candidate rehearsal example and the
+  [GitHub ruleset overview](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
+  anchored the service boundary. The last mentoring leaves applied
+  [ANU's teaching procedure](https://learningandteaching.anu.edu.au/resources/predict-observe-explain-activity/),
+  [Google's review practice](https://google.github.io/eng-practices/review/reviewer/comments.html)
+  and [CMU's rubric guidance](https://www.cmu.edu/teaching/designteach/teach/rubrics.html).
+  The fixture checked the narrower historical claim in the
+  [Git cherry reference](https://git-scm.com/docs/git-cherry) and the scope of
+  old results follows [GitHub's required-check guidance](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks).
+- Files touched: This closeout updates only `README/Git/LOG.md`. The two prior
+  closed sessions remain unchanged. The earlier requested remote sync was
+  recorded through `8b9be652`. This closeout records the local branch.
+- Next: The approved Git track is complete. Future curriculum changes follow
+  the normal update workflow.
