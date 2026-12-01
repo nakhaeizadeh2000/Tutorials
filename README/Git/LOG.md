@@ -3448,3 +3448,31 @@ Entries below record actual checks immediately after each unit, before advancing
   revision failed and quiet comparisons returned 0 and 1. Required
   sections, links and whitespace passed. No timing or hosted runs.
 - Remaining: 47 revision2 units beginning G11-1.2 and ending G15-4.1.
+
+#### G11-1.2 — Hooks configuration invocation and enforcement limits
+
+- Done: Added hook event and installation choices, effective configured and
+  directory hooks, real staged-policy rejection, serial native execution and
+  limits of local enforcement.
+- Research: Searched README for hook owners. Read current git-hook event,
+  scope, job and configuration docs and githooks pre-commit, commit-msg and
+  pre-push passages. Read the original GitHub engineering 2.54 hook release
+  explanation for motivation and migration details. The current docs' serial
+  wording was broader than the directly observed Git 2.56.1 CLI behavior.
+  Read the tagged hook.c, builtin/hook.c and commit.c job-resolution and
+  native force-serial code to distinguish the two invocations. Reused the
+  JavaScript observer and contract calibration. Checked on 2026-12-01.
+- Files touched: New G11-1.2 leaf, domain11 index and active LOG.
+- Links: Added the leaf entry and config, staged content and shared gate
+  owners plus current primary sources.
+- Verification: First assertion assumed the directory hook's name appeared
+  in hook list. Corrected it using the actual hook-from-hookdir line.
+  Direct --jobs 3 emitted explicit parallel-override warnings. Removed that
+  request and used a serial diagnostic, then checked actual commit invocation
+  with native event jobs set to three. Final full fence passed on Git 2.56.1
+  and Bash 5.3.9. Observed global/local/directory registration and ordered
+  traces. Real invalid commit was rejected with unchanged HEAD and staged
+  Draft/working Ready preserved. Corrected commit recorded Ready and note.
+  Links, numbered sections and whitespace passed. No hosted gate or timing
+  was tested.
+- Remaining: 46 revision2 units beginning G11-1.3 and ending G15-4.1.

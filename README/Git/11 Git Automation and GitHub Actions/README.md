@@ -14,4 +14,10 @@ documented hosted behavior and actual service runs.
 2. **Parse a rename and a newline-containing path without splitting them** using a NUL-delimited status stream.
 3. **Freeze revision inputs and handle command-specific statuses** by carrying verified IDs and checking operation results.
 
+### [1.2. Hooks configuration invocation and enforcement limits](<sections/1. Reliable local automation/1.2. Hooks configuration invocation and enforcement limits.md>)
+
+1. **Find the event and the effective commands** across configured hooks and an executable hook directory.
+2. **Test a real commit rejection and a successful retry** against staged contents.
+3. **Decide which checks may run together and where approval belongs** using event restrictions and shared policy.
+
 [← Back to Git and GitHub](<../README.md>)
