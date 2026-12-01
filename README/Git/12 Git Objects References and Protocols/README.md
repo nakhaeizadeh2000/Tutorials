@@ -39,4 +39,10 @@ first. This domain is in progress.
 2. **Verify a migration in a disposable repository** and compare exact reference and reflog views.
 3. **Plan around writers and tool compatibility** before changing a shared repository.
 
+### [2.3. Index stages stat data and linked-worktree layout](<sections/2. References and checkout state/2.3. Index stages stat data and linked-worktree layout.md>)
+
+1. **Find the private index and shared object directory** through Git's path queries.
+2. **Refresh stat data and inspect all three conflict inputs** before recording a resolution.
+3. **Explain what moved and what stayed private** across two worktrees in one repository.
+
 [← Back to Git and GitHub](<../README.md>)

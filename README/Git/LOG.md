@@ -3815,3 +3815,25 @@ Entries below record actual checks immediately after each unit, before advancing
   identical ref/symref inventory, main reflog, HEAD and tree and a
   clean worktree. Navigation, required headings and whitespace passed.
 - Remaining: 31 revision2 units beginning G12-2.3 and ending G15-4.1.
+
+#### G12-2.3 — Index stages stat data and linked-worktree layout
+
+- Done: Added a linked-worktree state and index inspection with an
+  actual stat-only refresh, content conflict and resolved merge.
+- Research: Searched the track for worktree and conflict owner
+  examples. Read the current index format, ls-files and worktree
+  layout rules on 2026-12-01, and Julia Evans's original local
+  index walkthrough. Used the walkthrough's observable questions
+  with supported path queries so the explanation works across layouts.
+- Files touched: New G12-2.3 leaf, domain12 index and active LOG.
+- Links: Added the implemented entry and focused staging, conflict,
+  worktree and ref-storage owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Refresh changed debug stat data with identical stage records.
+  Linked .git was a file, private index paths differed and common
+  object paths matched. Only the linked worktree had MERGE_HEAD.
+  Exact stage IDs matched Base, Integration and Main and resolved to
+  one stage-zero entry. Verified merge parents, shared final bytes
+  and untouched primary staged notes. Navigation, required headings
+  and whitespace passed.
+- Remaining: 30 revision2 units beginning G12-3.1 and ending G15-4.1.
