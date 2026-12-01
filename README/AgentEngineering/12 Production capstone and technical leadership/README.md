@@ -9,4 +9,9 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Define acceptance and operating limits** — Write an internal decision brief with measurable quality, latency, cost and data constraints.
 2. **Defend a reversible architecture decision** — Compare single-agent, fixed-team and adaptive policies and define the evidence that would change the choice.
 
+### [1.2. Deliver a recoverable multi-agent system](<sections/1. Build and defend/1.2. Deliver a recoverable multi-agent system.md>)
+
+1. **Connect the skill, policy, verification and state** — Trace a scoped decision from user request through the configured roles to an exact approval.
+2. **Run the local deployment and inspect the artifacts** — Exercise the service and recovery locally with or without a network socket.
+
 [← Back to track](<../README.md>)
