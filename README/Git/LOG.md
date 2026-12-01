@@ -3571,3 +3571,27 @@ Entries below record actual checks immediately after each unit, before advancing
   Navigation, required headings and whitespace passed. Hosted matrix
   scheduling, result aggregation and cancellation were not executed.
 - Remaining: 42 revision2 units beginning G11-3.1 and ending G15-4.1.
+
+#### G11-3.1 — Checkout depth caches artifacts and retention
+
+- Done: Added a same-commit shallow-history failure and recovery, a
+  cache/artifact/release storage decision and a two-job version handoff.
+- Research: Searched the track for shallow and release-version owners.
+  Read clone/fetch depth, tag and checkout inputs, current cache
+  matching/access/eviction and artifact storage on 2026-12-01. Read
+  GitHub Engineering's own CI bootstrap case as bounded performance
+  evidence. Verified release refs for upload v7.0.2 and download v8.0.2
+  with public git ls-remote and read their tagged inputs. The general
+  artifact tutorial describes a warning on digest mismatch, while the
+  pinned download action offers explicit error enforcement.
+- Files touched: New G11-3.1 leaf, domain11 index and active LOG.
+- Links: Opened the implemented data/trust section with precise checkout,
+  remote, tag description and published asset owners.
+- Verification: Whole local Bash lab passed on Git 2.56.1/Bash 5.3.9.
+  Depth one and tag-only both failed describe. The same HEAD produced
+  v1.2.0-2-g<id> after a deepen of two. Exact workflow passed actionlint
+  1.7.12. Ran both exact steps against the local fixture and a file copy.
+  Correct revision passed, different revision returned 1. Navigation,
+  required headings and whitespace passed. Hosted artifact transfers,
+  digest enforcement, caches and expiry were not executed.
+- Remaining: 41 revision2 units beginning G11-3.2 and ending G15-4.1.

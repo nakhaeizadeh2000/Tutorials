@@ -47,4 +47,12 @@ documented hosted behavior and actual service runs.
 3. **Decide which work can be superseded** when another run shares the concurrency group.
 4. **Find the first failing row and verify the result** using preserved outcomes and a corrected candidate.
 
+## 3. Data and trust boundaries
+
+### [3.1. Checkout depth caches artifacts and retention](<sections/3. Data and trust boundaries/3.1. Checkout depth caches artifacts and retention.md>)
+
+1. **Prove why the same commit gives a different version result** by fetching a tag and then restoring ancestry.
+2. **Choose storage by what a later job needs** from dependencies, workflow runs or a release record.
+3. **Hand off a version report and verify its source** using an artifact ID and expected revision.
+
 [← Back to Git and GitHub](<../README.md>)
