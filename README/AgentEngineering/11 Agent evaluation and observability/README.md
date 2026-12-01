@@ -31,4 +31,9 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 1. **Classify the earliest demonstrated failure** — Compare trace evidence with a trusted outcome and retain unknowns.
 2. **Run controlled failure pairs** — Identify the owning layer using a different evidence pattern for each fixture.
 
+### [2.3. Regression gates shadow runs and canaries](<sections/2. Traces and release evidence/2.3. Regression gates shadow runs and canaries.md>)
+
+1. **Predefine promotion and stop criteria** — Choose thresholds, minimum sample and a reversible change owner.
+2. **Run a failing canary and verify recovery** — Prove the old route returns and preserves existing approvals.
+
 [← Back to track](<../README.md>)
