@@ -29,5 +29,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 12 | [Git objects references and protocols](<12 Git Objects References and Protocols/README.md>) — complete |
 | 13 | [Repository scale performance and maintenance](<13 Repository Scale Performance and Maintenance/README.md>) — complete |
 | 14 | [Repository security backups and migration](<14 Repository Security Backups and Migration/README.md>) — complete |
+| 15 | [Integration expert judgment and mentor practice](<15 Integration Expert Judgment and Mentor Practice/README.md>) — in progress |
 
 [← Back to Tutorials](<../../README.md>)

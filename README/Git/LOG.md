@@ -4305,3 +4305,24 @@ Entries below record actual checks immediately after each unit, before advancing
   Navigation, required headings and whitespace passed.
   The new synthesis contains no executable blocks.
 - Remaining: 8 revision2 units beginning G15-1.1 and ending G15-4.1.
+
+#### G15-1.1 — Integrate independent changes under an urgent release
+
+- Done: Opened final projects with an urgent backport, separate
+  release worktree, extracted package and semantic merge repair.
+- Research: Searched the track for worktree, backport, release and
+  semantic integration owners. Rechecked Git merge pause, cherry-pick
+  provenance and archive contracts on 2026-12-01. Carried over the
+  JavaScript benchmark's observable behavior fixtures.
+- Files touched: New G15-1.1 leaf, domain15 and track indexes and active LOG.
+- Links: Opened the final implemented domain and precise worktree,
+  backport and release evidence owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Independent allocations 19 and 19 passed while clean merge 22 failed
+  with status 1. Backported only ticket validation, retained prior
+  12/4 allocation and produced an exact tagged archive whose extracted
+  request check accepted 3 and rejected negative with status 2. Hashed
+  archive. Reconciled to 20, checked both parents and exact main and
+  maintenance refs in fresh reader. Navigation, headings and whitespace
+  passed. No hosted release or admission operation.
+- Remaining: 7 revision2 units beginning G15-1.2 and ending G15-4.1.
