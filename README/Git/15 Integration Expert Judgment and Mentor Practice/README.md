@@ -3,7 +3,7 @@
 Combine the Git and GitHub workflows in substantial projects, then
 explain the evidence and coach others through their decisions. Complete
 [repository security backups and migration](<../14 Repository Security Backups and Migration/README.md>)
-first. This domain is in progress.
+first.
 
 ## 1. Master projects
 
@@ -51,5 +51,13 @@ first. This domain is in progress.
 1. **Give the candidate a decision and evidence to work with** in an actual local history.
 2. **Explain the decision and give actionable feedback** about a historical patch and current behavior.
 3. **Score observable reasoning and test it under one change** with worked answers.
+
+## 4. Overlaps to avoid
+
+### [4.1. A continuing learning and ownership map](<sections/4. Overlaps to avoid/4.1. A continuing learning and ownership map.md>)
+
+1. **Find the owner for the question in front of you** across local and hosted workflows.
+2. **Locate the mechanism, team choice and service rule** before assessing a change.
+3. **Plan a focused update when behavior changes** with explicit version and support evidence.
 
 [← Back to Git and GitHub](<../README.md>)

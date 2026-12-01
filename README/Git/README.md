@@ -10,8 +10,8 @@ The initial baseline is Git 2.56.1, verified on 2026-11-30 against the
 their actual tested tools and environments. GitHub instructions identify their
 service verification date separately.
 
-This track is in progress. Only existing material is linked below; the complete
-approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
+The complete track contains 144 lessons across 15 domains. See the approved
+curriculum and per-lesson verification in [LOG.md](<LOG.md>).
 
 | # | Module |
 |---|---|
@@ -29,6 +29,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 12 | [Git objects references and protocols](<12 Git Objects References and Protocols/README.md>) — complete |
 | 13 | [Repository scale performance and maintenance](<13 Repository Scale Performance and Maintenance/README.md>) — complete |
 | 14 | [Repository security backups and migration](<14 Repository Security Backups and Migration/README.md>) — complete |
-| 15 | [Integration expert judgment and mentor practice](<15 Integration Expert Judgment and Mentor Practice/README.md>) — in progress |
+| 15 | [Integration expert judgment and mentor practice](<15 Integration Expert Judgment and Mentor Practice/README.md>) — complete |
 
 [← Back to Tutorials](<../../README.md>)

@@ -4440,3 +4440,23 @@ Entries below record actual checks immediately after each unit, before advancing
   adoption and locale after the revert. Navigation, required headings
   and whitespace passed. Hosted card and interview are constructed.
 - Remaining: 1 revision2 unit, G15-4.1.
+
+#### G15-4.1 — A continuing learning and ownership map
+
+- Done: Added a decision-based map of canonical owners, a Git/team/host
+  comparison and a practical plan for later stable-version deltas.
+  Marked the domain and complete Git track in the navigation.
+- Research: Searched the entire track for owner and overlap leaves,
+  then read the current Git project workflow, GitHub ruleset overview
+  and official Git 2.56.1 listing on 2026-12-01. Applied PROMPT
+  section 5 to later updates and compatibility navigation.
+- Files touched: New G15-4.1 leaf, domain15 index, Git track index,
+  root index and active LOG.
+- Links: Added the final lesson entry and verified owner paths for
+  remotes, recovery, contribution, release, automation and operations.
+- Verification: Navigation, required headings and whitespace passed.
+  All eight domain15 leaves are present. Re-ran eight Bash blocks
+  across all six executable domain15 lessons on Git 2.56.1 and linted
+  the exact contributor workflow YAML with actionlint 1.7.12. The map
+  itself has no executable sample. Hosted enforcement was documented.
+- Remaining: Zero revision2 units. Verify committed scope and close.
