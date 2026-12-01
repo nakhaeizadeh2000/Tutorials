@@ -31,4 +31,9 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Review a design without taking over its implementation** — Give specific feedback with the risk, evidence and a reproducible acceptance criterion.
 2. **Use the capstone as a defensible portfolio** — Present decisions, numbers, recovery and a concrete mentoring example in sequence.
 
+### [2.3. Adoption and ownership](<sections/2. Teach and lead/2.3. Adoption and ownership.md>)
+
+1. **Plan a staged adoption with named owners** — Assign decision, evaluation, deployment and data responsibilities before exposure.
+2. **Act on explicit promotion, simplification and stop rules** — Rehearse the runbook and name the evidence needed to move to the next cohort.
+
 [← Back to track](<../README.md>)
