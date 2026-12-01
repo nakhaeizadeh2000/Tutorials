@@ -4139,3 +4139,23 @@ Entries below record actual checks immediately after each unit, before advancing
   rejected implicit discovery and accepted the known selected path.
   Navigation, headings and whitespace passed.
 - Remaining: 16 revision2 units beginning G14-1.2 and ending G15-4.1.
+
+#### G14-1.2 — Credential exposure and history-removal decisions
+
+- Done: Added issuer-first containment, a dummy credential model and
+  evidence for current, historical and independently retained copies.
+- Research: Searched the track for credentials, workflow artifacts and
+  rewritten publication. Read current GitHub sensitive-data removal,
+  copy/support limitations and workflow-log secret scanning on
+  2026-12-01. Read GitHub's first-hand 2026 triage account and kept
+  its rotation, retention and rewrite decisions grounded in this fixture.
+- Files touched: New G14-1.2 leaf, domain14 index and active LOG.
+- Links: Added the implemented entry and focused trust, job credentials
+  and rewrite publication owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Dummy issuer accepted the initial value and rejected it after
+  replacement. HEAD had no marker while its older commit and prior
+  clone retained the file. The intended new local file was ignored.
+  No live secret, issuer, fork or hosted scanning was used.
+  Navigation, required headings and whitespace passed.
+- Remaining: 15 revision2 units beginning G14-2.1 and ending G15-4.1.

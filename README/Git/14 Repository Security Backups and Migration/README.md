@@ -13,4 +13,10 @@ first. This domain is in progress.
 2. **Inspect which inputs can cause execution or network access** before invoking Git operations.
 3. **Inspect a fixture without invoking its configured commands** and verify ownership and bare-store guards.
 
+### [1.2. Credential exposure and history-removal decisions](<sections/1. Trust and exposure/1.2. Credential exposure and history-removal decisions.md>)
+
+1. **Contain access before rewriting history** and verify issuer-side effects.
+2. **Verify three outcomes with a dummy marker** across the issuer model, current snapshot and earlier copies.
+3. **Inventory the copies and decide what to clean** with owners and evidence.
+
 [← Back to Git and GitHub](<../README.md>)
