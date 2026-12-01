@@ -45,4 +45,11 @@ and plan eligibility remain specific to each feature.
 3. **Update, merge and verify the actual hosted result deliberately:** Distinguish destinations, current-head matching and observed integration records.
 4. **Distinguish closing a proposal from compensating for an integration:** Trace an open revert proposal separately from accepted source compensation and deployment.
 
+### [2.4. Dependent branches and stacked pull requests](<sections/2. Contributor workflow/2.4. Dependent branches and stacked pull requests.md>)
+
+1. **Choose layers by dependency and identify their comparison bases:** Distinguish direct base, trunk and registered hosted membership.
+2. **Recheck dependent behavior after a cascading update:** Reproduce a clean replay that breaks a caller, then verify both corrected layers.
+3. **Create and update the hosted relationship deliberately:** Follow documented web procedures and separate extension, local and server state.
+4. **Evaluate merge scope and the evidence for each layer:** Assess lower-layer requirements, partial integration and tested-revision limits.
+
 [← Back to Git and GitHub](<../README.md>)

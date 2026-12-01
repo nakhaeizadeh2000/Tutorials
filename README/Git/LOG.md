@@ -2564,3 +2564,32 @@ Entries below record actual checks immediately after each unit, before advancing
 - Recovery: 69 leaves verified/committed through G08-2.3 (a4a1428c). Remaining75:
   G08-2.4 above, then all74 original pending rows G08-3.1 through G15-4.1. Future
   references to revision2 mean this complete delta plus unchanged revision1 tables.
+
+#### G08-2.4 — Dependent branches and stacked pull requests
+
+- Done: Implemented revision2's added leaf, dependency/base/trunk comparison,
+  actual stale-layer/cascading-update failure and repair, documentation-only
+  hosted creation/update steps, partial-merge scope and constructed check packet.
+- Research/decisions: Revision2 source evaluation above applies. Read full G06-1.2
+  owner; repository-wide concept search found no other hosted-stack procedural
+  owner. Broad stack-word search was noisy/truncated; focused Git/PR matches and
+  actual local replay owner establish reuse. JavaScript holes/undefined calibration
+  carries forward for unchanged-looking patch versus different dependency state.
+  Keep local mechanisms there and hosted relationships here. Extension README
+  selected installation/quick-start/local-tracking passages were read, not the
+  entire project; no extension installation or version execution is claimed.
+- Files touched: New G08-2.4 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual added contributor entry/four promises; precise
+  replay, review, integration, semantic-check and publication owners plus sources.
+- Verification: Complete Bash fence passed on Git2.56.1/Bash5.3.9. Initial caller
+  passed Open:09:00; lower interface change passed its own check while upper's
+  base stayed at old lower. Rebased two lower records onto advanced trunk and
+  exactly one upper record onto new lower; no unmerged entries but expected
+  missing-opening diagnostic/report failure. Corrected child passed both checks,
+  upper comparison contained exactly check-report.sh/report.sh, original upper
+  and main stayed fixed, policy remained present and final checkout was clean.
+  Required-section/navigation checks and git diff --check passed. Read all four
+  promises and failed-middle-layer packet against current reference. No hosted
+  stack/link/rebase/partial merge, extension, CI or approval-retention test ran.
+- Remaining: 74 units beginning G08-3.1 through G15-4.1 in original revision1;
+  70 of144 revision2 leaves are verified/committed after this unit commit.
