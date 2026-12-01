@@ -33,4 +33,10 @@ first. This domain is in progress.
 2. **Compare initial transfer, checkout and a later fetch** with measured pack bytes and exact outputs.
 3. **Translate the observations into separate decisions** for developers and CI.
 
+### [2.3. Filesystem monitor untracked cache and index tuning](<sections/2. Reduce the work requested/2.3. Filesystem monitor untracked cache and index tuning.md>)
+
+1. **Match the setting to the work you measured** in status and index maintenance.
+2. **Compare status cost and invalidate a cached directory** without changing the report's scope.
+3. **Troubleshoot with a fresh comparison** and verify monitor and filesystem support.
+
 [← Back to Git and GitHub](<../README.md>)

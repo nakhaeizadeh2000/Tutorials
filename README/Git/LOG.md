@@ -4009,3 +4009,26 @@ Entries below record actual checks immediately after each unit, before advancing
   No hosted server load or cold timing claimed. Navigation, headings
   and whitespace passed.
 - Remaining: 22 revision2 units beginning G13-2.3 and ending G15-4.1.
+
+#### G13-2.3 — Filesystem monitor untracked cache and index tuning
+
+- Done: Added a focused index-tuning comparison, equivalent-result
+  status timing, cache invalidation and built-in monitor diagnostics.
+- Research: Searched the track for stat, sparse and Trace2 owners.
+  Read current daemon, index and config documentation and the
+  original Linux inotify implementation on 2026-12-01. The config
+  platform summary lags the newer daemon Linux documentation and
+  observed implementation. Read GitHub's original monitor workload
+  and directory timestamp invalidation discussion.
+- Files touched: New G13-2.3 leaf, domain13 index and active LOG.
+- Links: Added the implemented entry and focused sparse index,
+  Trace2 and stat owners.
+- Verification: Whole fixture passed on Git 2.56.1, Bash 5.3.9,
+  Python 3.14.4, Linux x86_64/tmpfs. Cache mtime test passed.
+  Ten measured status outputs matched. Both medians were 5 ms.
+  Cached status after rename, creation and tracked edit exactly
+  matched a fresh scan. Daemon start terminated on this host.
+  Independent foreground run reported inotify watch limit reached.
+  No system limit changed and no successful monitor timing or
+  correctness claimed. Navigation, headings and whitespace passed.
+- Remaining: 21 revision2 units beginning G13-3.1 and ending G15-4.1.
