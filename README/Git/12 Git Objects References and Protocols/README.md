@@ -59,4 +59,12 @@ first. This domain is in progress.
 2. **Compare shallow and partial readers of one server** and verify their exact differences.
 3. **Verify the server and choose the repair** using capability, history and local object evidence.
 
+## 4. Mechanism assessment
+
+### [4.1. Construct and explain a commit without porcelain](<sections/4. Mechanism assessment/4.1. Construct and explain a commit without porcelain.md>)
+
+1. **Predict the objects before writing them** within a two-directory snapshot.
+2. **Build two trees through an alternate index** and name the resulting commit.
+3. **Explain the graph using observations** of reuse, history and checkout state.
+
 [← Back to Git and GitHub](<../README.md>)

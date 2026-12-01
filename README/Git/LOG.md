@@ -3881,3 +3881,26 @@ Entries below record actual checks immediately after each unit, before advancing
   then local-only lookup passed. Unshallowing restored the three
   commits at the same tip. Navigation, headings and whitespace passed.
 - Remaining: 28 revision2 units beginning G12-4.1 and ending G15-4.1.
+
+#### G12-4.1 — Construct and explain a commit without porcelain
+
+- Done: Added a two-snapshot plumbing assessment using alternate
+  indexes, shared nested objects, an explicit commit parent and ref
+  publication after readback checks.
+- Research: Searched the implemented domain for raw construction
+  and index owners. Read current alternate index, update-index,
+  read-tree and write-tree contracts on 2026-12-01. The Pro Git
+  plumbing sequence and Julia Evans's observable-data approach
+  carry forward. The new fixture adds shared subtrees and a
+  separate index boundary.
+- Files touched: New G12-4.1 leaf, domain12 index and active LOG.
+- Links: Opened implemented assessment with focused object,
+  index, ref and staged automation owners.
+- Verification: Whole fixture passed on Git 2.56.1/Bash 5.3.9.
+  Both first tree paths shared a blob and subtree ID. Docs kept
+  its subtree while public and root changed. Exact diff path,
+  parent and both file readbacks matched. Ref creation made the
+  commit reachable, strict fsck passed and the ordinary index
+  and worktree remained unpopulated. Navigation, required headings
+  and whitespace passed.
+- Remaining: 27 revision2 units beginning G12-5.1 and ending G15-4.1.
