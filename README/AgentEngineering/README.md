@@ -4,7 +4,7 @@ Build agents that can use tools, explain their results, and recover from failure
 
 The first modules assume basic JavaScript, TypeScript, Git, and command-line literacy. Advanced labs build on backend development, testing, and production operations. The initial local baseline is Node.js 24 LTS and TypeScript 7.0.2, checked on 2026-12-01. Hosted exercises state their access requirements and individual labs specify their tested versions.
 
-The track is in progress. This index lists modules as their first lesson becomes available.
+The 83 lessons progress from Junior through Mentor. Executable lesson examples and the main local labs were also checked on Node.js 26.14.0 LTS.
 
 | # | Module |
 | --- | --- |
@@ -20,5 +20,15 @@ The track is in progress. This index lists modules as their first lesson becomes
 | 10 | [Durable execution and production reliability](<10 Durable execution and production reliability/README.md>) |
 | 11 | [Agent evaluation and observability](<11 Agent evaluation and observability/README.md>) |
 | 12 | [Production capstone and technical leadership](<12 Production capstone and technical leadership/README.md>) |
+
+## Projects and evidence
+
+- [Read-only support assistant](<01 Foundations and a first agent/sections/2. First execution/2.2. First TypeScript agent with one tool.md>)
+- [Repository release-note review and CI](<04 Skill engineering and repository harnesses/sections/2. Repository operations/2.2. Headless Codex hooks and CI checks.md>)
+- [Adaptive support triage](<06 Adaptive delegation and scheduling/sections/2. Scheduler under pressure/2.3. Compare fixed dynamic and single agent runs.md>)
+- [ChatGPT-only Think Tank](<08 The Think Tank skill and service/sections/1. ChatGPT and Codex experience/1.2. Native team execution.md>) and [MCP service lab](<08 The Think Tank skill and service/sections/2. Multi-provider version/2.1. ChatGPT front end and MCP tool bridge.md>)
+- [Durable document reviewer](<10 Durable execution and production reliability/sections/2. Serving and operating/2.2. Deployment versioned runs and rollback.md>)
+- [Tutorial effort comparison with recorded Codex trials](<11 Agent evaluation and observability/sections/1. Evaluation design/1.3. Repeated trials and fair comparisons.md>)
+- [Decision assistant capstone and engineering portfolio](<12 Production capstone and technical leadership/examples/decision-assistant/PORTFOLIO.md>)
 
 [Approved curriculum and progress](<LOG.md>) · [← Back to Tutorials](<../../README.md>)
