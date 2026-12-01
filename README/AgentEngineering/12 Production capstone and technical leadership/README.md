@@ -26,4 +26,9 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Conduct a design review from measured evidence** — Defend the route, constraints and proposed rollout using the capstone results.
 2. **Practice the live classroom incident** — Run the actual fault drill, mitigate the observed problem and write a corrective plan.
 
+### [2.2. Mentoring exercise and portfolio walkthrough](<sections/2. Teach and lead/2.2. Mentoring exercise and portfolio walkthrough.md>)
+
+1. **Review a design without taking over its implementation** — Give specific feedback with the risk, evidence and a reproducible acceptance criterion.
+2. **Use the capstone as a defensible portfolio** — Present decisions, numbers, recovery and a concrete mentoring example in sequence.
+
 [← Back to track](<../README.md>)
