@@ -3617,3 +3617,26 @@ Entries below record actual checks immediately after each unit, before advancing
   value each returned 1. No service access, credentials, actual fork
   event or permission enforcement was exercised.
 - Remaining: 40 revision2 units beginning G11-3.3 and ending G15-4.1.
+
+#### G11-3.3 — Runners environments and release automation boundaries
+
+- Done: Added runner access and lifetime choices, reusable-workflow
+  permission and environment behavior, an approval handoff rehearsal
+  and a short-lived workload identity explanation.
+- Research: Searched the track for runner, environment and identity owners
+  and reused release evidence and delivery vocabulary. Read GitHub's
+  runner guidance and first-hand runner comparison, environment settings,
+  reusable call contract and OIDC overview and workflow claims on
+  2026-12-01. Read GitHub Engineering's short-lived signing identity
+  example as a concrete scoped provider exchange.
+- Files touched: New G11-3.3 leaf, domain11 index and active LOG.
+- Links: Added the implemented entry and focused artifact, job trust,
+  deployment vocabulary and release publication owners.
+- Verification: Exact YAML passed actionlint 1.7.12. Ran both Bash
+  5.3.9 blocks in isolated Git 2.56.1 repositories. Captured the actual
+  job output fields and fed them to a separate checkout. It passed
+  unchanged, rejected modified package bytes at the same HEAD with
+  status 2 and rejected a different HEAD with status 1. Navigation,
+  required headings and whitespace passed. Hosted approval, runner
+  controls, OIDC exchange and publication were not executed.
+- Remaining: 39 revision2 units beginning G11-4.1 and ending G15-4.1.

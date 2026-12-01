@@ -62,4 +62,11 @@ documented hosted behavior and actual service runs.
 3. **Validate metadata without generating shell code** with a no-checkout, empty-permissions title check.
 4. **Review and pin the code a workflow imports** using reviewed source identities and current lockfile scope.
 
+### [3.3. Runners environments and release automation boundaries](<sections/3. Data and trust boundaries/3.3. Runners environments and release automation boundaries.md>)
+
+1. **Choose a runner by its access and lifetime** and account for operator responsibilities.
+2. **Put the approval on the job that needs it** across repository settings and reusable calls.
+3. **Rehearse the protected handoff without publishing** by comparing revision and package bytes.
+4. **Understand short-lived identity at the destination** through job claims and trust policy.
+
 [← Back to Git and GitHub](<../README.md>)
