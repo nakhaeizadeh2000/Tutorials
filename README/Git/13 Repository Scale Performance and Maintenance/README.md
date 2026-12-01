@@ -19,4 +19,12 @@ first. This domain is in progress.
 2. **Reproduce a bounded comparison with an identical result** by toggling one query structure.
 3. **Decide which conclusion transfers** using workload, sample spread and later cost.
 
+## 2. Reduce the work requested
+
+### [2.1. Sparse checkout cone mode and sparse index](<sections/2. Reduce the work requested/2.1. Sparse checkout cone mode and sparse index.md>)
+
+1. **Choose directories and predict which files appear** including parent-level paths.
+2. **Compare checkout selection, index entries and committed files** in the same repository.
+3. **Diagnose an expanded working set before shrinking it** while retaining local edits.
+
 [← Back to Git and GitHub](<../README.md>)

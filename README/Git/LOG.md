@@ -3965,3 +3965,25 @@ Entries below record actual checks immediately after each unit, before advancing
   the graph, 3 ms with it and 14 ms for graph creation. No cold
   cache or hosted load test. Navigation, headings and whitespace passed.
 - Remaining: 24 revision2 units beginning G13-2.1 and ending G15-4.1.
+
+#### G13-2.1 — Sparse checkout cone mode and sparse index
+
+- Done: Added a cone and index comparison, preserved an excluded
+  local edit, reapplied sparsity and previewed recent cleanup behavior.
+- Research: Searched worktree, index, clone and cleanup owners.
+  Read the current set, check-rules, clean and reapply contracts on
+  2026-12-01. Read Derrick Stolee's original implementation account
+  for sparse directory entries and command-specific expansion. Used
+  current set syntax rather than its historical init example.
+- Files touched: New G13-2.1 leaf, domain13 index and active LOG.
+- Links: Opened the implemented reduction section and precise index,
+  clone mechanism and cleanup owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Verified included ancestor files, excluded sibling and exact
+  committed bytes. Ordinary listing expanded paths, sparse listing
+  retained directory entries. Narrowing kept the edit and reported
+  expansion. Restoring only the synthetic edit and reapplying worked.
+  Full-index compatibility left the cone intact. Clean dry run
+  reported archived/output.txt and preserved it. Navigation,
+  required headings and whitespace passed.
+- Remaining: 23 revision2 units beginning G13-2.2 and ending G15-4.1.
