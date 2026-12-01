@@ -3528,3 +3528,24 @@ Entries below record actual checks immediately after each unit, before advancing
   passed. The checkout action, GitHub scheduler, expression evaluation,
   permissions and hosted runner were not executed.
 - Remaining: 44 revision2 units beginning G11-2.2 and ending G15-4.1.
+
+#### G11-2.2 — Pull-request push and merge-group checks
+
+- Done: Added a single integration check covering three event revisions,
+  with a diagnostic exercise for missing, skipped and wrongly scoped results.
+- Research: Searched the Git track for required checks and merge queues and
+  reused the G08 owners. Read the current GitHub event, job condition and
+  required-check troubleshooting references on 2026-12-01. Carried forward
+  the first-hand GitHub Engineering queue account for combined candidates.
+  Used the JavaScript test-anatomy pattern of varying revision selection
+  independently of behavior.
+- Files touched: New G11-2.2 leaf, domain11 index and active LOG.
+- Links: Added the implemented entry and precise workflow, merge queue,
+  required-check and semantic-integration owners.
+- Verification: Extracted the exact workflow and both diagnostic variants.
+  All three passed actionlint 1.7.12. Ran the exact script with Bash 5.3.9
+  and isolated Git 2.56.1 state. Push and simulated PR merge passed, the
+  correct group commit with Wait returned 1 and the wrong good checkout
+  returned 2. Navigation, numbered sections and whitespace passed.
+  Hosted event delivery, check state and branch enforcement were not run.
+- Remaining: 43 revision2 units beginning G11-2.3 and ending G15-4.1.

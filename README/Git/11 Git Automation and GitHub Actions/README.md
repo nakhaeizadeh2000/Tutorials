@@ -34,4 +34,10 @@ documented hosted behavior and actual service runs.
 2. **Build and interpret a minimal push check** using the event revision and observed behavior.
 3. **Distinguish a workflow check from a local rehearsal** by identifying what each run actually exercises.
 
+### [2.2. Pull-request push and merge-group checks](<sections/2. Actions execution model/2.2. Pull-request push and merge-group checks.md>)
+
+1. **Choose the event and the revision it should check** for a push, proposal or group candidate.
+2. **Use one stable check name and verify its actual input** through an explicit checkout assertion.
+3. **Diagnose a missing, skipped or wrongly scoped result** from event, job and revision evidence.
+
 [← Back to Git and GitHub](<../README.md>)
