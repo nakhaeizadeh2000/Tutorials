@@ -4159,3 +4159,24 @@ Entries below record actual checks immediately after each unit, before advancing
   No live secret, issuer, fork or hosted scanning was used.
   Navigation, required headings and whitespace passed.
 - Remaining: 15 revision2 units beginning G14-2.1 and ending G15-4.1.
+
+#### G14-2.1 — Verify object integrity and diagnose missing data
+
+- Done: Added integrity triage and an isolated missing-blob case
+  repaired from independently validated content while preserving evidence.
+- Research: Searched the track for local recovery, packs and
+  promisor ownership. Read current fsck validity/connectivity and
+  partial clone contracts on 2026-12-01. Read Pro Git's original
+  data recovery walkthrough and kept storage manipulation limited
+  to a known disposable loose object.
+- Files touched: New G14-2.1 leaf, domain14 index and active LOG.
+- Links: Opened implemented integrity section with focused object,
+  reflog, promisor and retention owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Healthy copy passed strict fsck and affected copy retained
+  HEAD and tree while fsck failed with the exact missing blob.
+  Repaired independent copy wrote identical blob ID, passed strict
+  fsck and reproduced exact committed bytes. Damaged store and
+  removed loose file remained available as evidence. Navigation,
+  required headings and whitespace passed.
+- Remaining: 14 revision2 units beginning G14-2.2 and ending G15-4.1.

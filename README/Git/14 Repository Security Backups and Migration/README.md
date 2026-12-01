@@ -19,4 +19,12 @@ first. This domain is in progress.
 2. **Verify three outcomes with a dummy marker** across the issuer model, current snapshot and earlier copies.
 3. **Inventory the copies and decide what to clean** with owners and evidence.
 
+## 2. Integrity and recovery copies
+
+### [2.1. Verify object integrity and diagnose missing data](<sections/2. Integrity and recovery copies/2.1. Verify object integrity and diagnose missing data.md>)
+
+1. **Classify the evidence before changing the store** by distinguishing refs, promised objects and loss.
+2. **Preserve a damaged fixture and repair an independent copy** with exact object identity checks.
+3. **Decide which copy can supply a safe recovery** before moving or publishing refs.
+
 [← Back to Git and GitHub](<../README.md>)
