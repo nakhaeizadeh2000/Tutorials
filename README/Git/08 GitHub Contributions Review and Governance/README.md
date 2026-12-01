@@ -61,4 +61,11 @@ and plan eligibility remain specific to each feature.
 3. **Reason through the complete effective policy:** Solve layered-review, force-update and disabled-rule cases from explicit facts.
 4. **Verify a sandbox policy through observed attempts and resulting state:** Plan meaningful rejected/accepted checks and distinguish configuration from enforcement evidence.
 
+### [3.2. CODEOWNERS required reviews and status checks](<sections/3. Governance and enforcement/3.2. CODEOWNERS required reviews and status checks.md>)
+
+1. **Route ownership from the correct file and branch:** Inspect ordered assignments, base-policy bytes and eligible ownership.
+2. **Choose approval requirements that express the actual review contract:** Distinguish owner routing, approval count, stale reviews and current team-specific rules.
+3. **Require identifiable check evidence on the relevant revision:** Diagnose context/source/revision mismatches and missing or skipped results.
+4. **Diagnose an apparently approved and green proposal:** Resolve a constructed stale-review and wrong-check packet without weakening its policy.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -2626,3 +2626,38 @@ Entries below record actual checks immediately after each unit, before advancing
   Rule Insights read or policy timing measurement is claimed. Reused local
   deletion-denial evidence remains explicitly separate in its original owner.
 - Remaining: 73 revision2 units beginning G08-3.2, then every later original row.
+
+#### G08-3.2 — CODEOWNERS required reviews and status checks
+
+- Done: Wrote ownership/base-file inspection, eligible owner versus required
+  approvals, current team-review rules, check identity/revision diagnosis and a
+  constructed stale-approval/wrong-source/test-merge packet with skipped variation.
+- Research/decisions: Section3 repo-wide overlap search and read authority owners
+  carry forward. Read current GitHub about-code-owners, available-rules-for-rulesets,
+  status-checks and troubleshooting-required-status-checks pages on2026-12-01.
+  Old required-review route was inaccessible; current available-rules review
+  passages supply the needed primary behavior instead. Cited canonical URLs;
+  reject troubleshooting page's obsolete Node12/14/16 example and do not copy it.
+  Additional unattributed-agent approval/secret-scanning rules are explicitly
+  preview in the source and are excluded from stable defaults here.
+- Current stable integration/source evaluation: Read original2026-02-17 required
+  reviewer GA notice; integrate designated-team counts/path exclusions into this
+  topical owner, with organization-team scope and no personal-repository claim.
+  Read only Lulla/Kula/Treude study abstract, arXiv2512.05551v3 revised2026-11-11;
+  transfer designated-versus-contribution ownership question, not a causal speed
+  guarantee or claim the full empirical method was reviewed. Reuse JavaScript
+  observable-state and review-contract calibration; this demonstration inspects
+  Git bytes, not a homegrown replacement CODEOWNERS evaluator.
+- Files touched: New G08-3.2 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual entry/four promises, precise governance/review/
+  recorded-content/stack owners plus current primary and research citations.
+- Verification: Complete Bash fence passed on Git2.56.1/Bash5.3.9. Captured base
+  retained four ownership lines; head proposed a different one-line policy;
+  exactly CODEOWNERS/access.md changed, main remained base and checkout clean.
+  Actual output matches both stored files; no routing/parser claim inferred.
+  All root/Git links, numbered required sections and git diff --check passed.
+  Inspected four promises, pattern example, policy packet and skipped variation
+  against documentation. Corrected wording to identify last pusher rather than
+  commit author. No live owner routing, approval dismissal, workflow/check-suite,
+  status publication, required-team enforcement or timing test executed.
+- Remaining: 72 revision2 units beginning G08-3.3, then every later original row.
