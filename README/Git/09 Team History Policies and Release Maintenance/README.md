@@ -30,4 +30,11 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 2. **Publish only the tag references intended for the destination:** Verify explicit tag exchange, refusal of replacement and broader follow-tags selection.
 3. **Coordinate version mistakes as a publication decision:** Preserve published name meaning and separate source tags from release artifacts and consumer state.
 
+### [2.2. Commit and tag signing trust decisions](<sections/2. Version records/2.2. Commit and tag signing trust decisions.md>)
+
+1. **Specify the signed subject and expected authority:** Separate object signatures, attribution, signoff and trusted key enrollment.
+2. **Verify signature, trust and behavior as separate observations:** Execute accepted/unaccepted key, revocation, amended-record and tag/commit contrasts.
+3. **Interpret hosted verification under its actual policy and date:** Distinguish historical commit badges, service signing and rewritten source records.
+4. **Write a verification decision with its remaining limits:** Preserve tool/policy/subject evidence without inventing behavior or artifact provenance.
+
 [← Back to Git and GitHub](<../README.md>)

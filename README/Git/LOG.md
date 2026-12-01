@@ -2923,3 +2923,40 @@ Entries below record actual checks immediately after each unit, before advancing
   Read promises and publication guidance; no force remote tag update, real trust
   enrollment, hosted badge/release/build/deployment or timing claim.
 - Remaining: 64 revision2 units beginning G09-2.2, then every later original row.
+
+#### G09-2.2 — Commit and tag signing trust decisions
+
+- Done: Wrote signed-subject/authority decisions, executed separate trust,
+  behavior, revocation, rewritten-record and signed-tag/unsigned-commit cases,
+  and scoped hosted verification/persistent-record interpretation.
+- Research/decisions: Section2 signature/revocation search retained prior tag,
+  attribution and artifact owners; read full key-management vocabulary owner.
+  Existing JavaScript observed-state and explicit-contract calibration carries
+  forward. Read current GitHub about-commit-signature-verification and signing-
+  commits pages on2026-12-01; guessed verifying-signatures URL was inaccessible,
+  so no claim it supplied evidence. Read version-matched verify-commit manual
+  and current Git SSH allowed-signers/revocation configuration. Older man summary
+  says GPG; current config and actual SSH execution establish chosen backend.
+- Source evaluation: Read Danilo Bargen's original2021-11-16 SSH-signatures article
+  (updated2025-03-31), https://blog.dbrgn.ch/2021/11/16/git-ssh-signatures/.
+  Transfer create-versus-verify diagnosis, not deprecated raw-key spelling,
+  public-key/agent assumptions or historical support as a substitute for current
+  versions. Current Git config controls exact trust semantics. GitHub persistent
+  verification is explicitly scoped to commits/network and not generalized to
+  tags. Ordinary PR rebase-and-merge and native stack rebase are separate current
+  operations; do not reconcile their signing rules by treating them as one button.
+- Files touched: New G09-2.2 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise tag, metadata,
+  transport, artifact, key-management, integration/stack and governance owners.
+- Verification: Complete fence passed with Git2.56.1/Bash5.3.9/OpenSSH10.2p1.
+  A-signed Wrong report verified but failed Ready contract; corrected child passed
+  both independently. B record returned failure under A store with No principal
+  matched, then passed distinct B store. A revocation file caused actual failure;
+  restoring original lab policy passed without changing original main. Unsigned
+  amend differed in ID with equal tree and failed verification. Signed tag over
+  unsigned marker verified while target commit did not. Main/source behavior and
+  clean state preserved; temporary keys/stores removed. Expected diagnostics and
+  exit-status branches inspected. Root/Git links, headings and git diff --check
+  passed. Read promises and artifact packet; no hosted badge/key enrollment,
+  persistent-record/revocation integration, release, real custody or speed claim.
+- Remaining: 63 revision2 units beginning G09-2.3, then every later original row.
