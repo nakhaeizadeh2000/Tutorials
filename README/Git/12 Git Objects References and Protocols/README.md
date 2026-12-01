@@ -25,4 +25,12 @@ first. This domain is in progress.
 2. **Test same-format exchange and mixed-format rejection** with explicit local stores and exact bytes.
 3. **Inspect a hosted repository with read-only evidence** through GitHub metadata and the Git protocol.
 
+## 2. References and checkout state
+
+### [2.1. Reference namespaces symbolic refs and transactions](<sections/2. References and checkout state/2.1. Reference namespaces symbolic refs and transactions.md>)
+
+1. **Distinguish a reference name, its target and its object** using the current ref and revision interfaces.
+2. **Reject a stale write and retry from verified state** in a multi-ref transaction.
+3. **Match the update API to the state you need to protect** using expected values and supported commands.
+
 [← Back to Git and GitHub](<../README.md>)

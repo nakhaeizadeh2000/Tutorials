@@ -3773,3 +3773,25 @@ Entries below record actual checks immediately after each unit, before advancing
   SHA-1. No hosted write was attempted. Navigation, required headings
   and whitespace passed.
 - Remaining: 33 revision2 units beginning G12-2.1 and ending G15-4.1.
+
+#### G12-2.1 — Reference namespaces symbolic refs and transactions
+
+- Done: Added exact reference inspection, Git 2.56 ref operations and
+  a two-writer freshness case with a mixed direct/symbolic transaction.
+- Research: Searched the track for branch, object and remote lease owners.
+  Read the current refs, symbolic-ref and update-ref interfaces, Git's
+  data model and Git 2.56 release walkthrough on 2026-12-01. Pro Git's
+  original reference explanation establishes the relationship. Used
+  supported APIs throughout the example.
+- Files touched: New G12-2.1 leaf, domain12 index and active LOG.
+- Links: Opened implemented ref/checkout section and linked the exact
+  object, branch and remote lease owners.
+- Verification: First full run reproduced stale rejection, then exposed
+  duplicate updates through the symbolic ref because no-deref was
+  omitted. Added option no-deref before symref-update and reran the
+  full fence on Git 2.56.1/Bash 5.3.9. Verified missing status 2,
+  unchanged preview after failed prepare, explicit direct and
+  symbolic changes after successful commit, strict ref verification
+  and current create/update/rename/delete commands. Navigation,
+  required headings and whitespace passed.
+- Remaining: 32 revision2 units beginning G12-2.2 and ending G15-4.1.
