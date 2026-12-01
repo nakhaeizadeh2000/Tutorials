@@ -4404,3 +4404,22 @@ Entries below record actual checks immediately after each unit, before advancing
   read after hydration, and a draft seen by only one status mode.
   Navigation, required headings and whitespace passed.
 - Remaining: 3 revision2 units beginning G15-3.1 and ending G15-4.1.
+
+#### G15-3.1 — Teach state transitions and diagnose misconceptions
+
+- Done: Added a predict-observe-explain session with scripted feedback,
+  targeted preservation and a changed-condition transfer prompt.
+- Research: Searched the track for snapshot, index and restore owners
+  and compared the ITVocabulary assessment lesson. Read the ANU
+  classroom procedure and current Git restore, diff and index
+  revision references on 2026-12-01.
+- Files touched: New G15-3.1 leaf, domain15 index and active LOG.
+- Links: Opened the mentoring section and connected precise comparison,
+  first snapshot and restoration owners.
+- Verification: All three Bash blocks ran in order on Git 2.56.1.
+  Observed staged 10→20, working 20→30 and all relevant status
+  columns. Exact assertions proved recorded, staged and working
+  contents after both restores, unchanged HEAD and preserved draft.
+  Navigation, required headings and whitespace passed. The coaching
+  dialogue is scripted.
+- Remaining: 2 revision2 units beginning G15-3.2 and ending G15-4.1.

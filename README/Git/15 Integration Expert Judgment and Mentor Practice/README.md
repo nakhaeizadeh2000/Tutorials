@@ -38,4 +38,12 @@ first. This domain is in progress.
 1. **Collect graph, content and signature evidence** using exact Git observations.
 2. **Write a defensible assessment for each claim** about ancestry, missing data, review and performance.
 
+## 3. Mentoring and assessment
+
+### [3.1. Teach state transitions and diagnose misconceptions](<sections/3. Mentoring and assessment/3.1. Teach state transitions and diagnose misconceptions.md>)
+
+1. **Ask for a prediction and its reason** before reading Git state.
+2. **Observe each state and revise the explanation** from exact differences.
+3. **Repair the index and verify that both edits survived** with a scoped restore.
+
 [← Back to Git and GitHub](<../README.md>)
