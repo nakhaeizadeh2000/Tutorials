@@ -2794,3 +2794,30 @@ Entries below record actual checks immediately after each unit, before advancing
   evidence. Hosted target correction, eligible approval, app check, enforcement,
   queue and deployment remain explicitly unexecuted; no failed run called a pass.
 - Remaining: 68 revision2 units beginning G08-6.1, then every later original row.
+
+#### G08-6.1 — Boundaries of hosted collaboration
+
+- Done: Wrote precise domain ownership map, source/enforcement/release/runtime
+  boundaries and constructed squash/draft-review/disabled-rule handoff with
+  current-check/artifact variations. All13 revision2 domain08 leaves are present;
+  domain/track indexes truthfully mark this domain complete.
+- Research/decisions: Read complete current domain index and previous actual
+  investigation boundary; focused repository ownership search retained existing
+  operational owners. Reuse already-read JavaScript Fundamentals boundary for
+  exact navigation, excluding stale future-track/technical shortcuts. Current
+  evaluated hosted/access/review/merge/rules/check sources carry forward; this
+  synthesis introduces no new service policy. Release09, automation11 and
+  custody14 remain explicit prose routes until their actual lessons exist.
+- Files touched: New G08-6.1 leaf; domain08 README, Git README and active LOG.
+- Links fixed / added: Actual boundary entry/three promises and precise existing
+  hosted/operational/vocabulary owners. Domain date now describes the actual
+  Nov30–Dec1 reference checks. Root Git entry remains in progress for full track.
+- Verification: Root/Git links, contiguous required headings and
+  git diff --check passed. Python inventory matched all13 revision2 G08 rows
+  against actual leaf files and domain entries. Read all promises, handoff and
+  two variations for supported source versus missing workflow/delivery evidence.
+  This leaf runs no Git, hosted gate, release, deployment or benchmark. Earlier
+  per-unit labs remain the actual execution evidence; no other track changed.
+- Remaining: 67 revision2 units: all original revision1 rows G09-1.1 through
+  G15-4.1. Total77 of144 leaves complete after this unit commit. Continue the same
+  approved EXECUTION phase across domains; Session3 remains open, no approval gate.

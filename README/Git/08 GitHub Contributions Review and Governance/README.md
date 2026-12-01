@@ -2,8 +2,8 @@
 
 Create a suitable collaboration space, propose and review changes, and understand
 which hosted rules govern integration. Complete [history investigation](<../07 History Investigation and Regression Diagnosis/README.md>)
-first. This domain is in progress; only implemented lessons are linked below.
-GitHub.com policy is checked on 2026-11-30; lessons distinguish documented hosted
+first. All 13 approved lessons in this domain are implemented. GitHub.com
+references were checked on 2026-11-30 through 2026-12-01; lessons distinguish documented hosted
 procedures, constructed packets and actual local execution. Account, organization
 and plan eligibility remain specific to each feature.
 
@@ -98,5 +98,13 @@ and plan eligibility remain specific to each feature.
 2. **Reproduce the gap, correct the proposal and refresh the review:** Verify recorded and combined behavior while preserving the reviewer's unfinished work.
 3. **Separate local acceptance from hosted review eligibility:** Report exact local integration evidence and remaining server-side requirements.
 4. **Assess the reasoning and explain a changed constraint:** Use a practical rubric and requirement/base variations to justify the decision.
+
+## 6. Overlaps to avoid
+
+### [6.1. Boundaries of hosted collaboration](<sections/6. Overlaps to avoid/6.1. Boundaries of hosted collaboration.md>)
+
+1. **Return each hosted question to its precise owner:** Navigate access, proposals, review, integration, governance and communication without repeating their mechanics.
+2. **Keep source mechanics, enforcement and delivery in their own scopes:** Route local operations, release support, workflow execution and repository custody appropriately.
+3. **Write a handoff from mixed source and workflow evidence:** Preserve a verified squash result while identifying missing review, checks and release/runtime evidence.
 
 [← Back to Git and GitHub](<../README.md>)
