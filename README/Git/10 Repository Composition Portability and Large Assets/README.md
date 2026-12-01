@@ -47,4 +47,12 @@ states its actual environment and verification limits.
 2. **Compare three imports of the same component** to verify identical files with different ancestry.
 3. **Plan the next update and preserve provenance** with explicit upstream and attribution records.
 
+## 3. Binary and large-file workflows
+
+### [3.1. Git LFS pointers content and retrieval](<sections/3. Binary and large-file workflows/3.1. Git LFS pointers content and retrieval.md>)
+
+1. **Identify the pointer, content and path rule** by checking what Git stores and what LFS stores.
+2. **Verify a missing object and materialize the exact bytes** from a separate local transfer.
+3. **Diagnose the boundary that failed** by inspecting staging, checkout, endpoint and consumer evidence.
+
 [← Back to Git and GitHub](<../README.md>)

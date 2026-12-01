@@ -3321,3 +3321,36 @@ Entries below record actual checks immediately after each unit, before advancing
   prior rate 12 retained. Links, required sections and whitespace passed.
   No upstream round-trip, host custody or scale benchmark was executed.
 - Remaining: 52 revision2 units beginning G10-3.1, then every later original row.
+
+#### G10-3.1 — Git LFS pointers content and retrieval
+
+- Done: Added stored pointer, payload and filter identification, an executed
+  missing-object diagnosis, and local push/fetch/checkout recovery with
+  byte-for-byte assertions.
+- Research: Searched README for existing LFS coverage and reused filter,
+  transport and byte-evidence owners. Official releases superseded the proposal
+  baseline with 3.8.1 on 2026-10-22. Read the tagged pointer spec, config and fetch
+  references and bundled standalone file adapter manual. Read the GitHub scope
+  and GitLab pattern-diagnosis passages on 2026-12-01. Transferred the observed
+  pointer symptom and path diagnosis without treating it as the sole cause or
+  adopting unrelated pruning commands. Used the JavaScript state comparison
+  calibration. Integrated the 3.8.0 stdin ref feature in the tested workflow.
+- Runtime: Downloaded the official Linux amd64 v3.8.1 archive from GitHub Releases.
+  Its SHA-256 e72cf723a4a660438862282e8aecf3885fc8123e88bfcad534cf6b941a354b75
+  matched the official release API asset digest. Extracted under
+  /tmp/tutorial-lfs-runtime/git-lfs-3.8.1 and used its executable on PATH without
+  running an installer or changing system configuration. Reported git-lfs/3.8.1,
+  linux amd64, Go 1.27.3, source a662a6db.
+- Files touched: New G10-3.1 leaf, domain10 index and this active log.
+- Links: Opened the implemented section and linked filtering, transport and
+  artifact owners with matching official references.
+- Verification: Complete fence passed with Git 2.56.1, Git LFS 3.8.1 and Bash
+  5.3.9. The staged pointer matched expected version/digest/size and working
+  bytes remained unchanged. Git-only fetch/clone supplied the correct commit
+  while LFS fetch returned explicit remote-missing-object failure. Local LFS
+  push and stdin fetch supplied cache bytes without replacing the pointer.
+  LFS checkout produced all 4096 original bytes while stored pointer and
+  clean Git state remained intact. All links, required headings and whitespace
+  passed. Local file adapter transfer ran, with hosted authentication, quotas,
+  archive policy and timings outside the verified result.
+- Remaining: 51 revision2 units beginning G10-3.2, then every later original row.
