@@ -3030,3 +3030,35 @@ Entries below record actual checks immediately after each unit, before advancing
   against actual limits. No hosted draft/upload/publish/policy/attestation check,
   compiled binary, authenticated provenance, deployment or speed test executed.
 - Remaining: 61 revision2 units beginning G09-3.2, then every later original row.
+
+#### G09-3.2 — Correct a bad release and communicate recovery
+
+- Done: Wrote affected-identity preservation, mitigation/source/distribution/state
+  decisions, executed compensation/new-package evidence and a scoped correction
+  notice with still-defective-package variation.
+- Research/decisions: Section3 repo-wide rollback/withdrawal search found the
+  existing boundary owner; reread it fully and retain its source/data distinction.
+  Current release protection/management and prior evaluated Keep a Changelog
+  correction/withdrawn-entry passages carry forward through precise citations.
+  Read SemVer2.0.0 unchanged-content rule and actual accidental-incompatible-
+  release FAQs on2026-12-01; do not infer every emergency needs a patch increment.
+  Read Dinah McNutt's original Google SRE Release Engineering chapter introduction,
+  identified-build/repeatable-process/operational coordination passages, not the
+  entire chapter or a present Google deployment-policy audit. Transfer explicit
+  artifact/process decisions, not internal tools, universal cadence or automatic
+  safety claims. JavaScript explicit-contract/failure-tracing calibration applies.
+- Files touched: New G09-3.2 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise revert, assets,
+  candidate-notes, support, maintenance and source/operational vocabulary owners.
+- Verification: Complete fence passed twice with Git2.56.1/Bash5.3.9/tar1.35 and
+  uutils sha256sum0.10.0; second run follows prose/output-spacing clarification.
+  Defective equal-input check passed, unequal inputs returned4 rather than5;
+  compensating child preserved later guide, exact parent and bad ancestry while
+  passing2+2,2+3,0+3. New archive returned5, old archive remained4 with original
+  digest/tag/commit unchanged, external ledger still Recorded-total:4. Final
+  main clean. All links, required headings and git diff --check passed. Read
+  notice/decision table/variation against actual scope. An initial prose patch
+  missed a wrapped line and made no change; corrected specific phrases directly.
+  No hosted release/registry deletion or withdrawal, immutable enforcement,
+  consumer installation, production data correction or recovery-time test ran.
+- Remaining: 60 revision2 units beginning G09-4.1, then every later original row.

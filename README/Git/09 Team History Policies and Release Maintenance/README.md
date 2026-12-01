@@ -53,4 +53,11 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Stage a draft and make publication a separate decision:** Inspect explicit source/asset targets and document upload/draft races without claiming a hosted run.
 4. **Apply immutability and verify its actual evidence boundary:** Distinguish locked assets/tags, editable metadata, release attestations and missing build/behavior evidence.
 
+### [3.2. Correct a bad release and communicate recovery](<sections/3. Published releases/3.2. Correct a bad release and communicate recovery.md>)
+
+1. **Assess the defect and preserve the affected identities:** Separate observed failure, distribution, mitigation and consumer impact.
+2. **Choose source correction and distribution actions independently:** Compare compensation, new versions, warnings and withdrawal under actual policy.
+3. **Rehearse a correction without rewriting the bad version:** Preserve later work and old package evidence while demonstrating unchanged external state.
+4. **Communicate affected scope, consumer action and remaining work:** Write an accurate correction notice and respond to a still-defective replacement asset.
+
 [← Back to Git and GitHub](<../README.md>)
