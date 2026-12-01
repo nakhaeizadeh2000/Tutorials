@@ -3,7 +3,7 @@
 Measure the Git work that dominates your workload, reduce it where
 appropriate and verify the resulting history, checkout and storage.
 Complete [Git objects references and protocols](<../12 Git Objects References and Protocols/README.md>)
-first. This domain is in progress.
+first.
 
 ## 1. Diagnose before optimizing
 
@@ -60,5 +60,12 @@ first. This domain is in progress.
 1. **State the hypothesis and acceptance criteria** for a single index change.
 2. **Change one setting and measure the same work** across initial status, repeats and later fetch.
 3. **Write the report and justify what remains uncertain** with an exact result comparison.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of repository performance](<sections/5. Overlaps to avoid/5.1. Boundaries of repository performance.md>)
+
+1. **Route a measurement to its owner** across checkout, transfer, history and runtime.
+2. **Triage a mixed report without losing recovery evidence** before changing retention.
 
 [← Back to Git and GitHub](<../README.md>)

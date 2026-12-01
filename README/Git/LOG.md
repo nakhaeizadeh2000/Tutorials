@@ -4100,3 +4100,20 @@ Entries below record actual checks immediately after each unit, before advancing
   cold-filesystem or hosted network measurement. Navigation,
   required headings and whitespace passed.
 - Remaining: 18 revision2 units beginning G13-5.1 and ending G15-4.1.
+
+#### G13-5.1 — Boundaries of repository performance
+
+- Done: Added a constructed triage separating Git timing,
+  binary custody, runtime and integrity evidence. Completed domain 13.
+- Research: Searched the implemented domain and earlier LFS,
+  release and workflow owner lessons. Reused the current Trace2
+  and storage documentation and the JavaScript measurement owner.
+- Files touched: New G13-5.1 leaf, domain13 and track indexes and active LOG.
+- Links: Added precise measurement, acquisition, maintenance,
+  distribution and runtime owners. Marked domain13 complete.
+- Verification: Confirmed all nine leaves and index entries.
+  Reran all eight Bash fixtures on Git 2.56.1/Bash 5.3.9, with
+  Python 3.14.4 where needed. All passed, including the expected
+  filesystem monitor limitation path. Navigation, required headings
+  and whitespace passed. The new mixed report is constructed.
+- Remaining: 17 revision2 units beginning G14-1.1 and ending G15-4.1.
