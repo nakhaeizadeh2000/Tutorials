@@ -61,4 +61,5 @@ Recommended mentor path order — follow top-to-bottom (junior → mid → senio
 | 36 | DevOps — CI/CD, Jenkins & pipelines | Planned |
 | 37 | Unified Architecture — monorepo & shared code | Planned |
 | 38 | Production Toolchain — observability, security & release | Planned |
-| 39 | Mentor Capstone — staff/mentor synthesis | Planned |
+| 39 | Agent and Harness Engineering — agent runtimes, orchestration, evaluation & operations | [Open the Agent and Harness Engineering track](<README/AgentEngineering/README.md>) · 83 lessons |
+| 40 | Mentor Capstone — staff/mentor synthesis | Planned |
