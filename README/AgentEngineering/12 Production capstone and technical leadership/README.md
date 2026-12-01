@@ -36,4 +36,11 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Plan a staged adoption with named owners** — Assign decision, evaluation, deployment and data responsibilities before exposure.
 2. **Act on explicit promotion, simplification and stop rules** — Rehearse the runbook and name the evidence needed to move to the next cohort.
 
+## 3. Overlaps to avoid
+
+### [3.1. Capstone boundaries](<sections/3. Overlaps to avoid/3.1. Capstone boundaries.md>)
+
+1. **Map the capstone evidence to its owners** — Find role instructions, allocation, authorization, recovery and evaluation in their canonical lessons.
+2. **Transfer the leadership exercise to another system** — Identify which judgments remain useful outside agent engineering.
+
 [← Back to track](<../README.md>)
