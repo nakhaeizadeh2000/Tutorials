@@ -83,4 +83,11 @@ and plan eligibility remain specific to each feature.
 2. **Verify the newcomer path and prepare useful templates:** Reproduce a documented check from a fresh clone and distinguish local files from hosted template discovery.
 3. **Assign community policy to owners who can maintain it:** Route licensing, support, security and conduct responsibilities and explain inherited-file limits.
 
+### [4.2. Issues projects discussions and documentation publishing](<sections/4. Project communication/4.2. Issues projects discussions and documentation publishing.md>)
+
+1. **Choose a conversation or work record that fits the decision:** Connect Issues, Discussions, hierarchy and dependencies without treating records as implementation.
+2. **Use Projects as views of work with explicit field ownership:** Distinguish field scope, filtered views, automation and resource visibility.
+3. **Choose a documentation surface and verify its publication boundary:** Compare repository docs, separate Wiki history and Pages source/audience/deployment.
+4. **Write a handoff that preserves the remaining publication work:** Diagnose a merged-guide/Done-card packet whose public site is still old.
+
 [← Back to Git and GitHub](<../README.md>)

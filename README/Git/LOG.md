@@ -2727,3 +2727,38 @@ Entries below record actual checks immediately after each unit, before advancing
   cross-platform onboarding, private reporting, moderation, licensing decisions
   and real issue/PR submission remain unexecuted; no general speed claim.
 - Remaining: 70 revision2 units beginning G08-4.2, then every later original row.
+
+#### G08-4.2 — Issues projects discussions and documentation publishing
+
+- Done: Wrote bounded work-record/Discussion choices, sub-issue versus dependency
+  use, Project views/field ownership/visibility, Wiki versus Pages publication
+  boundaries, documentation-only setup and constructed S7/S6/W7 handoff variations.
+- Research/decisions: Section4 entire-repo GitHub Pages/Projects/Discussions/Wiki
+  search found no canonical procedural owner. Read full dependency/DoD/handoff
+  vocabulary owner; reuse general meaning there, adding actual hosted record
+  relationships here. JavaScript distinction/ownership calibration and evaluated
+  Open Source Guides transparency/discoverability reasoning carry forward.
+  Read current GitHub about-issues, issue-dependencies, about-projects,
+  about-discussions, what-is-github-pages, publishing-source, about-wikis and
+  adding/editing-wiki-pages. Read actual issue-fields scope/visibility/migration
+  passages and canonical Project visibility page; initial managing-your-projects
+  plural URL failed, search found/read singular managing-your-project route.
+  Read Enterprise Cloud Pages visibility conditions rather than assume private
+  source means private site. All checked2026-12-01; cited actual canonical URLs.
+- Scope decisions: Current issue fields are distinguished from project-specific
+  fields in their proper initial topic; no schema/automation deep dive. Discussion
+  workflow events and source security remain11. Wikis use separate .wiki.git
+  history, Pages is static publication; no backend runtime or project-management
+  course introduced. Preview issue forms stay optional per prior unit; no guessed
+  service mutation or future-owner link published.
+- Files touched: New G08-4.2 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise community, first-PR,
+  repository audience and handoff owners plus primary sources.
+- Verification: Root/Git relative links, numbered required sections and
+  git diff --check passed. Read all four promises, documented setup and each
+  D7/I7/P7/S7/S6/W7 packet conclusion/variation against supplied evidence and
+  current sources. This is a static decision exercise, not executed issue/Project/
+  Discussion creation, field automation, Wiki cloning, Pages build/publication,
+  audience test or timing benchmark. A successful deployment variation still
+  explicitly leaves reader/link verification rather than inventing that result.
+- Remaining: 69 revision2 units beginning G08-5.1, then every later original row.
