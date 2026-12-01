@@ -4032,3 +4032,25 @@ Entries below record actual checks immediately after each unit, before advancing
   No system limit changed and no successful monitor timing or
   correctness claimed. Navigation, headings and whitespace passed.
 - Remaining: 21 revision2 units beginning G13-3.1 and ending G15-4.1.
+
+#### G13-3.1 — Commit graphs Bloom filters bitmaps and multi-pack indexes
+
+- Done: Added auxiliary structure selection, a path-filter trace and
+  verified multi-pack reachability, including current incremental
+  MIDX capability and compatibility scope.
+- Research: Searched the track for object, history and timing owners.
+  Read Git's graph, changed-path, bitmap and MIDX interfaces and
+  Taylor Blau's first-hand multi-pack design on 2026-12-01.
+  Checked current incremental MIDX/bitmap and compact support.
+- Files touched: New G13-3.1 leaf, domain13 index and active LOG.
+- Links: Opened implemented maintenance section with focused pack,
+  path history and measurement owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Verified three packs, changed-path graph and identical five path
+  history IDs. Initial path pair showed 25 false positives. Changed
+  the unrelated pathname and confirmed 25 definite exclusions and
+  five possible matches without changing history equivalence.
+  Verified the MIDX, tested the bitmap located through it and
+  compared 95 sorted reachable IDs. Navigation, required headings
+  and whitespace passed. No throughput benchmark.
+- Remaining: 20 revision2 units beginning G13-3.2 and ending G15-4.1.

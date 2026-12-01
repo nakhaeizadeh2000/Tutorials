@@ -39,4 +39,12 @@ first. This domain is in progress.
 2. **Compare status cost and invalidate a cached directory** without changing the report's scope.
 3. **Troubleshoot with a fresh comparison** and verify monitor and filesystem support.
 
+## 3. Maintain repository structures
+
+### [3.1. Commit graphs Bloom filters bitmaps and multi-pack indexes](<sections/3. Maintain repository structures/3.1. Commit graphs Bloom filters bitmaps and multi-pack indexes.md>)
+
+1. **Choose an auxiliary structure by the question** the operation needs to answer.
+2. **Verify the structures on a declared graph and pack layout** against ordinary results.
+3. **Maintain and measure only what the workload uses** with modern format compatibility in mind.
+
 [← Back to Git and GitHub](<../README.md>)
