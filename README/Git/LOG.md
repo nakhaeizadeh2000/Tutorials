@@ -2995,3 +2995,38 @@ Entries below record actual checks immediately after each unit, before advancing
   note draft and wrong-range/feature-count exercise against evidence. No hosted
   generation/save/release, build, deployment, all-consumer or timing test claimed.
 - Remaining: 62 revision2 units beginning G09-3.1, then every later original row.
+
+#### G09-3.1 — GitHub releases assets and immutable releases
+
+- Done: Wrote source/archive/asset/release/deployment distinctions, executed
+  packaging and damaged-transfer evidence, documented draft/publication race
+  checks and current immutable-release/attestation scope with behavior variation.
+- Research/decisions: Before section3 searched entire README release-asset/
+  immutable/archive coverage; reread full artifact/provenance vocabulary owner.
+  Existing JavaScript observed-state and contract/isolation calibration carries
+  forward. Read current GitHub about-releases, managing-releases, immutable-
+  releases, prevent-release-changes and verify-release-integrity pages; canonical
+  URLs cited in leaf, checked2026-12-01. Read git-archive description/options and
+  actual CLI2.106.0 create/verify/verify-asset help. Broad combined search output
+  was truncated; relied on bounded rereads and executed help for adopted claims.
+- Source evaluation: Read original2025-10-28 GA notice's actual protection/
+  enablement/verification passages, rejecting promotional secure/trustworthy
+  guarantees and superseded preview status. Read koistya's first-hand2026-09-02
+  github/docs issue45718 actual measured-field table, declared untested fields
+  and linked correction closure. Transfer metadata-versus-locked-subject question;
+  current primary docs corroborate prerelease/latest editability. Do not treat
+  that community experiment as our own hosted test or extend untested API fields.
+- Files touched: New G09-3.1 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual published-release section/entry/four promises;
+  precise artifact, tags, notes, signing, access and delivery owners plus sources.
+- Verification: Complete fence passed with Git2.56.1/Bash5.3.9/GNUtar1.35 and
+  uutils sha256sum0.10.0. Explicit-source TAR and generated standalone Bash asset
+  extracted separately and both printed09:00; asset required no hours.txt. Both
+  retained digests passed, appended synthetic transfer damage failed only asset,
+  restored original passed. Source ID/BUILD-INFO/digests saved outside repository;
+  main stayed selected source and clean. Expected checksum warning inspected.
+  All links, required headings and git diff --check passed. Read promises,
+  documentation-only draft/verification commands and behavior-failure packet
+  against actual limits. No hosted draft/upload/publish/policy/attestation check,
+  compiled binary, authenticated provenance, deployment or speed test executed.
+- Remaining: 61 revision2 units beginning G09-3.2, then every later original row.

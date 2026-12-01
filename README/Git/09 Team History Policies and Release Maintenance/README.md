@@ -44,4 +44,13 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Translate evidence into consumer-facing notes and a compatibility decision:** Explain meaningful changes under a declared project contract and preserve verification limits.
 4. **Review generated notes before accepting them:** Select the previous tag deliberately and reconcile generated records with actual source and consumer impact.
 
+## 3. Published releases
+
+### [3.1. GitHub releases assets and immutable releases](<sections/3. Published releases/3.1. GitHub releases assets and immutable releases.md>)
+
+1. **Separate the source record, downloadable package and release page:** Identify source, archive, uploaded asset, hosted record and deployment evidence independently.
+2. **Prepare and check the exact files before uploading:** Generate and extract a local package, check its behavior and detect a damaged archive against retained digests.
+3. **Stage a draft and make publication a separate decision:** Inspect explicit source/asset targets and document upload/draft races without claiming a hosted run.
+4. **Apply immutability and verify its actual evidence boundary:** Distinguish locked assets/tags, editable metadata, release attestations and missing build/behavior evidence.
+
 [← Back to Git and GitHub](<../README.md>)
