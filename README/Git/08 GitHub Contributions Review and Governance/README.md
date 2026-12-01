@@ -75,4 +75,12 @@ and plan eligibility remain specific to each feature.
 3. **Connect required checks to the queue's actual event:** Distinguish merge-group triggers/results from ordinary PR evidence.
 4. **Observe queue entry, removal and integration as different outcomes:** Inspect eligibility, waiting states and failure reasons before reporting completion.
 
+## 4. Project communication
+
+### [4.1. README contribution guides templates and repository community](<sections/4. Project communication/4.1. README contribution guides templates and repository community.md>)
+
+1. **Give each document a clear reader and responsibility:** Connect project introduction, contribution guidance and evidence prompts without duplicating their owners.
+2. **Verify the newcomer path and prepare useful templates:** Reproduce a documented check from a fresh clone and distinguish local files from hosted template discovery.
+3. **Assign community policy to owners who can maintain it:** Route licensing, support, security and conduct responsibilities and explain inherited-file limits.
+
 [← Back to Git and GitHub](<../README.md>)

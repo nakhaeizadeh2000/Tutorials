@@ -2691,3 +2691,39 @@ Entries below record actual checks immediately after each unit, before advancing
   trigger and hosted steps; no actual queue, event, CI, auto-merge, deployment,
   third-party runner or timing benchmark ran. No universal throughput claim.
 - Remaining: 71 revision2 units beginning G08-4.1, then every later original row.
+
+#### G08-4.1 — README contribution guides templates and repository community
+
+- Done: Wrote document responsibilities, complete fresh-clone onboarding/check
+  example with Markdown issue/PR templates, community ownership/default-file
+  distinctions and a constructed inherited-doc/unmonitored-channel repair packet.
+- Research/decisions: Before section4 searched full README CONTRIBUTING/template/
+  community coverage; only an unrelated language shape example appeared. Read
+  full reproducible-issue and licensing vocabulary leaves (reread truncated
+  licensing opening) and JavaScript Fundamentals boundary for precise ownership.
+  Existing contract/isolation calibration carries forward; this leaf adds
+  actual newcomer/file placement rather than repeat full reporting definitions.
+  Read current GitHub contributor-guidelines, configuring-issue-templates,
+  PR-template, default-community-file, security-policy and code-of-conduct pages;
+  canonical URLs cited inline. Read issue-form syntax and configuration preview
+  notices: YAML forms remain explicitly public preview on2026-12-01, so selected
+  stable Markdown templates rather than silently recommending preview defaults.
+- Source evaluation: Read Open Source Guides Building Welcoming Communities
+  actual entry-doc, contribution-friction, responsiveness and private-report
+  passages. Transfer discoverability and realistic process, rejecting fixed
+  response deadlines, public-everything framing and unsupported causal speed
+  claims. Security-policy old route redirected to current how-tos path, read
+  relevant setup passage. No template creates a real inbox, legal license or
+  service integration; no new license recommendation was made.
+- Files touched: New G08-4.1 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual communication section/entry/three promises; precise
+  contribution, report, review, gate and licensing owners plus current sources.
+- Verification: Complete Bash fence passed on Git2.56.1/Bash5.3.9. Committed eight
+  supplied project files; independent --no-local clone retained exact recorded ID,
+  README output matched09:00 and documented check passed. Deliberate hours10:00
+  failed; restored09:00 passed and clone stayed clean. Both template files existed.
+  Required sections/navigation and git diff --check passed. Read promises and
+  community packet against docs and actual output. Hosted chooser/population,
+  cross-platform onboarding, private reporting, moderation, licensing decisions
+  and real issue/PR submission remain unexecuted; no general speed claim.
+- Remaining: 70 revision2 units beginning G08-4.2, then every later original row.
