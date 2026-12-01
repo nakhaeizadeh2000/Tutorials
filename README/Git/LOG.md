@@ -2821,3 +2821,38 @@ Entries below record actual checks immediately after each unit, before advancing
 - Remaining: 67 revision2 units: all original revision1 rows G09-1.1 through
   G15-4.1. Total77 of144 leaves complete after this unit commit. Continue the same
   approved EXECUTION phase across domains; Session3 remains open, no approval gate.
+
+#### G09-1.1 — Trunk-based feature-branch and release-branch workflows
+
+- Done: Began domain09 with integration/review/support distinctions, justified
+  policy comparison, concrete Service/Library policy exercise and changed-
+  constraint variations. Published only this existing leaf/domain in navigation.
+- Research/decisions: Before section1 searched all README trunk/Gitflow/release/
+  feature-branch coverage; read full collaboration/release boundary and CI/CD/
+  environment vocabulary owners. Keep definitions and local operations there.
+  JavaScript distinction/ownership calibration carries forward; this unit asks
+  for reasoned policy decisions, not another branch-command walkthrough.
+  Read current GitHub flow page plus Fowler2020-05-28 article actual integration-
+  frequency, feature-comparison and release-branch passages. Transfer separation
+  of cadence and support, not its stronger universal preference/rate assertions.
+- Specialist source evaluation: Read trunkbaseddevelopment.com introduction,
+  short-lived-feature-branches and branch-for-release actual relevant passages on
+  2026-12-01; URLs cited. Transfer timely review, limited divergence and selective
+  maintenance. Reject universal team-size/two-day/one-developer quotas, agent
+  productivity claims, guarantee of healthy builds, erroneous universal stash
+  single-commit shortcut and blanket fix-only-on-trunk rule. Its old-line-only
+  exception informs the explicit variation, not a personnel-blame narrative.
+  Read Vincent Driessen's original2010 model structure plus2020-03-05 reflection;
+  transfer context-specific simplicity, not branch-equals-production assumptions
+  or a requirement to adopt all Gitflow roles. Current Git/GitHub operational
+  owners validate mechanics and source-versus-delivery limits.
+- Files touched: New G09-1.1 leaf/domain09 README; Git README and active LOG.
+- Links fixed / added: Track/domain/actual-leaf chain, precise review/gate/queue/
+  transfer/delivery vocabulary owners and selected primary/practitioner sources.
+- Verification: Root/Git links, contiguous numbered required sections and
+  git diff --check passed. Read all four promises, team constraints, concrete
+  choices and changed-support/review/old-defect variations for explicit premises,
+  costs and owner boundaries. This is a static policy exercise; no branch,
+  integration, feature flag, release/deployment or performance test executed.
+  Current scope remains revision2; no other root track was started.
+- Remaining: 66 revision2 units beginning G09-1.2, then every later original row.

@@ -23,5 +23,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 6 | [History editing and patch workflows](<06 History Editing and Patch Workflows/README.md>) — complete |
 | 7 | [History investigation and regression diagnosis](<07 History Investigation and Regression Diagnosis/README.md>) — complete |
 | 8 | [GitHub contributions review and governance](<08 GitHub Contributions Review and Governance/README.md>) — complete |
+| 9 | [Team history policies and release maintenance](<09 Team History Policies and Release Maintenance/README.md>) — in progress |
 
 [← Back to Tutorials](<../../README.md>)
