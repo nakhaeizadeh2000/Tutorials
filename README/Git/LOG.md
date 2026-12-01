@@ -2762,3 +2762,35 @@ Entries below record actual checks immediately after each unit, before advancing
   audience test or timing benchmark. A successful deployment variation still
   explicitly leaves reader/link verification rather than inventing that result.
 - Remaining: 69 revision2 units beginning G08-5.1, then every later original row.
+
+#### G08-5.1 — Review and integrate a realistic contributor change
+
+- Done: Wrote assessment acceptance criteria, complete local upstream/fork/
+  contributor/reviewer solution, actual misleading-check failure, focused author
+  correction, refreshed review, verified local integration and explained rubric.
+- Research/decisions: Section5 full-repo assessment/stale-feedback search found
+  contextual evidence owners, not another Git review assessment. Read full G08-2.2
+  and JavaScript test-anatomy leaf; transfer requirement-focused assertions and
+  isolated state, rejecting numeric AAA quotas, weak naming absolutes and stale
+  runtime assumptions. Current evaluated review, source/range, check, ruleset and
+  integration source maps carry forward through precise existing owner links;
+  no new hosted-policy claim or test framework is introduced. Source visibility
+  of new commits is separated from worktree refresh; local bare relationships
+  remain a model rather than a registered GitHub fork or actual PR.
+- Files touched: New G08-5.1 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual assessment section/entry/four promises; precise
+  target, review, worktree, merge, gate, queue and comparison owners.
+- Verification: Initial full run reached H2 checks then failed at unsupported
+  worktree --create-branch. Corrected to documented -b and reran entire fence on
+  Git2.56.1/Bash5.3.9 successfully. H1 old-hours check passed while requested09:00
+  report failed; H2 corrected hours/checks and removed unrelated final-tree debug.
+  Reviewer stayed H1 until captured H2 checkout. Three-dot changed-file list
+  exactly check/guide/hours; combined merge retained ordered current-base/H2
+  parents, passed guide/data/report09:00+desk and excluded debug. Local upstream
+  equaled tested merge; fork proposal stayed H2. Reviewer local main, selected/
+  unfinished note and reminder remained exact with MM/??; clean worktrees removed.
+  Root/Git links, required numbered sections and git diff --check passed.
+  Read promises, draft feedback, rubric and requirement/base variations against
+  evidence. Hosted target correction, eligible approval, app check, enforcement,
+  queue and deployment remain explicitly unexecuted; no failed run called a pass.
+- Remaining: 68 revision2 units beginning G08-6.1, then every later original row.

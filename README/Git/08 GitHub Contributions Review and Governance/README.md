@@ -90,4 +90,13 @@ and plan eligibility remain specific to each feature.
 3. **Choose a documentation surface and verify its publication boundary:** Compare repository docs, separate Wiki history and Pages source/audience/deployment.
 4. **Write a handoff that preserves the remaining publication work:** Diagnose a merged-guide/Done-card packet whose public site is still old.
 
+## 5. Review assessment
+
+### [5.1. Review and integrate a realistic contributor change](<sections/5. Review assessment/5.1. Review and integrate a realistic contributor change.md>)
+
+1. **State the intended target, contract and acceptance evidence:** Diagnose wrong base repository, misleading legacy check and unrelated scope.
+2. **Reproduce the gap, correct the proposal and refresh the review:** Verify recorded and combined behavior while preserving the reviewer's unfinished work.
+3. **Separate local acceptance from hosted review eligibility:** Report exact local integration evidence and remaining server-side requirements.
+4. **Assess the reasoning and explain a changed constraint:** Use a practical rubric and requirement/base variations to justify the decision.
+
 [← Back to Git and GitHub](<../README.md>)
