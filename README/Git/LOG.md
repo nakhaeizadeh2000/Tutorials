@@ -2856,3 +2856,35 @@ Entries below record actual checks immediately after each unit, before advancing
   integration, feature flag, release/deployment or performance test executed.
   Current scope remains revision2; no other root track was started.
 - Remaining: 66 revision2 units beginning G09-1.2, then every later original row.
+
+#### G09-1.2 — Backport and hotfix maintenance across versions
+
+- Done: Wrote applicability/support matrix, executed main plus two maintained
+  layout/output corrections, per-target ledger and urgent/old-line-only decisions.
+- Research/decisions: Section1 repo search found G06 canonical mechanics; read
+  that full leaf and full support-lifecycle vocabulary owner. Reuse conflict/
+  empty/pick mechanisms there; new outcome is per-line applicability, preserved
+  contracts, adaptation evidence and remaining release work. JavaScript explicit-
+  contract/isolation calibration carries forward. Read actual Go MinorReleases
+  tracking/approval/target passages and current kernel stable admission/
+  prerequisite/equivalent-adaptation/forward-coverage passages on2026-12-01:
+  https://go.dev/wiki/MinorReleases and
+  https://www.kernel.org/doc/html/latest/process/stable-kernel-rules.html.
+  Transfer traceable target decisions; reject old Go version examples as current
+  support facts, Gerrit/mail commands as GitHub defaults, kernel numeric patch/
+  review quotas and a universal main-first rule. No mail or external submission.
+- Files touched: New G09-1.2 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise policy/transfer/
+  worktree/review/support owners and primary project-process citations.
+- Verification: Initial run failed because git mv already selected old-path
+  removal and subsequent add explicitly named absent math.sh. Removed that
+  redundant path, guarded selection and reran full fence successfully on
+  Git2.56.1/Bash5.3.9. All three lines' old2+2 checks passed while2+3 exposed4
+  instead of5. Main corrected expression/checks; support2 focused pick and
+  support1 legacy-layout adaptation each passed2+2,2+3,0+3 with original label.
+  Parent IDs, no next-major file on support lines, exact source trailer, unchanged
+  main/retired refs and final clean checkouts passed. Captured each resulting ID;
+  all root/Git links, required headings and git diff --check passed. Read promises,
+  ledger and target-only variation against evidence. No claim of hosted approval,
+  release, consumer upgrade, all-input arithmetic support or speed benchmark.
+- Remaining: 65 revision2 units beginning G09-2.1, then every later original row.

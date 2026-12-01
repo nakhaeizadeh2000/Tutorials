@@ -15,4 +15,11 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Write a concrete policy from supplied constraints:** Justify different source/support paths for a central service and a multi-version library.
 4. **Revisit the policy when constraints change:** Respond to added support obligations, delayed review and an old-line-only defect.
 
+### [1.2. Backport and hotfix maintenance across versions](<sections/1. Team policy/1.2. Backport and hotfix maintenance across versions.md>)
+
+1. **Decide which lines need the correction before moving patches:** Track support scope, applicability and forward propagation independently.
+2. **Verify a common fix in two different maintained implementations:** Preserve target layout/output while transferring and adapting a tested correction.
+3. **Keep a per-target ledger through acceptance and release:** Distinguish source, approval, target checks, publication and consumer state.
+4. **Handle urgent and target-only fixes without losing the wider decision:** Assess each line explicitly and preserve ongoing work through existing owners.
+
 [← Back to Git and GitHub](<../README.md>)
