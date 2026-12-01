@@ -38,4 +38,11 @@ and plan eligibility remain specific to each feature.
 3. **Submit a review decision whose meaning matches its evidence:** Distinguish comments, approvals, change requests and actual enforcement.
 4. **Respond to feedback and review the changed head again:** Connect suggestions, follow-up commits, refreshed checks and conversation state.
 
+### [2.3. Merge squash rebase and update-branch choices](<sections/2. Contributor workflow/2.3. Merge squash rebase and update-branch choices.md>)
+
+1. **Select the history record the project intends to keep:** Compare hosted merge, squash and replay with current metadata/empty-commit qualifications.
+2. **Compare equal result trees and different follow-up ancestry:** Reproduce three integration graphs, a head update and a focused post-squash contribution.
+3. **Update, merge and verify the actual hosted result deliberately:** Distinguish destinations, current-head matching and observed integration records.
+4. **Distinguish closing a proposal from compensating for an integration:** Trace an open revert proposal separately from accepted source compensation and deployment.
+
 [← Back to Git and GitHub](<../README.md>)

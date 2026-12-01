@@ -2488,3 +2488,37 @@ Entries below record actual checks immediately after each unit, before advancing
   review/comment notification, approval, suggestion application, branch-rule
   enforcement or merge executed; documented procedures are not live test claims.
 - Remaining: 75 units beginning G08-2.3, then every later row in revision 1.
+
+#### G08-2.3 — Merge squash rebase and update-branch choices
+
+- Done: Reconciled the unlogged partial lesson and its domain index, compared
+  three integration records with equal trees, demonstrated a head update and
+  post-squash follow-up, and distinguished close/revert proposals from accepted
+  source compensation. Same approved EXECUTION phase; no new gate is pending.
+- Recovery/context: Read the complete 2490-line LOG in bounded chunks, current
+  policy/skill/workflow/quality files, root/track/domain indexes and actual partial
+  leaf. Verified all 143 approved rows and all 68 previously completed leaves
+  against tracked disk paths and per-file Git history. Re-read JavaScript index
+  and full holes/undefined lesson for equal-looking results with distinct state;
+  reject its stale engine/performance claims and compressed self-corrections.
+  The latest requested sync published through 8b9be652; later commits remain local.
+- Research/decisions: Prior unit research inspected current GitHub merge reference,
+  merge/close/revert and head-update procedures plus CLI merge/update-branch help.
+  Reopened merge reference, head-update and revert pages on2026-12-01; primary
+  URLs are cited in the leaf. Reused evaluated Fowler branching-pattern reasoning
+  for policy trade-offs. GitHub rebase always creates new IDs/committer metadata
+  and drops initially empty commits; the executed nonempty local fixture models
+  graphs, not every hosted metadata rule. Local mechanics remain in03/04/06/07.
+- Files touched: New G08-2.3 leaf, domain08 README and this active LOG.
+- Links fixed / added: Actual contributor entry and four promises; precise merge,
+  replay, review, revision-range, lease and revert owners plus primary citations.
+- Verification: Re-executed the complete Bash fence with Git2.56.1/Bash5.3.9 on
+  Linux. All three entire trees and reports matched; first-parent counts1/1/2,
+  ordered merge parents, squash non-ancestry and two new replay records passed.
+  Base-to-head merge retained main; old-topic post-squash comparison repeated
+  hours/guide while fresh transfer proposed only access.txt. Source refs stayed
+  fixed and final checkout was clean. Expected squash/no-commit output inspected.
+  All root/Git links, numbered required sections and git diff --check passed.
+  Inspected four promises and S/H/R decision packet; no live hosted merge/update,
+  auto-merge, queue, close, revert, empty-commit experiment or deployment executed.
+- Remaining: 74 units beginning G08-3.1, then every later row in revision 1.
