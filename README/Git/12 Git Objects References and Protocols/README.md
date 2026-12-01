@@ -53,4 +53,10 @@ first. This domain is in progress.
 2. **Trace one push and a fetch that share a baseline** and verify their reference effects.
 3. **Diagnose the boundary the trace can establish** across transport, objects and checkout.
 
+### [3.2. Shallow boundaries and promisor objects](<sections/3. Exchanging objects/3.2. Shallow boundaries and promisor objects.md>)
+
+1. **Identify the missing ancestry or missing content** in two kinds of reduced clone.
+2. **Compare shallow and partial readers of one server** and verify their exact differences.
+3. **Verify the server and choose the repair** using capability, history and local object evidence.
+
 [← Back to Git and GitHub](<../README.md>)

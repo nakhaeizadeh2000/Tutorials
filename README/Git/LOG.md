@@ -3859,3 +3859,25 @@ Entries below record actual checks immediately after each unit, before advancing
   baseline, and the fetched blob was readable. Navigation, required
   headings and whitespace passed.
 - Remaining: 29 revision2 units beginning G12-3.2 and ending G15-4.1.
+
+#### G12-3.2 — Shallow boundaries and promisor objects
+
+- Done: Added a same-tip comparison of a shallow reader and a
+  blobless partial reader, capability evidence and distinct recovery.
+- Research: Searched the track for shallow CI, pack and protocol
+  owners. Read current partial clone design, Git glossary, clone
+  and protocol filter reference on 2026-12-01. Read Derrick
+  Stolee's first-hand clone comparison for which operations
+  need history versus content. Kept scale benchmarking for 13.
+- Files touched: New G12-3.2 leaf, domain12 index and active LOG.
+- Links: Added the implemented entry and precise history-depth,
+  pack and negotiation owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Depth one showed a stored parent but one walk result and missing
+  old commit. Server advertised filter, client requested blob:none,
+  and partial reader immediately walked all three commits. The old
+  blob was reported missing and unreadable without lazy fetch.
+  Ordinary read requested its exact ID and returned First edition,
+  then local-only lookup passed. Unshallowing restored the three
+  commits at the same tip. Navigation, headings and whitespace passed.
+- Remaining: 28 revision2 units beginning G12-4.1 and ending G15-4.1.
