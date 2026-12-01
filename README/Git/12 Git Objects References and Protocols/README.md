@@ -33,4 +33,10 @@ first. This domain is in progress.
 2. **Reject a stale write and retry from verified state** in a multi-ref transaction.
 3. **Match the update API to the state you need to protect** using expected values and supported commands.
 
+### [2.2. Ref storage files packed refs and reftable](<sections/2. References and checkout state/2.2. Ref storage files packed refs and reftable.md>)
+
+1. **Compare reference backends and keep the object graph separate** across files, packed refs and reftable.
+2. **Verify a migration in a disposable repository** and compare exact reference and reflog views.
+3. **Plan around writers and tool compatibility** before changing a shared repository.
+
 [← Back to Git and GitHub](<../README.md>)

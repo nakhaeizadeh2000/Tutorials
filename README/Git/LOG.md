@@ -3795,3 +3795,23 @@ Entries below record actual checks immediately after each unit, before advancing
   and current create/update/rename/delete commands. Navigation,
   required headings and whitespace passed.
 - Remaining: 32 revision2 units beginning G12-2.2 and ending G15-4.1.
+
+#### G12-2.2 — Ref storage files packed refs and reftable
+
+- Done: Added a backend comparison, actual packing and reftable
+  migration, worktree refusal and a plan for concurrent-writer control.
+- Research: Searched the track for worktree and object-pack owners.
+  Read repository layout, reftable format, current migration,
+  compaction and backend tools on 2026-12-01. Read the migration
+  introduction and Git 2.56 implementation changes. No first-hand
+  performance result was extrapolated to this fixture.
+- Files touched: New G12-2.2 leaf, domain12 index and active LOG.
+- Links: Added the implemented entry and focused transaction, packing,
+  object storage and linked-worktree owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9. A ref
+  remained readable after its loose file was packed. Migration refused
+  with a linked worktree, and dry run left the active files backend.
+  Actual migration to reftable passed strict ref verification, with
+  identical ref/symref inventory, main reflog, HEAD and tree and a
+  clean worktree. Navigation, required headings and whitespace passed.
+- Remaining: 31 revision2 units beginning G12-2.3 and ending G15-4.1.
