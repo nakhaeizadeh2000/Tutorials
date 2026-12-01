@@ -3640,3 +3640,26 @@ Entries below record actual checks immediately after each unit, before advancing
   required headings and whitespace passed. Hosted approval, runner
   controls, OIDC exchange and publication were not executed.
 - Remaining: 39 revision2 units beginning G11-4.1 and ending G15-4.1.
+
+#### G11-4.1 — GitHub API pagination rate limits and webhooks
+
+- Done: Added a bounded anonymous release inventory, error classification
+  and a raw-body signature verification fixture with delivery guidance.
+- Research: Searched the track for existing CLI, polling and API owners.
+  Read the current API version, pagination, rate-limit and integration
+  practices plus the CLI manual and official webhook validation,
+  delivery and redelivery examples on 2026-12-01. Used the explicit
+  completion and error fixture style from the JavaScript benchmark.
+- Files touched: New G11-4.1 leaf, domain11 index and active LOG.
+- Links: Opened the implemented hosted integration section with the
+  precise CLI, event and API contract owners.
+- Verification: Both exact blocks passed in Python 3.14.4. The live
+  anonymous GET inventory followed two pages (30 plus 8, 38 unique IDs).
+  Mocked a 429 with headers and observed immediate stop after one attempt.
+  A five-page continuation exhausted the cap without claiming completion.
+  OpenSSL independently produced the synthetic fixture digest. Exact
+  webhook code accepted it and rejected changed bytes, missing signature
+  and wrong event. GitHub CLI 2.106.0 help confirmed GET/paginate/slurp.
+  No authenticated call or hosted webhook was used. Navigation, required
+  headings and whitespace passed.
+- Remaining: 38 revision2 units beginning G11-5.1 and ending G15-4.1.

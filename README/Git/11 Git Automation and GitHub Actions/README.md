@@ -69,4 +69,12 @@ documented hosted behavior and actual service runs.
 3. **Rehearse the protected handoff without publishing** by comparing revision and package bytes.
 4. **Understand short-lived identity at the destination** through job claims and trust policy.
 
+## 4. Hosted integrations
+
+### [4.1. GitHub API pagination rate limits and webhooks](<sections/4. Hosted integrations/4.1. GitHub API pagination rate limits and webhooks.md>)
+
+1. **Read every page of a bounded public report** using the next link and an explicit completion condition.
+2. **Classify errors before retrying** from status and rate-limit evidence.
+3. **Validate the original bytes before processing an event** and account for delivery recovery.
+
 [← Back to Git and GitHub](<../README.md>)
