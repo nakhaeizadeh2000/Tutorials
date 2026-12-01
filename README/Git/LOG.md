@@ -3354,3 +3354,30 @@ Entries below record actual checks immediately after each unit, before advancing
   passed. Local file adapter transfer ran, with hosted authentication, quotas,
   archive policy and timings outside the verified result.
 - Remaining: 51 revision2 units beginning G10-3.2, then every later original row.
+
+#### G10-3.2 — LFS migration locking and storage trade-offs
+
+- Done: Added forward versus historical conversion and a local reproduction
+  that retrieves both rewritten revisions. Added path-lock coordination and
+  hosted storage/retention decisions.
+- Research: Refined LFS overlap search and reused normalization, pointer
+  retrieval and rewritten-publication owners. Read matching migrate manual
+  analysis, ref selection, historical import, object-map and forward
+  conversion passages. Read GitLab's original lock policy distinction,
+  endpoint lock verification spec and the installed locksverify config.
+  Read GitHub's published accounting example and remote retention notes on
+  2026-12-01. Kept hosting claims scoped to those platforms and did not adopt
+  destructive deletion as a generic mitigation. JavaScript isolated-contract
+  calibration informs historical fresh-reader checks.
+- Files touched: New G10-3.2 leaf, domain10 index and this active log.
+- Links: Added the implemented entry and precise retrieval, path policy
+  and rewrite owner links.
+- Verification: Complete fence passed with Git 2.56.1, LFS 3.8.1 and Bash
+  5.3.9. Forward commit retained the previous ID and full Git blob while
+  current pointer validated. Selected rewrite migrated both commits, emitted
+  both exact map rows, and produced strict pointers in both revisions.
+  Fresh reader restored both payloads through the local file endpoint.
+  Original source and prior bytes remained available. Links, required
+  sections and whitespace passed. Hosted lock acquisition/enforcement,
+  cost, pruning and migration of other refs remained outside execution.
+- Remaining: 50 revision2 units beginning G10-4.1, then every later original row.

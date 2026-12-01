@@ -55,4 +55,10 @@ states its actual environment and verification limits.
 2. **Verify a missing object and materialize the exact bytes** from a separate local transfer.
 3. **Diagnose the boundary that failed** by inspecting staging, checkout, endpoint and consumer evidence.
 
+### [3.2. LFS migration locking and storage trade-offs](<sections/3. Binary and large-file workflows/3.2. LFS migration locking and storage trade-offs.md>)
+
+1. **Choose a forward transition or a history rewrite** from the identity and retention requirements.
+2. **Rehearse both choices and retrieve historical objects** with an object map and fresh reader.
+3. **Coordinate binary edits and plan asset retention** through locking scope and separate Git/LFS custody.
+
 [← Back to Git and GitHub](<../README.md>)
