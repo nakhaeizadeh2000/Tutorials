@@ -19,4 +19,11 @@ Deliver and defend an internal decision assistant with a reproducible comparativ
 1. **Compare three topologies under equal ceilings** — Run the same evidence cutoff and acceptance oracle across every policy.
 2. **Inject five faults and prove the recovery state** — Use the executed fixture to verify side effects, time bounds and old results.
 
+## 2. Teach and lead
+
+### [2.1. Operational design review](<sections/2. Teach and lead/2.1. Operational design review.md>)
+
+1. **Conduct a design review from measured evidence** — Defend the route, constraints and proposed rollout using the capstone results.
+2. **Practice the live classroom incident** — Run the actual fault drill, mitigate the observed problem and write a corrective plan.
+
 [← Back to track](<../README.md>)
