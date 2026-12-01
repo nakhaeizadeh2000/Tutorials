@@ -33,4 +33,9 @@ first. This domain is in progress.
 2. **Defend a complete policy and its evidence** including admission and recovery.
 3. **Respond to new constraints and identify the remaining choice** without overclaiming what evidence settles.
 
+### [2.2. Investigate an unfamiliar history and challenge claims](<sections/2. Expert judgment/2.2. Investigate an unfamiliar history and challenge claims.md>)
+
+1. **Collect graph, content and signature evidence** using exact Git observations.
+2. **Write a defensible assessment for each claim** about ancestry, missing data, review and performance.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -4385,3 +4385,22 @@ Entries below record actual checks immediately after each unit, before advancing
   to a locally documented owner and observation. The scenario
   is constructed and contains no executable or hosted checks.
 - Remaining: 4 revision2 units beginning G15-2.2 and ending G15-4.1.
+
+#### G15-2.2 — Investigate an unfamiliar history and challenge claims
+
+- Done: Added a lab and worked assessment of graph, payload, signer,
+  review and status claims in an unfamiliar repository.
+- Research: Searched the track for investigation, signing, partial
+  clone and measurement owners. Read git-rev-list first-parent
+  traversal, allowed-signers verification and partial clone semantics
+  against current Git documentation on 2026-12-01.
+- Files touched: New G15-2.2 leaf, domain15 index and active LOG.
+- Links: Added the implemented entry and focused graph, trust,
+  promisor and equivalent-work measurement owners.
+- Verification: Whole fixture passed on Git 2.56.1, Bash 5.3.9
+  and OpenSSH 10.2p1. Confirmed both merge parents, common
+  base and unequal traversal counts, good signature against the
+  fixture allowlist, an initially missing blob and successful local
+  read after hydration, and a draft seen by only one status mode.
+  Navigation, required headings and whitespace passed.
+- Remaining: 3 revision2 units beginning G15-3.1 and ending G15-4.1.
