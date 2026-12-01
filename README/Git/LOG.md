@@ -3705,3 +3705,26 @@ Entries below record actual checks immediately after each unit, before advancing
   Its queue and release handoff is constructed. Prior local
   workflow and read-only service evidence remains in each entry.
 - Remaining: 36 revision2 units beginning G12-1.1 and ending G15-4.1.
+
+#### G12-1.1 — Blobs trees commits and annotated-tag objects
+
+- Done: Opened Git internals with all four object types, a reproducible
+  plumbing-built graph and distinct evidence for snapshot, ancestry and tag.
+- Research: Searched the track for existing object orientation, filters,
+  tags and automation identity. Read the current Git data model, hashing,
+  inspection, tree/commit creation and tag validation references on
+  2026-12-01. Used Pro Git's original construction as a teaching
+  comparison, executing fresh objects with fixed metadata and
+  independent header hashing rather than using its displayed IDs.
+- Files touched: New G12-1.1 leaf, domain12 and track indexes and active LOG.
+- Links: Opened the implemented domain with precise snapshot,
+  normalization, tag and revision owners. Restored the track table's
+  explicit complete marker for the just-completed domain11.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9. Raw
+  payload and typed-object digests differed and the typed digest matched
+  Git's ID. Two named entries reused one blob. Name and mode changed the
+  tree, and parent and message changed commit IDs with the same tree.
+  Duplicate complete construction yielded the same ID. Verified the
+  tag object and peeled commit and the initially absent then explicit
+  refs. Navigation, required headings and whitespace passed.
+- Remaining: 35 revision2 units beginning G12-1.2 and ending G15-4.1.
