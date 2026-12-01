@@ -19,4 +19,10 @@ first. This domain is in progress.
 2. **Recover the base, history and candidate contract** through exact local checks.
 3. **Review a corrected workflow and deliver the evidence** for hosted admission and reproducibility.
 
+### [1.3. Migrate a growing repository without losing reproducibility](<sections/1. Master projects/1.3. Migrate a growing repository without losing reproducibility.md>)
+
+1. **Choose a migration strategy from the constraints** on history, content and working paths.
+2. **Rehearse the move and prove the consumer can use it** with Git and LFS verification.
+3. **Review the cutover evidence and justify the trade-offs** for ongoing support.
+
 [← Back to Git and GitHub](<../README.md>)

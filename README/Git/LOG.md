@@ -4347,3 +4347,23 @@ Entries below record actual checks immediately after each unit, before advancing
   rejected wrong one. Navigation, headings and whitespace passed.
   No fork workflow or hosted rule was executed.
 - Remaining: 6 revision2 units beginning G15-1.3 and ending G15-4.1.
+
+#### G15-1.3 — Migrate a growing repository without losing reproducibility
+
+- Done: Added a forward LFS, unchanged historical release and sparse
+  consumer migration with exact ref, payload and behavior verification.
+- Research: Searched the track for composition, LFS, sparse selection
+  and cutover owners. Read current sparse options, GitHub duplication
+  and Git LFS v3.8.1 pull scope and attribute handling on 2026-12-01.
+- Files touched: New G15-1.3 leaf, domain15 index and active LOG.
+- Links: Added the implemented entry and focused composition, external
+  payload, sparse path and release evidence owners.
+- Verification: Whole fixture passed on Git 2.56.1, Bash 5.3.9,
+  Git LFS 3.8.1 and Python 3.14.4. Old tag and 4,096-byte Git
+  payload matched, new LFS pointer digest matched its 8,192
+  expected bytes, exact refs moved and fresh sparse consumer
+  failed checksum before hydration and passed after it. Git/LFS
+  integrity and clean state passed. Git reported sparse-index
+  expansion during verification, with no speed claim. Navigation,
+  required headings and whitespace passed. No hosted move.
+- Remaining: 5 revision2 units beginning G15-2.1 and ending G15-4.1.
