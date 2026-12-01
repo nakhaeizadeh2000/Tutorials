@@ -2522,3 +2522,45 @@ Entries below record actual checks immediately after each unit, before advancing
   Inspected four promises and S/H/R decision packet; no live hosted merge/update,
   auto-merge, queue, close, revert, empty-commit experiment or deployment executed.
 - Remaining: 74 units beginning G08-3.1, then every later row in revision 1.
+
+### Curriculum revision 2 — current stacked pull-request integration
+
+- Phase/approval: Same approved EXECUTION phase. User's2026-10-22 standing approval
+  explicitly covers later in-track recommendations/additions. Presented this
+  concrete addition in commentary on2026-12-01; no renewed approval is required.
+  Preserve every original revision1 row and its order, inserting the one new row
+  below after G08-2.3 and before G08-3.1. Total144 leaves; domain08 has13 leaves.
+- Reason: GitHub's2026-10-06 GA notice confirms native stacks on all github.com
+  plans. Treat this stable capability in the initial contributor-workflow owner;
+  do not bury it in merge-methods or postpone it to a later catch-up domain.
+  No Enterprise Server availability inference from the github.com announcement.
+
+| Unit | Section | Planned leaf and observable outcome |
+|---|---|---|
+| G08-2.4 | 2. Contributor workflow | Dependent branches and stacked pull requests — choose layer base/head/trunk, reproduce dependent-layer checks and a cascading update, create/link a stack through documented hosted procedures, and assess partial merges and review/check scope. |
+
+- Prerequisites/boundaries: G08-2.1–2.3 and existing G06-1.2 own local rebase range
+  selection, G05-2.3 owns rewritten publication. This addition owns hosted stack
+  relationships and their review/update consequences, not a second general rebase
+  tutorial. Governance and Actions mechanics remain G08-3/G11 owners.
+- Source map: Checked2026-12-01 actual GitHub about-stacked-prs, creating-stacked-
+  pull-requests and reference/stacked-pull-requests pages; same-repository chain,
+  web linking, trunk evaluation, linearity and merge scope. Read original GA
+  changelog https://github.blog/changelog/2026-10-06-stacked-pull-requests-generally-available/;
+  establishes stable status and narrowly retained unchanged-diff approvals; reject
+  promotional productivity percentages as universal teaching evidence. Read
+  github/gh-stack README installation/quick-start/local-tracking passages; extension
+  is separate, not an installed core CLI command. No extension installed/run.
+  Read Tobias Krug's original2026-10-10 report (checkedOct14),
+  https://www.tobiaskrug.com/blog/stacked-pull-requests-in-practice, through tip-CI
+  and tree-comparison passages. Transfer its question about intermediate versus
+  final checks, not its repository-specific release/queue/issue assumptions;
+  current primary reference and a new local fixture corroborate bounded claims.
+- Verification plan: Execute a two-layer helper/caller fixture. Show an initially
+  valid stack, a changed lower-layer interface and stale upper base, then an exact
+  cascading relocation whose clean textual replay fails behavior. Correct/recheck
+  both layers, retain original IDs and distinguish local evidence from hosted
+  stack creation/automatic rebase. Check promises, required sections and navigation.
+- Recovery: 69 leaves verified/committed through G08-2.3 (a4a1428c). Remaining75:
+  G08-2.4 above, then all74 original pending rows G08-3.1 through G15-4.1. Future
+  references to revision2 mean this complete delta plus unchanged revision1 tables.
