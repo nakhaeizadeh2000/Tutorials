@@ -36,4 +36,11 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 1. **Predefine promotion and stop criteria** — Choose thresholds, minimum sample and a reversible change owner.
 2. **Run a failing canary and verify recovery** — Prove the old route returns and preserves existing approvals.
 
+## 3. Overlaps to avoid
+
+### [3.1. Evaluation boundaries](<sections/3. Overlaps to avoid/3.1. Evaluation boundaries.md>)
+
+1. **Match the result to its population and owner** — Distinguish feature tests, benchmark outcomes, product goals and observed telemetry.
+2. **Write a claim with a verifiable limit** — Explain what a better offline score supports and which rollout signal would extend it.
+
 [← Back to track](<../README.md>)
