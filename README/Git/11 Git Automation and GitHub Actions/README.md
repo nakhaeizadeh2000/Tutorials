@@ -77,4 +77,12 @@ documented hosted behavior and actual service runs.
 2. **Classify errors before retrying** from status and rate-limit evidence.
 3. **Validate the original bytes before processing an event** and account for delivery recovery.
 
+## 5. Automation assessment
+
+### [5.1. Build and review a repository change gate](<sections/5. Automation assessment/5.1. Build and review a repository change gate.md>)
+
+1. **Define what must fail and what must pass** using actual commits and observable outcomes.
+2. **Attach the gate to the candidate that needs approval** and identify rule evidence.
+3. **Review a proposed fork workflow before allowing it** by mapping inputs, runners and authority.
+
 [← Back to Git and GitHub](<../README.md>)

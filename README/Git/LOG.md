@@ -3663,3 +3663,24 @@ Entries below record actual checks immediately after each unit, before advancing
   No authenticated call or hosted webhook was used. Navigation, required
   headings and whitespace passed.
 - Remaining: 38 revision2 units beginning G11-5.1 and ending G15-4.1.
+
+#### G11-5.1 — Build and review a repository change gate
+
+- Done: Added a schedule gate with actual committed rejection and recovery,
+  a PR/merge-group workflow and an assessment of an unsafe privilege design.
+- Research: Searched approval and admission owners and reused G08 check
+  producer policy and G11 trust/event boundaries. Read the current hosted
+  required-check, merge-group and secure use guidance on 2026-12-01.
+  The JavaScript behavior-fixture calibration motivates an invalid value
+  that still has good syntax.
+- Files touched: New G11-5.1 leaf, domain11 index and active LOG.
+- Links: Opened the implemented assessment and exact status, event,
+  branch policy and trust owners.
+- Verification: Whole Git 2.56.1/Bash 5.3.9 lab passed. Baseline and
+  corrected inputs passed, swapped times returned 4, invalid minutes
+  returned 3 and mismatched SHA returned 2. Final worktree was clean.
+  Exact YAML passed actionlint 1.7.12. Ran the exact runner command
+  on detached good and reversed commits and observed statuses 0 and 4.
+  Navigation, required headings and whitespace passed. Hosted branch
+  rules, fork runs and merge-queue enforcement were not exercised.
+- Remaining: 37 revision2 units beginning G11-6.1 and ending G15-4.1.
