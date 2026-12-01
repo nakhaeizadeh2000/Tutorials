@@ -47,4 +47,10 @@ first. This domain is in progress.
 2. **Extract a component and integrate it into a new consumer** with verified refs and contents.
 3. **Plan the hosted move with separate evidence** for platform records and external data.
 
+### [3.3. Coordinate cutover without reintroducing old history](<sections/3. History and repository migration/3.3. Coordinate cutover without reintroducing old history.md>)
+
+1. **Define the freeze, go criteria and rollback boundary** before moving consumers.
+2. **Require a fresh reader to confirm both stores** through exact refs and LFS bytes.
+3. **Reconcile collaborators against the new baseline** before resuming writes.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -4246,3 +4246,23 @@ Entries below record actual checks immediately after each unit, before advancing
   ancestry and guide and read Report v2. Original tip unchanged.
   Navigation, headings and whitespace passed. No hosted move.
 - Remaining: 11 revision2 units beginning G14-3.3 and ending G15-4.1.
+
+#### G14-3.3 — Coordinate cutover without reintroducing old history
+
+- Done: Added a freeze and rollback decision, exact Git/LFS cutover
+  readiness check and stale writer rejection in a disposable migration.
+- Research: Searched the track for LFS, ref lease and migration
+  owners. Read current GitHub duplication, Git LFS v3.8.1 upload
+  scope and Git's push rules on 2026-12-01. Reused the earlier
+  first-hand exposure and backup examples for the repair boundary.
+- Files touched: New G14-3.3 leaf, domain14 index and active LOG.
+- Links: Added the implemented entry and focused move,
+  LFS and rewritten publication owners.
+- Verification: Whole fixture passed on Git 2.56.1, Bash 5.3.9,
+  Git LFS 3.8.1 and Python 3.14.4. Ref inventories matched while
+  pull reported the expected remote missing object. Explicit upload
+  repaired two readers with exact 4,096-byte payload and LFS fsck.
+  Later stale push was rejected, accepted destination tip and frozen
+  source remained correct. Navigation, headings and whitespace
+  passed. No hosted cutover or access changes.
+- Remaining: 10 revision2 units beginning G14-4.1 and ending G15-4.1.
