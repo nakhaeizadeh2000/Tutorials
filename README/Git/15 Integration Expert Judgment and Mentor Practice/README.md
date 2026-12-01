@@ -25,4 +25,12 @@ first. This domain is in progress.
 2. **Rehearse the move and prove the consumer can use it** with Git and LFS verification.
 3. **Review the cutover evidence and justify the trade-offs** for ongoing support.
 
+## 2. Expert judgment
+
+### [2.1. Defend a team Git policy from constraints](<sections/2. Expert judgment/2.1. Defend a team Git policy from constraints.md>)
+
+1. **Separate requirements from preferences** for integration, review and release support.
+2. **Defend a complete policy and its evidence** including admission and recovery.
+3. **Respond to new constraints and identify the remaining choice** without overclaiming what evidence settles.
+
 [← Back to Git and GitHub](<../README.md>)

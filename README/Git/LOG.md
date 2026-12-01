@@ -4367,3 +4367,21 @@ Entries below record actual checks immediately after each unit, before advancing
   expansion during verification, with no speed claim. Navigation,
   required headings and whitespace passed. No hosted move.
 - Remaining: 5 revision2 units beginning G15-2.1 and ending G15-4.1.
+
+#### G15-2.1 — Defend a team Git policy from constraints
+
+- Done: Added a constructed team-policy defense and worked
+  decisions for integration, review, support, recovery and release.
+  Added three constraint changes with distinct reasoned responses.
+- Research: Searched the track for history policy, rulesets,
+  queue and recovery owners. Rechecked available rules and read
+  GitHub Engineering's queue adoption case on 2026-12-01.
+  Used its measured workload as motivation with bounded relevance.
+- Files touched: New G15-2.1 leaf, domain15 index and active LOG.
+- Links: Opened implemented expert section with precise policy,
+  queue, release and recovery owners.
+- Verification: Navigation, required headings and whitespace
+  passed. Matched each worked decision and changed constraint
+  to a locally documented owner and observation. The scenario
+  is constructed and contains no executable or hosted checks.
+- Remaining: 4 revision2 units beginning G15-2.2 and ending G15-4.1.
