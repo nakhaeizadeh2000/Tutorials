@@ -3125,3 +3125,52 @@ Entries below record actual checks immediately after each unit, before advancing
   the actual execution evidence.
 - Remaining: 58 revision2 units: G10-1.1 through G15-4.1 in original revision1.
   Same approved EXECUTION phase across domains; Session3 remains open, no gate.
+
+#### G10-1.1 — Attributes line endings encodings and normalization
+
+- Done: Began domain10 with effective path policy, index/checkout byte contrasts,
+  binary preservation, declared UTF-16 conversion, scoped tracked normalization
+  and actual-client support decisions. Created existing-content-only navigation.
+- Research/decisions: Before section1 searched all README newline/encoding/
+  normalization coverage; read full text/Unicode vocabulary owner. Existing
+  JavaScript holes/undefined calibration applies to equal-looking display with
+  different underlying states. Read version-matched2.56.1 gitattributes precedence,
+  text/eol, normalization and working-tree-encoding passages plus add renormalize
+  semantics; current web references confirm the topic and are cited inline.
+  Do not repeat the manual's March2018 alternative-client list as a present
+  implementation support matrix. Test actual team clients; this run covers Git.
+- Source evaluation: Read Kevin Shu's original2023-04-28 DEV normalization account
+  actual index/workspace/eol and repair passages plus later discussion through
+  contradictory broad conversion comments. Transfer diagnostic question and
+  eol view, rejecting false autocrlf=false-cancels-all-conversion shorthand,
+  editor/OS absolutes and bulk display-parser delete/reset repair. Current manual
+  and executed byte comparisons settle selected behavior; no claim to a live
+  Windows/macOS or alternative-client compatibility test.
+- Files touched: New G10-1.1 leaf/domain10 README; Git README; active LOG.
+- Links fixed / added: Actual track/domain/leaf navigation and four promises;
+  precise encoding, ignore, comparison, config, whitespace and attribution owners.
+- Verification: First aggregate checker masked a failed earlier fence because
+  the last fence succeeded. Actual first-fence trace identified transient-only
+  autocrlf checkout followed by different status config; fixed by persisting
+  the fresh clone's setting. Also made override path absolute for the correct
+  repository. A Python patch attempt had a syntax error and changed nothing;
+  corrected with apply_patch. Tightened scratch verifier to stop on each fence's
+  nonzero status, then both full fences passed with Git2.56.1/Bash5.3.9.
+  Index LF versus unchanged working CRLF, fresh explicit LF/CRLF, UTF-8 internal
+  versus exact UTF-16LE working bytes and unchanged binary passed. Effective
+  local override observed then removed; fresh clone clean. Policy-only old CRLF
+  remained until explicit renormalize, which selected only attributes/notes;
+  historical/working bytes and untracked draft remained. Expected conversion
+  warnings inspected. All links, headings and git diff --check passed. No
+  speed, cross-platform or all-client support claim. Prior multi-fence labs are
+  being rechecked under the tightened verifier before advancing.
+- Verification follow-up: Reran all21 implemented leaves with multiple Bash
+  fences under the tightened stop-after-failed-fence verifier; all21 passed,
+  including the20 prior leaves and this unit. Current Git runtime and isolated
+  configuration retained; CLI path made available where relevant. One initial
+  audit invocation's yielded session metadata was not retained, so its completion
+  was not counted; repeated with retained session32641 and observed exit0/full
+  pass inventory. This rerun resolves the earlier masking concern for prior
+  multi-fence examples, not a new whole-track editorial review. No prior lesson
+  or closed log was changed. Scratch verifier remains outside the repository.
+- Remaining: 57 revision2 units beginning G10-1.2, then every later original row.
