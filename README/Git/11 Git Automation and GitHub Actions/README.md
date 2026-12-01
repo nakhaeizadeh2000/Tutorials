@@ -20,4 +20,10 @@ documented hosted behavior and actual service runs.
 2. **Test a real commit rejection and a successful retry** against staged contents.
 3. **Decide which checks may run together and where approval belongs** using event restrictions and shared policy.
 
+### [1.3. Aliases templates and reproducible repository checks](<sections/1. Reliable local automation/1.3. Aliases templates and reproducible repository checks.md>)
+
+1. **Choose an alias, a script or a message template for its purpose** and keep command behavior inspectable.
+2. **Check a captured staged tree while leaving unrelated edits in place** and verify that the recorded tree matches.
+3. **Decide which behavior belongs in a shared workflow** by recording the checked input and choosing the enforcement point.
+
 [← Back to Git and GitHub](<../README.md>)

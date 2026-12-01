@@ -3476,3 +3476,25 @@ Entries below record actual checks immediately after each unit, before advancing
   Links, numbered sections and whitespace passed. No hosted gate or timing
   was tested.
 - Remaining: 46 revision2 units beginning G11-1.3 and ending G15-4.1.
+
+#### G11-1.3 — Aliases templates and reproducible repository checks
+
+- Done: Added Git versus shell alias choices, commit editor templates and a
+  direct or aliased check that runs the selected two-file report.
+- Research: Searched README for alias, templates and write-tree. Reused the
+  metadata, config and selection owners. Read current alias execution
+  context, commit.template behavior and write-tree semantics on 2026-12-01.
+  Pro Git's original alias examples support the short-name distinction.
+  Kept commands local and used the JavaScript test-anatomy fixture style to
+  exercise different selected and working inputs.
+- Files touched: New G11-1.3 leaf, domain11 index and active LOG.
+- Links: Added the implemented entry and precise hooks, selection,
+  message and filter owners with primary references.
+- Verification: Entire Bash fence passed with Git 2.56.1/Bash 5.3.9.
+  Working report returned Hours:09:00 while the selected tree returned
+  Hours:10:00 and failed. Restaging the intended setting passed from a
+  subdirectory and by direct script, with exact tree ID. The editor saw both
+  template lines, the new commit matched the checked tree and expected parent,
+  and the private draft remained untracked. Navigation, required headings
+  and whitespace passed. No hosted check or large-project timing ran.
+- Remaining: 45 revision2 units beginning G11-2.1 and ending G15-4.1.
