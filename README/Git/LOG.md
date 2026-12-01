@@ -4226,3 +4226,23 @@ Entries below record actual checks immediately after each unit, before advancing
   strict fsck passed. Original remained unchanged. Navigation, headings
   and whitespace passed. No live repository rewrite or push.
 - Remaining: 12 revision2 units beginning G14-3.2 and ending G15-4.1.
+
+#### G14-3.2 — Split combine and move repositories
+
+- Done: Added a component extraction, explicit ref move and
+  unsquashed composition, with hosted migration evidence boundaries.
+- Research: Searched the track for composition, backup and hosted
+  access owners. Read tagged filter-repo directory and tag options
+  and current GitHub transfer and duplication references on
+  2026-12-01. Reused the earlier tested subtree behavior.
+- Files touched: New G14-3.2 leaf, domain14 index and active LOG.
+- Links: Added the implemented entry and focused filtering,
+  composition, backup and service-transfer sources.
+- Verification: Whole fixture passed on Git 2.56.1/Bash 5.3.9,
+  packaged subtree and filter-repo v2.47.0. Removed platform-only
+  history and checked exact main, maintenance and renamed tag bytes.
+  New local bare destination matched the complete extracted ref
+  inventory and passed strict fsck. Consumer retained imported
+  ancestry and guide and read Report v2. Original tip unchanged.
+  Navigation, headings and whitespace passed. No hosted move.
+- Remaining: 11 revision2 units beginning G14-3.3 and ending G15-4.1.

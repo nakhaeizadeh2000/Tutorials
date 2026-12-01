@@ -41,4 +41,10 @@ first. This domain is in progress.
 2. **Rewrite only the disposable candidate** and compare removed and retained content.
 3. **Review the result before planning publication** using ref, commit and consumer evidence.
 
+### [3.2. Split combine and move repositories](<sections/3. History and repository migration/3.2. Split combine and move repositories.md>)
+
+1. **Choose the history and destination relationship** for extraction, integration or transfer.
+2. **Extract a component and integrate it into a new consumer** with verified refs and contents.
+3. **Plan the hosted move with separate evidence** for platform records and external data.
+
 [← Back to Git and GitHub](<../README.md>)
