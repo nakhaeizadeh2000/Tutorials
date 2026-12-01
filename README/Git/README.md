@@ -28,5 +28,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 11 | [Git automation and GitHub Actions](<11 Git Automation and GitHub Actions/README.md>) — complete |
 | 12 | [Git objects references and protocols](<12 Git Objects References and Protocols/README.md>) — complete |
 | 13 | [Repository scale performance and maintenance](<13 Repository Scale Performance and Maintenance/README.md>) — complete |
+| 14 | [Repository security backups and migration](<14 Repository Security Backups and Migration/README.md>) — in progress |
 
 [← Back to Tutorials](<../../README.md>)

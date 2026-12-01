@@ -4117,3 +4117,25 @@ Entries below record actual checks immediately after each unit, before advancing
   filesystem monitor limitation path. Navigation, required headings
   and whitespace passed. The new mixed report is constructed.
 - Remaining: 17 revision2 units beginning G14-1.1 and ending G15-4.1.
+
+#### G14-1.1 — Repository trust configuration and executable surfaces
+
+- Done: Opened repository operations with a trust inventory, protected
+  ownership and bare-store checks, and safe inspection of distinct
+  tracked and local executable surfaces.
+- Research: Searched the track for config, hook, filter, submodule
+  and hosted trust owners. Read current safe settings and Git's
+  ownership hardening account on 2026-12-01. Kept the case to defensive
+  inspection and current supported behavior. No untrusted code ran.
+- Files touched: New G14-1.1 leaf, domain14 and track indexes and active LOG.
+- Links: Opened the implemented domain with precise config, automation,
+  filters and submodule owners.
+- Verification: First full run found the gitlink directory had not
+  been materialized as an empty placeholder. Added it and reran
+  all commands on Git 2.56.1/Bash 5.3.9. Listed the known configured
+  hook and filter, exact gitlink and reserved URL without execution
+  or fetch. Synthetic ownership refusal ignored the local trust
+  entry. Normal own-repository check passed. Explicit bare policy
+  rejected implicit discovery and accepted the known selected path.
+  Navigation, headings and whitespace passed.
+- Remaining: 16 revision2 units beginning G14-1.2 and ending G15-4.1.
