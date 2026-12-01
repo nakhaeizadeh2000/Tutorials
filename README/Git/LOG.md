@@ -2888,3 +2888,38 @@ Entries below record actual checks immediately after each unit, before advancing
   ledger and target-only variation against evidence. No claim of hosted approval,
   release, consumer upgrade, all-input arithmetic support or speed benchmark.
 - Remaining: 65 revision2 units beginning G09-2.1, then every later original row.
+
+#### G09-2.1 — Lightweight annotated and signed tags
+
+- Done: Wrote tag-name/object/commit distinctions, executed creation/local SSH
+  verification and independent publication/replacement-refusal/new-version labs,
+  then explained coordinated version correction and consumer/source limits.
+- Research/decisions: Before section2 searched entire README annotated/signed/
+  verify-tag coverage; existing vocabulary was the only conceptual owner. Read
+  full artifact/signature evidence leaf; keep general trust/provenance there.
+  JavaScript holes/undefined calibration carries forward for similar-looking
+  names resolving to distinct records. Read actual current git-tag description,
+  backend/options and retagging discussion, git-push tag/follow-tags selections,
+  git-config SSH allowed-signers passages and Pro Git Tagging's create/inspect/
+  share sections. Primary URLs cited; checked2026-12-01. Transfer Pro Git's
+  observable sequence, rejecting loose-file storage shorthand, all-tags-after-pull
+  promise and OpenPGP-only assumptions. Full trust cases remain G09-2.2.
+- Runtime: Confirmed OpenSSH_10.2p1 Ubuntu-2ubuntu3.8, OpenSSL3.5.5 alongside
+  separate Git2.56.1/Bash5.3.9. Synthetic Ed25519 key/trust file existed only in
+  this lab and were removed afterward; no real key/agent/account was used.
+- Files touched: New G09-2.1 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual version-record section/entry/three promises;
+  precise revision, push/fetch, metadata and artifact-evidence owners plus sources.
+- Verification: Both complete Bash fences passed. Lightweight directly named
+  selected commit; annotation/signed tag objects differed while resolving to it.
+  Signed verification passed under explicit allowed key; unsigned annotation
+  correctly failed. Advancing main preserved all tag IDs and old10:00 contents.
+  Explicit branch push omitted tag; explicit tag publication reached reader.
+  Deliberate local replacement push refused, preserving server/reader original;
+  exact old tag object restored and new v1.0.1 fetched with corrected contents.
+  Follow-tags also published extra reachable annotation, excluded lightweight;
+  deleting private label retained main. Expected signing/unsigned/refusal output
+  inspected. Root/Git links, required headings and git diff --check passed.
+  Read promises and publication guidance; no force remote tag update, real trust
+  enrollment, hosted badge/release/build/deployment or timing claim.
+- Remaining: 64 revision2 units beginning G09-2.2, then every later original row.

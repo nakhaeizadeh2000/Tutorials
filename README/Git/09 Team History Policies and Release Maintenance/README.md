@@ -22,4 +22,12 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Keep a per-target ledger through acceptance and release:** Distinguish source, approval, target checks, publication and consumer state.
 4. **Handle urgent and target-only fixes without losing the wider decision:** Assess each line explicitly and preserve ongoing work through existing owners.
 
+## 2. Version records
+
+### [2.1. Lightweight annotated and signed tags](<sections/2. Version records/2.1. Lightweight annotated and signed tags.md>)
+
+1. **Distinguish a tag name, its record and its selected commit:** Create/inspect lightweight, annotated and locally verified signed records without confusing source and signature subjects.
+2. **Publish only the tag references intended for the destination:** Verify explicit tag exchange, refusal of replacement and broader follow-tags selection.
+3. **Coordinate version mistakes as a publication decision:** Preserve published name meaning and separate source tags from release artifacts and consumer state.
+
 [← Back to Git and GitHub](<../README.md>)
