@@ -53,4 +53,12 @@ first. This domain is in progress.
 2. **Preview pruning and prove what a repack preserves** with exact objects and a recovery ref.
 3. **Plan retention and coordinate writers** for a shared repository.
 
+## 4. Scale assessment
+
+### [4.1. Optimize a slow repository with a reproducible report](<sections/4. Scale assessment/4.1. Optimize a slow repository with a reproducible report.md>)
+
+1. **State the hypothesis and acceptance criteria** for a single index change.
+2. **Change one setting and measure the same work** across initial status, repeats and later fetch.
+3. **Write the report and justify what remains uncertain** with an exact result comparison.
+
 [← Back to Git and GitHub](<../README.md>)

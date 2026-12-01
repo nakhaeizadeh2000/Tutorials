@@ -4076,3 +4076,27 @@ Entries below record actual checks immediately after each unit, before advancing
   No schedule or destructive prune was executed. Navigation,
   required headings and whitespace passed.
 - Remaining: 19 revision2 units beginning G13-4.1 and ending G15-4.1.
+
+#### G13-4.1 — Optimize a slow repository with a reproducible report
+
+- Done: Added a single-setting sparse-index assessment with the
+  same cone, edit, source and status contract, and reproduction and
+  reporting criteria for initial, repeat and later fetch observations.
+- Research: Searched the implemented scale domain for causal
+  measurement and compatibility owners. Rechecked sparse-checkout
+  and Trace2 and read the first-hand sparse-index comparison.
+  Used the JavaScript measurement benchmark for retained outputs
+  and visible spread, with cache state stated explicitly.
+- Files touched: New G13-4.1 leaf, domain13 index and active LOG.
+- Links: Opened implemented assessment with focused status,
+  sparse selection and clone cost owners.
+- Verification: Full fixture passed on Git 2.56.1, Bash 5.3.9,
+  Python 3.14.4, Linux x86_64/tmpfs. Confirmed 4,020 tracked files,
+  same cone and exact status. Full versus sparse index was
+  387,493 versus 2,175 bytes, with 5 versus 2 ms first and
+  5–6 versus 2–3 ms repeats. Captured both Trace2 regions.
+  Each later fetch transferred 469 pack bytes, updated the same
+  tracking ref and preserved HEAD and the edit. No controlled
+  cold-filesystem or hosted network measurement. Navigation,
+  required headings and whitespace passed.
+- Remaining: 18 revision2 units beginning G13-5.1 and ending G15-4.1.
