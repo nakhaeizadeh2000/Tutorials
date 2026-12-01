@@ -41,4 +41,10 @@ states its actual environment and verification limits.
 1. **Synchronize a URL and record a deliberate branch-following update** while preserving local edits and distinguishing deinitialization from removal.
 2. **Resolve a parent conflict by integrating the component histories** and verify that a fresh reader obtains the resolved pin.
 
+### [2.3. Compare submodules subtrees vendoring and one repository](<sections/2. Repository composition/2.3. Compare submodules subtrees vendoring and one repository.md>)
+
+1. **Choose where files and history should live** from access, history and maintenance needs.
+2. **Compare three imports of the same component** to verify identical files with different ancestry.
+3. **Plan the next update and preserve provenance** with explicit upstream and attribution records.
+
 [← Back to Git and GitHub](<../README.md>)

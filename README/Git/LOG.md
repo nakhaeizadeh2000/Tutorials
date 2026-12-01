@@ -3296,3 +3296,28 @@ Entries below record actual checks immediately after each unit, before advancing
   retrieve the chosen pin. Links, required sections and whitespace passed.
   No live remote, host behavior or timing was tested.
 - Remaining: 53 revision2 units beginning G10-2.3, then every later original row.
+
+#### G10-2.3 — Compare submodules subtrees vendoring and one repository
+
+- Done: Added a composition decision table, three equal-content imports with
+  different ancestry, a joint caller/component change and an upstream exercise.
+- Research: Refined the section2 repository overlap search for vendor, subtree
+  and monorepo. Existing submodule, archive and license owners remain linked.
+  Tagged subtree documentation had temporary browse errors on targeted lookups.
+  Read its actual v2.56.1 add/merge/split/pull passages from raw Git source and
+  checked the local packaged helper. Read the abstract/introduction and study
+  framing of Jaspan et al.'s ICSE-SEIP 2018 case study on 2026-12-01. Transferred
+  visibility, coordination and stable-dependency questions without assuming
+  its toolchain, scale or survey outcomes apply to Git generally. Reused the
+  JavaScript equal-appearance/different-state calibration.
+- Files touched: New G10-2.3 leaf, domain10 index and this active log.
+- Links: Added the implemented entry and precise pin, lifecycle, licensing
+  and archive routes.
+- Verification: Complete fence passed with Git 2.56.1/Bash 5.3.9/GNU tar 1.35.
+  Original commit was an ancestor only of the unsquashed import. All three
+  component tree IDs matched. With source directory moved, fresh clones
+  obtained output 12 and retained the notice with no nested .git file.
+  One joint commit changed caller and format together and returned 13 with
+  prior rate 12 retained. Links, required sections and whitespace passed.
+  No upstream round-trip, host custody or scale benchmark was executed.
+- Remaining: 52 revision2 units beginning G10-3.1, then every later original row.
