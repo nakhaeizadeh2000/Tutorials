@@ -40,4 +40,11 @@ documented hosted behavior and actual service runs.
 2. **Use one stable check name and verify its actual input** through an explicit checkout assertion.
 3. **Diagnose a missing, skipped or wrongly scoped result** from event, job and revision evidence.
 
+### [2.3. Matrices dependencies concurrency and reusable workflows](<sections/2. Actions execution model/2.3. Matrices dependencies concurrency and reusable workflows.md>)
+
+1. **Choose the rows, dependency and failure policy** for a bounded set of supported profiles.
+2. **Call a workflow once per profile and summarize the result** with an explicit input and stable check.
+3. **Decide which work can be superseded** when another run shares the concurrency group.
+4. **Find the first failing row and verify the result** using preserved outcomes and a corrected candidate.
+
 [← Back to Git and GitHub](<../README.md>)

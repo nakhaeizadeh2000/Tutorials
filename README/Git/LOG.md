@@ -3549,3 +3549,25 @@ Entries below record actual checks immediately after each unit, before advancing
   returned 2. Navigation, numbered sections and whitespace passed.
   Hosted event delivery, check state and branch enforcement were not run.
 - Remaining: 43 revision2 units beginning G11-2.3 and ending G15-4.1.
+
+#### G11-2.3 — Matrices dependencies concurrency and reusable workflows
+
+- Done: Added a three-profile reusable check, an explicit required summary
+  and a PR-specific supersession policy that leaves merge groups independent.
+- Research: Searched the track for workflow overlap and reused G08 check
+  ownership and G11 event context. Read the current matrix, needs, expression
+  and reusable-workflow references on 2026-12-01. Read GitHub's 2026 queue
+  capacity and self-repository releases. Read GitHub Engineering's first-hand
+  centralized CI account for the runner-policy rationale, using current
+  syntax and checkout pin in place of its historical example.
+- Files touched: New G11-2.3 leaf, domain11 index and active LOG.
+- Links: Added the implemented entry and precise runner, event and
+  enforcement owners with primary current references.
+- Verification: Extracted the two exact YAML files into a temporary Git
+  repository. actionlint 1.7.12 passed the caller and callee together.
+  Exact Bash 5.3.9 blocks passed all three Ready profiles, failed detail
+  Draft with status 1 and rejected unsupported input with status 2. The
+  summary accepted success and rejected failure, skipped and cancelled.
+  Navigation, required headings and whitespace passed. Hosted matrix
+  scheduling, result aggregation and cancellation were not executed.
+- Remaining: 42 revision2 units beginning G11-3.1 and ending G15-4.1.
