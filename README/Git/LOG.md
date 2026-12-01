@@ -2960,3 +2960,38 @@ Entries below record actual checks immediately after each unit, before advancing
   passed. Read promises and artifact packet; no hosted badge/key enrollment,
   persistent-record/revocation integration, release, real custody or speed claim.
 - Remaining: 63 revision2 units beginning G09-2.3, then every later original row.
+
+#### G09-2.3 — Describe versions and assemble release notes
+
+- Done: Wrote previous/candidate selection, readable-source identity contrasts,
+  executed candidate-range/report evidence and consumer-note/compatibility
+  reasoning, then documented generated-note reconciliation without publication.
+- Research/decisions: Section2 entire-repo describe/changelog search found only
+  conceptual release owners; read full SemVer/compatibility leaf and reuse it.
+  Existing JavaScript holes/undefined and explicit-contract calibration carries
+  forward. Read current git-describe description/options/search strategy and
+  GitHub automatically-generated-release-notes selection/configuration passages
+  on2026-12-01; canonical URLs cited in leaf. First broad retrieval was truncated;
+  relevant passages were reread in bounded views before use. Current Git manual
+  and actual2.56.1 execution control tag/range/local-state behavior.
+- Source evaluation: Read Keep a Changelog1.1.0 actual principles, commit-log
+  distinction, deprecation and correction passages, https://keepachangelog.com/en/1.1.0/.
+  Transfer consumer-oriented curation and Unreleased reconciliation; reject its
+  dated GitHub discoverability/no-comparison-link claim and universal format
+  opinions. Current primary generated-note docs supply hosted behavior. Training
+  numeric tags are not claimed as independently justified SemVer releases.
+- Files touched: New G09-2.3 leaf, domain09 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise range, revision, tag,
+  SemVer, backport and evidence owners plus selected source citations.
+- Verification: Complete fence passed with Git2.56.1/Bash5.3.9. Candidate exact
+  description versus advanced-main one-record suffix passed; lightweight exact
+  match required inclusion, unrelated v99 was not ancestor. Tracked edit produced
+  dirty suffix while untracked reminder did not; restored clean state. Four full
+  range records versus two first-parent records and exactly README/access/contact
+  changed paths passed. Selected candidate worktree printed Open:10:00 Contact:desk,
+  contained access and excluded future; full IDs/tag records/source observations
+  retained outside repository. Main remained advanced and clean; linked directory
+  removed. All links, required headings and git diff --check passed. Read promises,
+  note draft and wrong-range/feature-count exercise against evidence. No hosted
+  generation/save/release, build, deployment, all-consumer or timing test claimed.
+- Remaining: 62 revision2 units beginning G09-3.1, then every later original row.

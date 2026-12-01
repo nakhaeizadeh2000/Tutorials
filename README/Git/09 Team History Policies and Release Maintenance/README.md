@@ -37,4 +37,11 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 3. **Interpret hosted verification under its actual policy and date:** Distinguish historical commit badges, service signing and rewritten source records.
 4. **Write a verification decision with its remaining limits:** Preserve tool/policy/subject evidence without inventing behavior or artifact provenance.
 
+### [2.3. Describe versions and assemble release notes](<sections/2. Version records/2.3. Describe versions and assemble release notes.md>)
+
+1. **Choose source boundaries before collecting changes:** Resolve previous/candidate records and distinguish range history, integration views and final contents.
+2. **Describe the selected source without inventing a release status:** Execute annotated/lightweight, advanced-main, unrelated-tag and local-state contrasts.
+3. **Translate evidence into consumer-facing notes and a compatibility decision:** Explain meaningful changes under a declared project contract and preserve verification limits.
+4. **Review generated notes before accepting them:** Select the previous tag deliberately and reconcile generated records with actual source and consumer impact.
+
 [← Back to Git and GitHub](<../README.md>)
