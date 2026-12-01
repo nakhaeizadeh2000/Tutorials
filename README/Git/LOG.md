@@ -3241,3 +3241,30 @@ Entries below record actual checks immediately after each unit, before advancing
   Link, numbered section and whitespace checks passed. No process-filter
   performance, custom merge program or hosted service was tested.
 - Remaining: 55 revision2 units beginning G10-2.1, then every later original row.
+
+#### G10-2.1 — Submodules gitlinks and pinned dependencies
+
+- Done: Added exact pin/URL/checkout diagnosis, recursive onboarding and a
+  component publication rehearsal using two nested pins.
+- Research: Searched the entire README tree for gitlink and submodule ownership.
+  Reused the detached HEAD, remote and existing worktree boundaries. Read the
+  gitsubmodules description, git-submodule init/status/update passages, current
+  file protocol policy and git-push recursion checks on 2026-12-01. Read Pro
+  Git's original submodule publication example for the consumer-failure case.
+  Its broad remote-check shorthand is bounded by the current push reference
+  and a fresh checkout through the declared URL. Reused the JavaScript
+  holes/undefined calibration for independent state observations.
+- Files touched: New G10-2.1 leaf, domain10 index and this active log.
+- Links: Opened section2 with the implemented entry and precise detached,
+  remote and transport owners.
+- Verification: Ran the entire fence with Git 2.56.1/Bash 5.3.9 on Linux. Mode
+  160000 and exact first pin matched. Plain clone left pricing uninitialized,
+  nonrecursive update still lacked tax and report failed, recursive update
+  obtained both pins and printed Price:10 Tax:7. Detached HEAD matched the pin.
+  Parent retained the old record until explicit selection and commit. New reader
+  failed with upload-pack not our ref for the unpublished pricing commit.
+  Publishing pricing made a fresh recursive clone obtain both IDs and print
+  Price:12 Tax:7 with clean status. Navigation, required headings and whitespace
+  passed. Push recursion options are documentation guidance. No hosted access
+  checks or performance measurements ran.
+- Remaining: 54 revision2 units beginning G10-2.2, then every later original row.

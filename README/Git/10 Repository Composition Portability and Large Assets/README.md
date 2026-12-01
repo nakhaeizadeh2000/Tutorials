@@ -28,4 +28,12 @@ states its actual environment and verification limits.
 2. **Demonstrate an unstable round trip and repair it** by comparing stored, materialized and restaged bytes.
 3. **Inspect a projection and a clean merge for omitted evidence** by testing an omitted detail and a singleton field.
 
+## 2. Repository composition
+
+### [2.1. Submodules gitlinks and pinned dependencies](<sections/2. Repository composition/2.1. Submodules gitlinks and pinned dependencies.md>)
+
+1. **Read the pin, repository location and checkout separately** using the parent tree, index, configuration and component queries.
+2. **Initialize the exact selected revisions through the dependency chain** and verify detached component checkouts.
+3. **Reproduce an unavailable pin and prove a fresh checkout can obtain it** by publishing the component to the prescribed destination first.
+
 [← Back to Git and GitHub](<../README.md>)
