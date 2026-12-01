@@ -3498,3 +3498,33 @@ Entries below record actual checks immediately after each unit, before advancing
   and the private draft remained untracked. Navigation, required headings
   and whitespace passed. No hosted check or large-project timing ran.
 - Remaining: 45 revision2 units beginning G11-2.1 and ending G15-4.1.
+
+#### G11-2.1 — Workflows events jobs steps and runners
+
+- Done: Added a complete read-scoped push workflow, runner/step and
+  expression boundaries, and a tested distinction between checked-out
+  revision and report behavior.
+- Research: Searched README for hosted execution/YAML owners and reused
+  queue, required-check and delivery concepts. Read current GitHub workflow
+  concepts, push event, context and Ubuntu runner passages on 2026-12-01.
+  The action publisher's v7.0.1 usage and action.yml establish pinned
+  checkout behavior and credential inputs. Public git ls-remote confirmed
+  v7.0.1 resolves to 3d3c42e5aac5ba805825da76410c181273ba90b1. Rejected
+  older cheat sheet checkout tags, and kept the JavaScript explicit-contract
+  calibration for the actual report check.
+- Runtime: Downloaded actionlint 1.7.12 Linux amd64 from its official release
+  and matched SHA-256 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8.
+  The first version invocation used one extra directory component and
+  failed. Correct path /tmp/tutorial-actionlint/actionlint reports 1.7.12.
+- Files touched: New G11-2.1 leaf, domain11 index and active LOG.
+- Links: Opened Actions execution with an actual leaf and precise
+  revision, local hook, delivery and shared status owners.
+- Verification: Extracted the exact YAML and passed actionlint. Parsed
+  with PyYAML 6.0.3 BaseLoader, checked push branch and source pin, and
+  executed exact run steps in a temporary Git 2.56.1 repo using Bash
+  5.3.9 with pipefail. Mismatching expected HEAD returned 1. Matching
+  bad report failed behavior with Wrong report. Correct revision and
+  correct report both passed. Links, required headings and whitespace
+  passed. The checkout action, GitHub scheduler, expression evaluation,
+  permissions and hosted runner were not executed.
+- Remaining: 44 revision2 units beginning G11-2.2 and ending G15-4.1.

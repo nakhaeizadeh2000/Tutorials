@@ -26,4 +26,12 @@ documented hosted behavior and actual service runs.
 2. **Check a captured staged tree while leaving unrelated edits in place** and verify that the recorded tree matches.
 3. **Decide which behavior belongs in a shared workflow** by recording the checked input and choosing the enforcement point.
 
+## 2. Actions execution model
+
+### [2.1. Workflows events jobs steps and runners](<sections/2. Actions execution model/2.1. Workflows events jobs steps and runners.md>)
+
+1. **Connect an event, workflow, job and runner** with YAML and context boundaries.
+2. **Build and interpret a minimal push check** using the event revision and observed behavior.
+3. **Distinguish a workflow check from a local rehearsal** by identifying what each run actually exercises.
+
 [← Back to Git and GitHub](<../README.md>)
