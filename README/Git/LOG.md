@@ -4287,3 +4287,21 @@ Entries below record actual checks immediately after each unit, before advancing
   passed. Old source retained its original tip. No live secret,
   issuer or hosted operation. Navigation, headings and whitespace passed.
 - Remaining: 9 revision2 units beginning G14-5.1 and ending G15-4.1.
+
+#### G14-5.1 — Boundaries of repository operations
+
+- Done: Added a constructed triage for Git restoration, release
+  custody and issuer records, with incident ownership. Completed domain 14.
+- Research: Searched the implemented domain and earlier recovery,
+  authentication, release and incident vocabulary owners. Read
+  NIST SP 800-61 Rev. 3 overview on 2026-12-01 for the wider
+  organizational response boundary.
+- Files touched: New G14-5.1 leaf, domain14 and track indexes and active LOG.
+- Links: Added precise trust, integrity, cutover, release, access
+  and incident owner routes. Marked domain14 complete.
+- Verification: Confirmed nine leaves and index entries. Reran
+  all eight full Bash fixtures with Git 2.56.1/Bash 5.3.9,
+  filter-repo v2.47.0 and LFS 3.8.1 where required. All passed.
+  Navigation, required headings and whitespace passed.
+  The new synthesis contains no executable blocks.
+- Remaining: 8 revision2 units beginning G15-1.1 and ending G15-4.1.

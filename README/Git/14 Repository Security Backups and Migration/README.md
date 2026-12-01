@@ -3,7 +3,7 @@
 Review repository trust, verify the integrity and custody of data,
 and rehearse recovery and migration. Complete
 [repository scale and maintenance](<../13 Repository Scale Performance and Maintenance/README.md>)
-first. This domain is in progress.
+first.
 
 ## 1. Trust and exposure
 
@@ -60,5 +60,12 @@ first. This domain is in progress.
 1. **Define the acceptance evidence before changing anything** across access, recovery and migration.
 2. **Run a local incident and cutover drill** and verify its original and rewritten copies.
 3. **Write the incident and migration handoff** with explicit limits on removal claims.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of repository operations](<sections/5. Overlaps to avoid/5.1. Boundaries of repository operations.md>)
+
+1. **Route the incident to the component that owns it** across Git, distribution and incident response.
+2. **Carry forward only claims the evidence supports** when reporting a restore or containment.
 
 [← Back to Git and GitHub](<../README.md>)
