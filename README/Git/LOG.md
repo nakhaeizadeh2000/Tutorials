@@ -4326,3 +4326,24 @@ Entries below record actual checks immediately after each unit, before advancing
   maintenance refs in fresh reader. Navigation, headings and whitespace
   passed. No hosted release or admission operation.
 - Remaining: 7 revision2 units beginning G15-1.2 and ending G15-4.1.
+
+#### G15-1.2 — Reproduce and repair a failing contributor pipeline
+
+- Done: Added a contributor assessment with an observed stale base,
+  shallow history, behavioral failure, corrected candidate and
+  least-privilege hosted workflow.
+- Research: Searched the track for remote observation, candidate
+  events, version, contribution trust and gate owners. Rechecked
+  current event rules, checkout v7.0.1 depth and secure PR event
+  guidance on 2026-12-01.
+- Files touched: New G15-1.2 leaf, domain15 index and active LOG.
+- Links: Added the implemented entry and focused version,
+  trust, check and branch enforcement owners.
+- Verification: Whole fixture passed on Git 2.56.1/Bash 5.3.9.
+  Tracking was stale then matched advertised base. Verified merge
+  parents, same SHA failure status 3 shallow and 4 after depth fix,
+  wrong candidate status 2 and corrected Ready. Exact YAML passed
+  actionlint 1.7.12. Exact runner command passed correct SHA and
+  rejected wrong one. Navigation, headings and whitespace passed.
+  No fork workflow or hosted rule was executed.
+- Remaining: 6 revision2 units beginning G15-1.3 and ending G15-4.1.
