@@ -18,6 +18,7 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 
 1. **Hold tasks, budgets and criteria fixed** — Use paired trials with reset environments, task slices and comparable ceilings.
 2. **Calculate quality, time and spend together** — Reproduce a paired toy comparison and explain where selective dispatch helps.
+3. **Compare GPT-6.2 Sol policies on this repository's work** — Run the Medium, High and verifier-triggered policies and interpret measured accuracy, elapsed time and credits.
 
 ## 2. Traces and release evidence
 
