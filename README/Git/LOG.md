@@ -4180,3 +4180,24 @@ Entries below record actual checks immediately after each unit, before advancing
   removed loose file remained available as evidence. Navigation,
   required headings and whitespace passed.
 - Remaining: 14 revision2 units beginning G14-2.2 and ending G15-4.1.
+
+#### G14-2.2 — Bundles mirrors backups and restore drills
+
+- Done: Added a backup scope comparison, full and incremental
+  restore drill and explicit external-data verification boundaries.
+- Research: Searched the track for object repair, Git LFS, submodule
+  and release custody owners. Read current bundle, clone/mirror and
+  GitHub backup guidance, and Pro Git's original offline bundle
+  example on 2026-12-01.
+- Files touched: New G14-2.2 leaf, domain14 index and active LOG.
+- Links: Added the implemented entry and focused external content,
+  integrity, release and retention owners.
+- Verification: Whole fixture passed on Git 2.56.1/Bash 5.3.9.
+  Verified backup checksums and exact branch/tag/note refs in
+  mirror and bundle restore. Empty repo rejected incremental
+  prerequisite, baseline accepted and fetched it. Fresh consumer
+  read the next report, passed strict fsck and had no local draft
+  or config before explicit restoration. Navigation, required
+  headings and whitespace passed. Hosted metadata and external
+  payload restore remain scope guidance, not executed here.
+- Remaining: 13 revision2 units beginning G14-3.1 and ending G15-4.1.

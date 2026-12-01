@@ -27,4 +27,10 @@ first. This domain is in progress.
 2. **Preserve a damaged fixture and repair an independent copy** with exact object identity checks.
 3. **Decide which copy can supply a safe recovery** before moving or publishing refs.
 
+### [2.2. Bundles mirrors backups and restore drills](<sections/2. Integrity and recovery copies/2.2. Bundles mirrors backups and restore drills.md>)
+
+1. **Specify what each recovery copy can reproduce** across Git and external state.
+2. **Restore full and incremental Git data in fresh copies** with exact ref and content checks.
+3. **Verify the data outside the main object database** through explicit backup and consumer tests.
+
 [← Back to Git and GitHub](<../README.md>)
