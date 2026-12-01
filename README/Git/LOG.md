@@ -3904,3 +3904,21 @@ Entries below record actual checks immediately after each unit, before advancing
   and worktree remained unpopulated. Navigation, required headings
   and whitespace passed.
 - Remaining: 27 revision2 units beginning G12-5.1 and ending G15-4.1.
+
+#### G12-5.1 — Boundaries of Git internals
+
+- Done: Added a constructed diagnosis of missing ref file, shallow
+  traversal and deferred content, with clear handoff to user workflows,
+  scale and recovery. Completed domain 12.
+- Research: Searched the implemented domain and earlier workflow
+  owners for overlap. Reused the current data model and layout sources,
+  checked this session, and the benchmark's focused ownership style.
+- Files touched: New G12-5.1 leaf, domain12 and track indexes and active LOG.
+- Links: Added all mechanism routes and precise workflow, assessment
+  and automation cross-links. Marked domain12 complete in the track.
+- Verification: Confirmed 10 lesson files and index entries. Reran
+  all ten Bash fences across nine executable leaves with Git 2.56.1
+  and Bash 5.3.9, including the read-only public format query.
+  Navigation, required headings and whitespace passed. The new
+  boundary case is constructed and contains no executable blocks.
+- Remaining: 26 revision2 units beginning G13-1.1 and ending G15-4.1.

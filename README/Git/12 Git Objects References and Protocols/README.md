@@ -3,7 +3,7 @@
 Inspect Git's object graph and learn how storage, references and object
 exchange support the workflows you already use. Complete
 [repository automation](<../11 Git Automation and GitHub Actions/README.md>)
-first. This domain is in progress.
+first.
 
 ## 1. Object storage
 
@@ -66,5 +66,12 @@ first. This domain is in progress.
 1. **Predict the objects before writing them** within a two-directory snapshot.
 2. **Build two trees through an alternate index** and name the resulting commit.
 3. **Explain the graph using observations** of reuse, history and checkout state.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of Git internals](<sections/5. Overlaps to avoid/5.1. Boundaries of Git internals.md>)
+
+1. **Find the mechanism behind the observed state** across objects, refs, index and exchange.
+2. **Move from mechanism to the right operational lesson** with evidence from a constructed handoff.
 
 [← Back to Git and GitHub](<../README.md>)
