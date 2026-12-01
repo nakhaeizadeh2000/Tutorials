@@ -3174,3 +3174,43 @@ Entries below record actual checks immediately after each unit, before advancing
   multi-fence examples, not a new whole-track editorial review. No prior lesson
   or closed log was changed. Scratch verifier remains outside the repository.
 - Remaining: 57 revision2 units beginning G10-1.2, then every later original row.
+
+#### G10-1.2 — Case sensitivity permissions symlinks and filenames
+
+- Done: Wrote filesystem-versus-recorded-name diagnosis, executed preserved-content
+  collision/rename/fresh-clone and mode/link-representation contrasts, then
+  supplied filename-policy review cards with actual platform-test limitations.
+- Research/decisions: Section1 full-repo case/symlink/executable search found the
+  canonical G02 entry-mode owner; read it and full file/path/link vocabulary.
+  Existing JavaScript holes/undefined calibration supports distinct recorded and
+  physical states. Read current Git config ignoreCase/fileMode/symlinks and
+  protectHFS/protectNTFS/precomposeUnicode passages on2026-12-01; URLs cited.
+  Microsoft's naming reference actual reserved-device, trailing-space/period
+  and namespace/path-limit passages establish Windows guidance, not a local run.
+  Apple Disk Utility primary page returned429; alternate en-us route inaccessible,
+  so no claim of freshly read Apple content or a universal APFS configuration.
+- Source evaluation: Read Ole Begemann's original2025-12-16 case-rename experiment
+  actual setup, plain-rename versus explicit Git rename and consumer-package
+  failure reasoning, https://oleb.net/2025/git-mv-case-change/. Transfer recorded-
+  spelling and fresh-clone questions; retain its declared case-insensitive macOS
+  context rather than treating every volume/OS identically. Current primary
+  config plus Linux experiments corroborate bounded teaching. No Windows/macOS
+  native checkout or implementation compatibility matrix was executed.
+- Files touched: New G10-1.2 leaf, domain10 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise mode, file/link,
+  representation, config, lifecycle and line-ending owners plus primary sources.
+- Verification: Both complete fences passed under tightened per-fence verifier
+  with Git2.56.1/Bash5.3.9 on actual case-sensitive Linux filesystem. Two distinct
+  case-colliding documents recorded; expected missing README report failed,
+  deliberate renames retained both contents and exact selected membership;
+  independent fresh clone matched fixed ID/content/report and clean status.
+  Native link/executable worked; chmod removal with filemode=false hid mode-only
+  change while direct execution failed and Bash invocation passed. Observing mode
+  again exposed100755->100644; restoring permissions cleaned checkout. Explicit
+  symlinks=false clone materialized target spelling as ordinary file, re-add
+  retained120000/index/ID and clean state. Expected missing-file/permission
+  stderr inspected. Links, required headings and git diff --check passed; final
+  mode-label spacing correction is prose-only. Read static filename cards and
+  four promises against source/evidence limits. No platform remount, protection
+  bypass, actual Windows/macOS or performance test claimed.
+- Remaining: 56 revision2 units beginning G10-1.3, then every later original row.

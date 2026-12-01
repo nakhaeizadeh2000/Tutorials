@@ -15,4 +15,11 @@ states its actual environment and verification limits.
 3. **Normalize existing contents as an inspectable change:** Prepare a scoped conversion without rewriting history or selecting an untracked draft.
 4. **Choose encoding conversion only with tested client support:** Preserve actual byte/encoding contracts and assess each tool path rather than assuming universal support.
 
+### [1.2. Case sensitivity permissions symlinks and filenames](<sections/1. Portable contents/1.2. Case sensitivity permissions symlinks and filenames.md>)
+
+1. **Detect incompatible names before prescribing a setting:** Separate recorded spelling and filesystem behavior without treating ignoreCase as a physical conversion.
+2. **Repair a recorded case collision and its consumer:** Preserve both documents, select unambiguous names and check a fresh Linux clone.
+3. **Separate executable/link records from their local representation:** Observe clean nonexecutable state and a plain-file symlink checkout under explicit configuration.
+4. **Set a filename policy for the supported toolchain:** Assess reserved names, Unicode/path constraints and actual target verification limits.
+
 [← Back to Git and GitHub](<../README.md>)
