@@ -3987,3 +3987,25 @@ Entries below record actual checks immediately after each unit, before advancing
   reported archived/output.txt and preserved it. Navigation,
   required headings and whitespace passed.
 - Remaining: 23 revision2 units beginning G13-2.2 and ending G15-4.1.
+
+#### G13-2.2 — Partial shallow and full clone trade-offs
+
+- Done: Added a same-source full/shallow/blobless cost comparison,
+  isolated unavailability and hydration test and developer/CI choices.
+- Research: Searched the track for shallow, promisor and previously
+  measured clone owners. Read current clone/filter flags and Derrick
+  Stolee's clone operation boundaries on 2026-12-01. Carried over the
+  original cloning study's separation of clone and later cost.
+- Files touched: New G13-2.2 leaf, domain13 index and active LOG.
+- Links: Added the implemented entry and focused sparse, shallow
+  versioning, protocol and measurement owners.
+- Verification: Whole fixture passed on Git 2.56.1, Bash 5.3.9,
+  Python 3.14.4, Linux x86_64/tmpfs. All three materialized exact
+  tip text. Full/partial walked five commits, shallow one. Full
+  read 256 KiB old bytes without lazy fetch. Partial failed with
+  unavailable origin, then read the exact bytes online and locally.
+  Recorded actual clone/checkout/later-fetch pack bytes for all three
+  and verified tracking ref changed while HEAD stayed at the tip.
+  No hosted server load or cold timing claimed. Navigation, headings
+  and whitespace passed.
+- Remaining: 22 revision2 units beginning G13-2.3 and ending G15-4.1.

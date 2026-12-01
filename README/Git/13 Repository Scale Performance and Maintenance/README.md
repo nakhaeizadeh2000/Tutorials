@@ -27,4 +27,10 @@ first. This domain is in progress.
 2. **Compare checkout selection, index entries and committed files** in the same repository.
 3. **Diagnose an expanded working set before shrinking it** while retaining local edits.
 
+### [2.2. Partial shallow and full clone trade-offs](<sections/2. Reduce the work requested/2.2. Partial shallow and full clone trade-offs.md>)
+
+1. **Choose the history and content the consumer actually needs** for connected and offline use.
+2. **Compare initial transfer, checkout and a later fetch** with measured pack bytes and exact outputs.
+3. **Translate the observations into separate decisions** for developers and CI.
+
 [← Back to Git and GitHub](<../README.md>)
