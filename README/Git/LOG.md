@@ -3728,3 +3728,24 @@ Entries below record actual checks immediately after each unit, before advancing
   tag object and peeled commit and the initially absent then explicit
   refs. Navigation, required headings and whitespace passed.
 - Remaining: 35 revision2 units beginning G12-1.2 and ending G15-4.1.
+
+#### G12-1.2 — Loose objects packs deltas and reachability
+
+- Done: Added a real pack inventory and exact reconstruction of full
+  and deltified blob contents, with an unnamed object as a distinct
+  availability and reachability example.
+- Research: Searched the track for logical objects, history walks
+  and recovery roots. Read pack format, verify-pack, repack and
+  fsck options on 2026-12-01. Read Pro Git's original pack example
+  and Taylor Blau's implementation account. Checked storage direction
+  in this fixture instead of making it a history rule.
+- Files touched: New G12-1.2 leaf, domain12 index and active LOG.
+- Links: Added the implemented entry and focused object, history,
+  recovery and authoritative storage references.
+- Verification: Full Bash 5.3.9/Git 2.56.1 lab passed. Seven initial
+  loose objects became six packed and one loose. verify-pack gave
+  one depth-one blob delta and its base. Both blobs matched their
+  original bytes, HEAD was unchanged, and fsck reported the readable
+  loose blob unreachable with reflogs excluded. Navigation,
+  required headings and whitespace passed.
+- Remaining: 34 revision2 units beginning G12-1.3 and ending G15-4.1.
