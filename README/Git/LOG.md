@@ -2387,3 +2387,25 @@ Entries below record actual checks immediately after each unit, before advancing
   four promises and effects table against primary semantics. All root/Git links,
   required sections and git diff --check passed.
 - Remaining: 77 units beginning G08-2.1, then every later row in revision 1.
+
+### User-requested repository synchronization — 2026-12-01
+
+- Done: At the user's explicit "sync git with remote" instruction, fetched origin,
+  merged origin/tutorial-quality-reset and pushed the combined current branch.
+  This is a requested publication exception to ordinary local-only authorship.
+- Evidence: Clean starting checkout at d5ba01e1; actual fetched divergence67 local/
+  90 remote commits. Common ancestor3c827091; remote changes were AgentEngineering
+  plus root README, with only README.md overlapping local changed paths. Merge
+  0977851e retained parents d5ba01e1 and53aced9f and merged root navigation cleanly.
+  No force update, rebase or unrelated branch publication.
+- Files/context: Merge imported the remote AgentEngineering track and its root
+  row39, moving Mentor Capstone to40. Git track contents remained byte-identical
+  to first parent; PROMPT/AGENTS/workflow/skills were unchanged. This sync is not
+  authorship or a quality-review claim for the imported track.
+- Verification: Merge whitespace check, all root/Git links/required sections,
+  both parent ancestry checks and both root track entries passed. Push succeeded;
+  direct ls-remote equaled0977851edf4e407b4f7114300ac4a7f5a81111bc and local tracking
+  comparison was0/0 with clean status. No imported application tests were rerun.
+- Continuation: Same approved EXECUTION phase, Session3 remains open; 66 teaching
+  leaves complete, 77 remain, beginning G08-2.1. The sync request does not authorize
+  ongoing automatic pushes of later tutorial commits. Client date is now2026-12-01.
