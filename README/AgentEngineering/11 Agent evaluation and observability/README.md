@@ -19,4 +19,11 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 1. **Hold tasks, budgets and criteria fixed** — Use paired trials with reset environments, task slices and comparable ceilings.
 2. **Calculate quality, time and spend together** — Reproduce a paired toy comparison and explain where selective dispatch helps.
 
+## 2. Traces and release evidence
+
+### [2.1. Instrumentation and privacy](<sections/2. Traces and release evidence/2.1. Instrumentation and privacy.md>)
+
+1. **Record one trace across roles and tools** — Represent the run, worker, model request and verifier as related spans with useful outcomes.
+2. **Run the real local exporter with an attribute allowlist** — Test four related spans and assert that document text and credentials stay out of exported fields.
+
 [← Back to track](<../README.md>)
