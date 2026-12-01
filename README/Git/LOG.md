@@ -3922,3 +3922,25 @@ Entries below record actual checks immediately after each unit, before advancing
   Navigation, required headings and whitespace passed. The new
   boundary case is constructed and contains no executable blocks.
 - Remaining: 26 revision2 units beginning G13-1.1 and ending G15-4.1.
+
+#### G13-1.1 — Measure repository shape and command cost
+
+- Done: Opened repository scale with a repeatable status workload,
+  object/path size observations, separate Trace2 evidence and a
+  diagnosis map for filesystem, graph, transfer and server work.
+- Research: Searched the track for mechanism and performance owners.
+  Read Git's Trace2 region fields and GitHub's original Trace2 and
+  status instrumentation accounts on 2026-12-01. Read JavaScript
+  Performance 3.2 and carried over the declared conditions, retained
+  results and sample spread without using its runtime-specific claims.
+- Files touched: New G13-1.1 leaf, domain13 and track indexes and active LOG.
+- Links: Opened the implemented domain with precise index, negotiation,
+  pack and JavaScript benchmark owners.
+- Verification: Full fixture passed on Git 2.56.1, Bash 5.3.9,
+  Python 3.14.4, Linux x86_64/tmpfs. Confirmed one commit, 600 tracked
+  files, 603 loose objects and 8,000 exact status lines across runs.
+  Measured 11 ms first and 10–11 ms repeat with 10 ms median.
+  Trace2 showed ~6.5 ms untracked, ~1.2 ms print, ~0.8 ms index
+  refresh. Setup had touched files. No forced cold cache or
+  server measurements. Navigation, required headings and whitespace passed.
+- Remaining: 25 revision2 units beginning G13-1.2 and ending G15-4.1.

@@ -1,0 +1,16 @@
+# Repository Scale Performance and Maintenance
+
+Measure the Git work that dominates your workload, reduce it where
+appropriate and verify the resulting history, checkout and storage.
+Complete [Git objects references and protocols](<../12 Git Objects References and Protocols/README.md>)
+first. This domain is in progress.
+
+## 1. Diagnose before optimizing
+
+### [1.1. Measure repository shape and command cost](<sections/1. Diagnose before optimizing/1.1. Measure repository shape and command cost.md>)
+
+1. **Record the workload and repository shape** with counts and environment evidence.
+2. **Time the command and inspect its execution separately** using repeat samples and Trace2.
+3. **Locate the expensive stage before changing it** across filesystem, graph, transfer and server work.
+
+[← Back to Git and GitHub](<../README.md>)
