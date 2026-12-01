@@ -46,4 +46,10 @@ first. This domain is in progress.
 2. **Observe each state and revise the explanation** from exact differences.
 3. **Repair the index and verify that both edits survived** with a scoped restore.
 
+### [3.2. Review repository practices and conduct a practical interview](<sections/3. Mentoring and assessment/3.2. Review repository practices and conduct a practical interview.md>)
+
+1. **Give the candidate a decision and evidence to work with** in an actual local history.
+2. **Explain the decision and give actionable feedback** about a historical patch and current behavior.
+3. **Score observable reasoning and test it under one change** with worked answers.
+
 [← Back to Git and GitHub](<../README.md>)

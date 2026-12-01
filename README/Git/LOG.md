@@ -4423,3 +4423,20 @@ Entries below record actual checks immediately after each unit, before advancing
   Navigation, required headings and whitespace passed. The coaching
   dialogue is scripted.
 - Remaining: 2 revision2 units beginning G15-3.2 and ending G15-4.1.
+
+#### G15-3.2 — Review repository practices and conduct a practical interview
+
+- Done: Added a duplicate-triage interview with a reproducible history,
+  worked decisions, actionable review feedback and a transfer rubric.
+- Research: Searched the track for review, status checks and
+  contribution assessments. Read the JavaScript worked Q&A,
+  Git cherry and revert references, current GitHub check guidance,
+  Google's original review guidance and CMU's rubric guidance.
+- Files touched: New G15-3.2 leaf, domain15 index and active LOG.
+- Links: Added the implemented entry and focused review, governance
+  and assessment owners.
+- Verification: Bash fixture passed on Git 2.56.1. Exact assertions
+  distinguished non-ancestral proposal, equivalent patch, ISO at
+  adoption and locale after the revert. Navigation, required headings
+  and whitespace passed. Hosted card and interview are constructed.
+- Remaining: 1 revision2 unit, G15-4.1.
