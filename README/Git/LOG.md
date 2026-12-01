@@ -2409,3 +2409,45 @@ Entries below record actual checks immediately after each unit, before advancing
 - Continuation: Same approved EXECUTION phase, Session3 remains open; 66 teaching
   leaves complete, 77 remain, beginning G08-2.1. The sync request does not authorize
   ongoing automatic pushes of later tutorial commits. Client date is now2026-12-01.
+
+#### G08-2.1 — Issues branches forks and a first pull request
+
+- Done: Wrote context/issue/scope decisions, documented fork/shared-repository
+  contribution routes, executed recorded proposal/body preparation, and taught
+  precise base/head targeting, conditional issue closure and fork synchronization.
+- Research/decisions: Before section 2 searched complete prior README coverage;
+  read full triangular workflow and integration/review vocabulary owners. After
+  requested sync, searched newly imported AgentEngineering content for PR/fork
+  mechanics; found no procedural owner to replace this track's scope. Reuse
+  JavaScript state-transition/observable-difference calibration and current
+  credential/CLI owners. Hosted creation remains documentation-only, separately
+  labeled from the executed local proposal and static reading variation.
+- Sources: Current GitHub fork-a-repo, create-from-fork, syncing-a-fork, forks
+  reference, PR creation/reference and issue-linking pages read on2026-11-30/
+  2026-12-01; final canonical URLs cited in leaf. CLI2.106.0 create help establishes
+  explicit user-owned head/body-file behavior and organization-head limitation.
+  Read original Open Source Guides how-to-contribute gathering-context/issue/PR
+  passages; transfer purposeful communication/project policy, not mandatory issue
+  rituals, broad public-work assumptions or fixed follow-up intervals. Current
+  primary references and local run settle actual command behavior.
+- Current policy refinement: Read original2026-02-13 PR-access release note,
+  https://github.blog/changelog/2026-02-13-new-repository-settings-for-configuring-pull-request-access/,
+  for disabled/collaborator-only PR creation; do not promise every public repository
+  accepts external PRs. Guessed managing-pull-request-settings route was inaccessible
+  and click failed; neither supplies evidence. Current stacked-PR overview was
+  also read for later section2 integration ownership: same-repository requirement,
+  no cross-fork stack, extension/UI/rebase model. Full operational refinement/GA
+  corroboration remains for G08-2.3; no extension installed or stack run here.
+- Files touched: New G08-2.1 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual contributor section/entry; precise issue/triangle/
+  range/CLI/preparation/publication/vocabulary owners, evaluated sources/returns.
+- Verification: Full local fence passed on Git2.56.1/Bash5.3.9. Baseline report10:00,
+  proposal09:00; exactly guide/hours changed in one commit, main stayed captured
+  base, detached clean recorded checkout returned09:00 and matching guide. Body,
+  actual IDs and proposal patch saved outside repository; clean review directory
+  removed and primary clean. All links, required headings and git diff --check
+  passed. Reviewed four promises, comparison card, documented web/CLI procedures
+  and static H1->H2 variation against actual scope. No hosted fork/PR/issue,
+  invitation, maintainer-edit grant, issue closure, server-side sync or CI run
+  executed; no external publication beyond the separately requested repo sync.
+- Remaining: 76 units beginning G08-2.2, then every later row in revision 1.

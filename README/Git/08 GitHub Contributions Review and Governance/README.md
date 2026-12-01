@@ -22,4 +22,13 @@ and plan eligibility remain specific to each feature.
 3. **Inspect hosted records with explicit targets and compare the web view:** Read repository, issue and PR records while preserving query and revision scope.
 4. **Classify the effects before choosing a terminal or web action:** Separate reads, local checkout, hosted writes and current logout revocation.
 
+## 2. Contributor workflow
+
+### [2.1. Issues branches forks and a first pull request](<sections/2. Contributor workflow/2.1. Issues branches forks and a first pull request.md>)
+
+1. **Choose a contribution that fits the project and its access model:** Distinguish shared branches, permitted forks and contribution controls.
+2. **Prepare and verify a focused proposal before selecting its hosted target:** Create a recorded two-file correction and an evidence-scoped description.
+3. **Create the request with the correct base and head repositories:** Follow documented web/CLI procedures and verify all target fields.
+4. **Link the work and synchronize the fork without changing the claim:** Preserve issue-closing conditions, local/server distinctions and current-head evidence.
+
 [← Back to Git and GitHub](<../README.md>)
