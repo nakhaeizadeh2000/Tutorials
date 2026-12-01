@@ -47,4 +47,10 @@ first. This domain is in progress.
 2. **Verify the structures on a declared graph and pack layout** against ordinary results.
 3. **Maintain and measure only what the workload uses** with modern format compatibility in mind.
 
+### [3.2. Scheduled maintenance garbage collection and pruning](<sections/3. Maintain repository structures/3.2. Scheduled maintenance garbage collection and pruning.md>)
+
+1. **Find the strategy and the task that will run** by inspecting maintenance configuration.
+2. **Preview pruning and prove what a repack preserves** with exact objects and a recovery ref.
+3. **Plan retention and coordinate writers** for a shared repository.
+
 [← Back to Git and GitHub](<../README.md>)

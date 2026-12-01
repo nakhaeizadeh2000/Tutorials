@@ -4054,3 +4054,25 @@ Entries below record actual checks immediately after each unit, before advancing
   compared 95 sorted reachable IDs. Navigation, required headings
   and whitespace passed. No throughput benchmark.
 - Remaining: 20 revision2 units beginning G13-3.2 and ending G15-4.1.
+
+#### G13-3.2 — Scheduled maintenance garbage collection and pruning
+
+- Done: Added manual/scheduled task selection, a loose prune preview,
+  tested maintenance and cruft repacking, and preservation guidance.
+- Research: Searched the track for reachability, graph and recovery
+  owners. Read current maintenance, GC, prune and cruft options on
+  2026-12-01. Read Taylor Blau's geometric-default release and
+  original multi-pack maintenance account for why storage can be
+  rewritten incrementally. Kept scheduler use documentation-only.
+- Files touched: New G13-3.2 leaf, domain13 index and active LOG.
+- Links: Added the implemented entry and focused graph, pack and
+  recovery owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Recovered draft through a reflog observation and rooted it with
+  a ref. Dry run listed the unused blob, which remained readable.
+  Explicit commit-graph maintenance produced a verified graph chain.
+  Cruft repack produced two packs and one mtime sidecar, preserved
+  both exact contents and unchanged refs, and passed strict fsck.
+  No schedule or destructive prune was executed. Navigation,
+  required headings and whitespace passed.
+- Remaining: 19 revision2 units beginning G13-4.1 and ending G15-4.1.
