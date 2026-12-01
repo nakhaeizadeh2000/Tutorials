@@ -3426,3 +3426,25 @@ Entries below record actual checks immediately after each unit, before advancing
   the established distinctions. This static task did not execute a hosted
   checkout, history migration or runtime test.
 - Remaining: 48 revision2 units beginning G11-1.1 and ending G15-4.1.
+
+#### G11-1.1 — Script Git with stable output and explicit revisions
+
+- Done: Opened automation with stable output selection, a NUL status reader,
+  literal argument handling, pinned revision input and status-aware decisions.
+- Research: Searched README for porcelain, NUL and revision parsing ownership.
+  Read the complete Bash prerequisite again. Read current git-status v1/v2
+  and rename layout, git-diff exit rules and rev-parse verification example
+  on 2026-12-01. Read BashFAQ/001's original read/IFS discussion and used it
+  for field preservation, with Git's documented grammar controlling record
+  layout. Reused the JavaScript state and explicit contract calibration.
+- Files touched: New G11-1.1 leaf, domain11 and track indexes and this log.
+- Links: Opened the domain and linked shell, pathspec, verification and
+  expected-update owners.
+- Verification: Entire Bash fence passed on Git 2.56.1/Bash 5.3.9. Counted
+  four records, recovered the exact rename source/destination containing
+  space and newline and staged a literal leading-hyphen bracket path.
+  Verified the committed tracked file did not include its working edit,
+  the saved ID retained old bytes after HEAD moved, an option-shaped
+  revision failed and quiet comparisons returned 0 and 1. Required
+  sections, links and whitespace passed. No timing or hosted runs.
+- Remaining: 47 revision2 units beginning G11-1.2 and ending G15-4.1.
