@@ -33,4 +33,12 @@ first. This domain is in progress.
 2. **Restore full and incremental Git data in fresh copies** with exact ref and content checks.
 3. **Verify the data outside the main object database** through explicit backup and consumer tests.
 
+## 3. History and repository migration
+
+### [3.1. Plan and verify a filter-repo rewrite](<sections/3. History and repository migration/3.1. Plan and verify a filter-repo rewrite.md>)
+
+1. **Record the scope and analyze before rewriting** with a preserved original.
+2. **Rewrite only the disposable candidate** and compare removed and retained content.
+3. **Review the result before planning publication** using ref, commit and consumer evidence.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -4201,3 +4201,28 @@ Entries below record actual checks immediately after each unit, before advancing
   headings and whitespace passed. Hosted metadata and external
   payload restore remain scope guidance, not executed here.
 - Remaining: 13 revision2 units beginning G14-3.1 and ending G15-4.1.
+
+#### G14-3.1 — Plan and verify a filter-repo rewrite
+
+- Done: Added analysis-first scoped history filtering with historical
+  path names, explicit old/new maps, retained content and fresh readback.
+- Research: Searched the track for exposure decisions, backup and
+  expected remote-state owners. Read the upstream filter-repo
+  release and tagged map, rename and fresh-clone documentation,
+  plus Git's filter-branch warning on 2026-12-01.
+- Runtime: Cloned the official v2.47.0 tag in
+  /tmp/tutorial-filter-repo.4PQEkx. Public refs confirmed tag object
+  cbad6503f5de690c9d5a376d900136691c330793 and peeled commit
+  6f79afc8c90c592a3052e6cc53c2ca8907515bca. Actual executable
+  reports a40bce548d2c. No workspace installation.
+- Files touched: New G14-3.1 leaf, domain14 index and active LOG.
+- Links: Opened implemented migration section with precise exposure,
+  restoration and lease owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9
+  and filter-repo v2.47.0. Analysis report existed, both historical
+  paths disappeared, actual commit and ref maps matched and the
+  original baseline ID survived. Approved table was readable on
+  main, archive and tag. Fresh clone matched the retained manual and
+  strict fsck passed. Original remained unchanged. Navigation, headings
+  and whitespace passed. No live repository rewrite or push.
+- Remaining: 12 revision2 units beginning G14-3.2 and ending G15-4.1.
