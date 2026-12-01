@@ -68,4 +68,11 @@ and plan eligibility remain specific to each feature.
 3. **Require identifiable check evidence on the relevant revision:** Diagnose context/source/revision mismatches and missing or skipped results.
 4. **Diagnose an apparently approved and green proposal:** Resolve a constructed stale-review and wrong-check packet without weakening its policy.
 
+### [3.3. Merge queues and combined-change checks](<sections/3. Governance and enforcement/3.3. Merge queues and combined-change checks.md>)
+
+1. **Treat the combined candidate as a distinct source revision:** Connect current base and ordered proposals to the actual evaluated source.
+2. **Reject a failing combination and verify a revised proposal:** Run individually passing allocations that fail together, then retain the budget while adapting the proposal.
+3. **Connect required checks to the queue's actual event:** Distinguish merge-group triggers/results from ordinary PR evidence.
+4. **Observe queue entry, removal and integration as different outcomes:** Inspect eligibility, waiting states and failure reasons before reporting completion.
+
 [← Back to Git and GitHub](<../README.md>)

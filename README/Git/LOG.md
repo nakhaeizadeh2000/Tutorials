@@ -2661,3 +2661,33 @@ Entries below record actual checks immediately after each unit, before advancing
   commit author. No live owner routing, approval dismissal, workflow/check-suite,
   status publication, required-team enforcement or timing test executed.
 - Remaining: 72 revision2 units beginning G08-3.3, then every later original row.
+
+#### G08-3.3 — Merge queues and combined-change checks
+
+- Done: Wrote candidate-source reasoning, executed individually-green/combined-
+  failing allocation model, retained rejected history and verified revised B,
+  documented merge_group evidence and bounded queue eligibility/lifecycle.
+- Research/decisions: Repo-wide queue/group search found only contextual mentions;
+  read full semantic integration owner and reuse its mechanics by precise link.
+  Read current GitHub managing-a-merge-queue and merging-a-pull-request-with-a-
+  merge-queue pages, then actual events-that-trigger-workflows merge_group section
+  via find. URLs cited inline, checked2026-12-01. Read Will Smythe/Lawrence Gripper
+  original2024-03-06 internal adoption article actual train problems, phased
+  rollout and group-testing passages; transfer coordination reasoning, not its
+  deployment model, historical throughput/33-percent result or guarantee all
+  faults are prevented. Primary current docs and local contract control claims.
+  JavaScript contract/isolation calibration carries forward; trigger fragment
+  deliberately labeled incomplete, with full Actions implementation owned by11.
+- Files touched: New G08-3.3 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual entry/four promises; precise semantic, check,
+  stack, result-record and race owners plus primary/engineering citations.
+- Verification: Complete Bash fence passed on Git2.56.1/Bash5.3.9. Baseline total2,
+  A/B individual totals3 and A candidate3 passed budget3. Clean combined candidate
+  totaled4 and failed while main stayed baseline. Accepted exact tested A, then
+  transferred original B still failed4; supplied renegotiated one-slot B passed3
+  retaining express mode/A2/budget3. Final main matched tested revised ID; old B
+  and rejected candidate refs stayed fixed and checkout clean. All root/Git links,
+  numbered sections and git diff --check passed. Inspected promises, docs-only
+  trigger and hosted steps; no actual queue, event, CI, auto-merge, deployment,
+  third-party runner or timing benchmark ran. No universal throughput claim.
+- Remaining: 71 revision2 units beginning G08-4.1, then every later original row.
