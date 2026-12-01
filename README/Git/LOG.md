@@ -3381,3 +3381,27 @@ Entries below record actual checks immediately after each unit, before advancing
   sections and whitespace passed. Hosted lock acquisition/enforcement,
   cost, pruning and migration of other refs remained outside execution.
 - Remaining: 50 revision2 units beginning G10-4.1, then every later original row.
+
+#### G10-4.1 — Repair a cross-platform repository onboarding failure
+
+- Done: Added a checked onboarding contract, a three-layer failure fixture,
+  a resolved fresh checkout, review criteria and an access variation.
+- Research: Searched the repository for onboarding and fresh-checkout owners.
+  Reused the current attributes, submodule and LFS sources verified in
+  G10-1.1, G10-2.1 and G10-3.1. The exercise adds a combined acceptance check
+  and retains each explanation in its owner. Reused the JavaScript test
+  anatomy calibration for a failing input and exact expected result.
+- Files touched: New G10-4.1 leaf, domain10 index and this active log.
+- Links: Opened the assessment section with portable path, pin, retrieval
+  and release evidence links.
+- Verification: Ran the entire fence and reran after strengthening the
+  configuration check from parsed first-line value to exact file bytes.
+  Git 2.56.1, LFS 3.8.1 and Bash 5.3.9 demonstrated status 11 for CRLF,
+  12 for old helper behavior and 13 for pointer bytes. Expected LFS remote
+  missing error preceded supply from the original author, fetch and checkout.
+  The affected commit was retained and repair staged only three expected
+  paths. A fresh reader obtained the exact repaired parent, helper version,
+  LF configuration and original asset, kept the same stored pointer and
+  printed Report ready with clean status. Required headings, links and
+  whitespace passed. Native Windows/macOS and hosted access were untested.
+- Remaining: 49 revision2 units beginning G10-5.1, then every later original row.

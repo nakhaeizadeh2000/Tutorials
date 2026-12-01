@@ -61,4 +61,12 @@ states its actual environment and verification limits.
 2. **Rehearse both choices and retrieve historical objects** with an object map and fresh reader.
 3. **Coordinate binary edits and plan asset retention** through locking scope and separate Git/LFS custody.
 
+## 4. Composition assessment
+
+### [4.1. Repair a cross-platform repository onboarding failure](<sections/4. Composition assessment/4.1. Repair a cross-platform repository onboarding failure.md>)
+
+1. **Define what a clean reader must be able to do** for text, component and asset inputs.
+2. **Reproduce and repair one failure at a time** and run the report in a fresh reader.
+3. **Review the diagnosis and handoff** with evidence for each input and supported environment.
+
 [← Back to Git and GitHub](<../README.md>)
