@@ -3095,3 +3095,33 @@ Entries below record actual checks immediately after each unit, before advancing
   supplied policy. No real review, hosted release/attestation, installation,
   request replay, data reconciliation or timing test claimed.
 - Remaining: 59 revision2 units beginning G09-5.1, then every later original row.
+
+#### G09-5.1 — Boundaries of release maintenance
+
+- Done: Wrote precise policy/source/signature/notes/asset/recovery ownership map,
+  build/registry/runtime responsibility boundaries and a mixed release claim
+  packet with corrected-download and observed-instance variations. All nine
+  approved domain09 leaves are now implemented; domain/track mark09 complete.
+- Research/decisions: Read complete current domain index, actual JavaScript
+  Fundamentals boundary and focused repository-wide release/provenance coverage.
+  Transfer precise owner navigation, excluding stale planned-track labels and
+  imperfect links. Current evaluated tag/signing/release evidence and existing
+  artifact/support/source-versus-delivery vocabulary remain canonical. This
+  synthesis introduces no new version-sensitive operations or service claims;
+  upcoming composition/automation/internals/scale/custody owners remain explicit
+  prose study routes without links to absent lessons.
+- Files touched: New G09-5.1 leaf, domain09 and Git READMEs, active LOG.
+- Links fixed / added: Actual boundary entry/three promises and precise existing
+  owners; complete marker reflects all nine actual files rather than a partial
+  section. Root track remains in progress; no other track changed.
+- Verification: Root/Git relative links, contiguous numbered required sections
+  and git diff --check passed. Python matched all nine approved G09 rows against
+  actual paths/domain entries and verified prior eight leaves have unit history;
+  total86 of144 teaching leaves now exist. Read promises/table/packet and both
+  variations against supplied evidence: digest association resolves only that
+  download, instance observation only that instance/probe. This static exercise
+  executes no Git example, hosted publication/verification, deployment, registry
+  operation, state reconciliation or timing test. Earlier per-unit labs remain
+  the actual execution evidence.
+- Remaining: 58 revision2 units: G10-1.1 through G15-4.1 in original revision1.
+  Same approved EXECUTION phase across domains; Session3 remains open, no gate.

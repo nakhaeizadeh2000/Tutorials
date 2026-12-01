@@ -3,8 +3,9 @@
 Choose integration and support practices from the project's constraints, then
 maintain version and release records with explicit evidence. Complete
 [hosted collaboration](<../08 GitHub Contributions Review and Governance/README.md>)
-first. This domain is in progress; only implemented leaves are linked below.
-Lessons state current tool versions and the date of any hosted-service guidance.
+first. This domain is complete. Lessons state current tool versions; hosted-
+service references were checked on 2026-12-01, with actual execution limits named
+in each lesson.
 
 ## 1. Team policy
 
@@ -68,5 +69,13 @@ Lessons state current tool versions and the date of any hosted-service guidance.
 2. **Execute the supplied solution and inspect each target:** Correct two layouts, retain mainline coverage and check separately extracted candidate packages.
 3. **Review the release packet and the misleading rollback claim:** Distinguish local preparation, publication, adoption and external reconciliation.
 4. **Evaluate the reasoning rather than a command transcript:** Apply a concrete outcome rubric and adapt decisions when support or compatibility changes.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of release maintenance](<sections/5. Overlaps to avoid/5.1. Boundaries of release maintenance.md>)
+
+1. **Return to the precise owner of a policy or release question:** Reuse the canonical workflow, support, tag, signing, notes, asset and correction lessons.
+2. **Separate source custody, artifact production and operational outcomes:** Route build, registry, runtime and state questions to the appropriate evidence owner.
+3. **Narrow a mixed release claim to what its evidence establishes:** Diagnose missing target evidence and a mismatched download, then update the handoff as observations arrive.
 
 [← Back to Git and GitHub](<../README.md>)
