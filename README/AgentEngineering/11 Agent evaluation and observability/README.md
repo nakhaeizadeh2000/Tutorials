@@ -26,4 +26,9 @@ Build held-out evidence, compare execution policies fairly, and use redacted tra
 1. **Record one trace across roles and tools** — Represent the run, worker, model request and verifier as related spans with useful outcomes.
 2. **Run the real local exporter with an attribute allowlist** — Test four related spans and assert that document text and credentials stay out of exported fields.
 
+### [2.2. Trace grading and failure attribution](<sections/2. Traces and release evidence/2.2. Trace grading and failure attribution.md>)
+
+1. **Classify the earliest demonstrated failure** — Compare trace evidence with a trusted outcome and retain unknowns.
+2. **Run controlled failure pairs** — Identify the owning layer using a different evidence pattern for each fixture.
+
 [← Back to track](<../README.md>)
