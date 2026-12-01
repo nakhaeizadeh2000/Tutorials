@@ -31,4 +31,11 @@ and plan eligibility remain specific to each feature.
 3. **Create the request with the correct base and head repositories:** Follow documented web/CLI procedures and verify all target fields.
 4. **Link the work and synchronize the fork without changing the claim:** Preserve issue-closing conditions, local/server distinctions and current-head evidence.
 
+### [2.2. Review a pull request and respond to feedback](<sections/2. Contributor workflow/2.2. Review a pull request and respond to feedback.md>)
+
+1. **Review the current source against its purpose and relevant checks:** Inspect head context, changed behavior and the actual scope of reported tests.
+2. **Reproduce the missing boundary and write actionable feedback:** Expose an inclusive-capacity defect, retain its correction and refresh a stale local review checkout.
+3. **Submit a review decision whose meaning matches its evidence:** Distinguish comments, approvals, change requests and actual enforcement.
+4. **Respond to feedback and review the changed head again:** Connect suggestions, follow-up commits, refreshed checks and conversation state.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -2451,3 +2451,40 @@ Entries below record actual checks immediately after each unit, before advancing
   invitation, maintainer-edit grant, issue closure, server-side sync or CI run
   executed; no external publication beyond the separately requested repo sync.
 - Remaining: 76 units beginning G08-2.2, then every later row in revision 1.
+
+#### G08-2.2 — Review a pull request and respond to feedback
+
+- Done: Wrote current-head review workflow, missed-capacity-boundary reproduction,
+  actionable required/optional feedback, author follow-up and refreshed local
+  review, plus documented hosted decision/submission and response semantics.
+- Research/decisions: Section-2 full repo search found the existing review-feedback
+  vocabulary owner; read it in full and linked general terminology there. Read
+  Google Engineering Practices original looking-for and comment-writing pages
+  (functionality/tests/style/severity/reasoning), checked2026-12-01; transfer
+  discriminating checks and clear intent, not universal test/cleanup mandates or
+  Google-specific process. Sources: https://google.github.io/eng-practices/review/reviewer/looking-for.html
+  and https://google.github.io/eng-practices/review/reviewer/comments.html.
+  JavaScript explicit-contract/isolation and promise state-transition calibration
+  carry forward. The constructed review never sends messages or grants approval.
+- Primary sources: Read current GitHub PR-reviews reference, review-proposed-changes
+  web procedure, commenting and incorporating-feedback pages on2026-12-01; URLs
+  cited in leaf. Old review URL inaccessible; searched and read current how-tos
+  route. Read actual pending/submitted, Viewed, request-changes enforcement,
+  stale-approval, suggestion-commit and conversation-resolution passages. Current
+  CLI2.106.0 checkout/worktree help carries forward. Enforcement configuration
+  remains section3 ownership; this unit explains its effect boundary only.
+- Files touched: New G08-2.2 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual entry; precise feedback, first-PR, CLI, view,
+  semantic-integration and lease owners; evaluated primary/engineering citations.
+- Verification: Full local fence passed on Git2.56.1/Bash5.3.9. Original inclusive
+  capacity accepted2; proposed prefix head passed1/3 but returned Decision:wait
+  for2. Direct diff verified line2 finding and constructed feedback distinguished
+  required boundary correction from optional naming. Author child restored -le
+  and added meaningful1/2/3 contract checks; reviewer checkout remained exact old
+  failed ID until explicit refresh, then all three passed on clean recorded head.
+  Main stayed baseline, original reviewed ref retained and clean review directory
+  removed. Promises, evidence limits and static changed-rule variation inspected;
+  all links, required headings and git diff --check passed. No live PR checkout,
+  review/comment notification, approval, suggestion application, branch-rule
+  enforcement or merge executed; documented procedures are not live test claims.
+- Remaining: 75 units beginning G08-2.3, then every later row in revision 1.
