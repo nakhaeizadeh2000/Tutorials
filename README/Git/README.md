@@ -24,6 +24,6 @@ approved curriculum and per-unit evidence are in [LOG.md](<LOG.md>).
 | 7 | [History investigation and regression diagnosis](<07 History Investigation and Regression Diagnosis/README.md>) — complete |
 | 8 | [GitHub contributions review and governance](<08 GitHub Contributions Review and Governance/README.md>) — complete |
 | 9 | [Team history policies and release maintenance](<09 Team History Policies and Release Maintenance/README.md>) — complete |
-| 10 | [Repository composition portability and large assets](<10 Repository Composition Portability and Large Assets/README.md>) — in progress |
+| 10 | [Repository composition portability and large assets](<10 Repository Composition Portability and Large Assets/README.md>) — complete |
 
 [← Back to Tutorials](<../../README.md>)

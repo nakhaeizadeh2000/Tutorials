@@ -3405,3 +3405,24 @@ Entries below record actual checks immediately after each unit, before advancing
   printed Report ready with clean status. Required headings, links and
   whitespace passed. Native Windows/macOS and hosted access were untested.
 - Remaining: 49 revision2 units beginning G10-5.1, then every later original row.
+
+#### G10-5.1 — Boundaries of repository composition
+
+- Done: Added the domain ownership map, sparse/partial/shallow and history
+  migration boundaries, package/runtime routes and a mixed onboarding handoff.
+  All ten approved domain10 units now exist.
+- Research: Read the domain index and checked repository overlap on
+  composition and onboarding. Reused the verified domain10 owners and the
+  planned later topics without introducing their procedures. Applied the
+  JavaScript Fundamentals boundary exemplar to precise navigation and kept
+  future study in prose.
+- Files touched: New G10-5.1 leaf, domain10 and track indexes and this log.
+- Links: Added the final boundary and current owner routes. Indexes now
+  mark domain10 complete.
+- Verification: Navigation, contiguous headings and whitespace passed.
+  Matched all ten approved unit rows to actual files and index entries.
+  Confirmed per-leaf history for the nine prior units and total 96 track
+  leaves. Reviewed the handoff and changed component-behavior case against
+  the established distinctions. This static task did not execute a hosted
+  checkout, history migration or runtime test.
+- Remaining: 48 revision2 units beginning G11-1.1 and ending G15-4.1.

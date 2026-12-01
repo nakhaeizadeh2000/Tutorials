@@ -3,8 +3,8 @@
 Manage path representations, repository composition and externally stored large
 contents without losing reproducibility. Complete
 [release maintenance](<../09 Team History Policies and Release Maintenance/README.md>)
-first. This domain is in progress; only existing lessons are linked. Each lesson
-states its actual environment and verification limits.
+first. This domain is complete. Each lesson states its actual environment and
+verification limits.
 
 ## 1. Portable contents
 
@@ -68,5 +68,13 @@ states its actual environment and verification limits.
 1. **Define what a clean reader must be able to do** for text, component and asset inputs.
 2. **Reproduce and repair one failure at a time** and run the report in a fresh reader.
 3. **Review the diagnosis and handoff** with evidence for each input and supported environment.
+
+## 5. Overlaps to avoid
+
+### [5.1. Boundaries of repository composition](<sections/5. Overlaps to avoid/5.1. Boundaries of repository composition.md>)
+
+1. **Find the owner from the representation and operation** using recorded and working evidence.
+2. **Separate composition from fetching less and changing architecture** by identifying which system owns the decision.
+3. **Route a mixed onboarding report** and update the diagnosis as input evidence becomes available.
 
 [← Back to Git and GitHub](<../README.md>)
