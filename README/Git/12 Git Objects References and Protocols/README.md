@@ -19,4 +19,10 @@ first. This domain is in progress.
 2. **Inspect a real pack and compare both reconstructed blobs** across full and delta entries.
 3. **Choose roots when explaining reachability** and distinguish presence from graph retention.
 
+### [1.3. Object formats and interoperability](<sections/1. Object storage/1.3. Object formats and interoperability.md>)
+
+1. **Discover the object format instead of assuming it** using Git's format and revision queries.
+2. **Test same-format exchange and mixed-format rejection** with explicit local stores and exact bytes.
+3. **Inspect a hosted repository with read-only evidence** through GitHub metadata and the Git protocol.
+
 [← Back to Git and GitHub](<../README.md>)

@@ -3749,3 +3749,27 @@ Entries below record actual checks immediately after each unit, before advancing
   loose blob unreachable with reflogs excluded. Navigation,
   required headings and whitespace passed.
 - Remaining: 34 revision2 units beginning G12-1.3 and ending G15-4.1.
+
+#### G12-1.3 — Object formats and interoperability
+
+- Done: Added portable object ID use, exact SHA-1/SHA-256 payload
+  comparison, local same-format exchange and mixed-format rejection,
+  and a read-only GitHub.com format inspection.
+- Research: Searched the track for explicit IDs and transport owners.
+  Read init, rev-parse, hash transition design and protocol capability
+  references on 2026-12-01. The implementation and development design
+  expose different scopes. Evaluated the current practitioner report
+  and GitHub community diagnosis, validating its compatibility
+  observation locally and checking the public repository through
+  the official metadata endpoint and an actual packet trace.
+- Files touched: New G12-1.3 leaf, domain12 index and active LOG.
+- Links: Added the implemented entry and focused object, revision,
+  authentication/transport and protocol owners.
+- Verification: Both published Bash 5.3.9 blocks passed with Git 2.56.1.
+  IDs were 40 and 64 hex characters with byte-identical blobs. SHA-256
+  push and a new clone preserved format, ID and file. Mixed fetch and
+  push failed with explicit algorithm messages and unchanged refs.
+  Anonymous public git/git metadata and protocol v2 both reported
+  SHA-1. No hosted write was attempted. Navigation, required headings
+  and whitespace passed.
+- Remaining: 33 revision2 units beginning G12-2.1 and ending G15-4.1.
