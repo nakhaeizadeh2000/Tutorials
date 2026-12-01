@@ -55,4 +55,11 @@ documented hosted behavior and actual service runs.
 2. **Choose storage by what a later job needs** from dependencies, workflow runs or a release record.
 3. **Hand off a version report and verify its source** using an artifact ID and expected revision.
 
+### [3.2. Tokens secrets permissions and untrusted contributions](<sections/3. Data and trust boundaries/3.2. Tokens secrets permissions and untrusted contributions.md>)
+
+1. **Give each job only the authority it uses** across the job token and additional credentials.
+2. **Choose the event and protect the contribution boundary** by identifying input ownership and job authority.
+3. **Validate metadata without generating shell code** with a no-checkout, empty-permissions title check.
+4. **Review and pin the code a workflow imports** using reviewed source identities and current lockfile scope.
+
 [← Back to Git and GitHub](<../README.md>)

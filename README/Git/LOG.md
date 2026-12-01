@@ -3595,3 +3595,25 @@ Entries below record actual checks immediately after each unit, before advancing
   required headings and whitespace passed. Hosted artifact transfers,
   digest enforcement, caches and expiry were not executed.
 - Remaining: 41 revision2 units beginning G11-3.2 and ending G15-4.1.
+
+#### G11-3.2 — Tokens secrets permissions and untrusted contributions
+
+- Done: Added scoped job credentials, trust review by event and input
+  owner, a no-checkout metadata workflow and dependency pinning guidance.
+- Research: Searched the track for collaborator access and existing fork
+  and event owners. Read current job-token and secure-use guidance, the
+  v7 checkout release, GitHub's dated event-policy rollout and the 2026
+  lockfile release and reference. GitHub Engineering's own supply-chain
+  write-up supports the protective boundary. Adapted the publisher's
+  environment-variable example to a fixed, testable title format.
+- Files touched: New G11-3.2 leaf, domain11 index and active LOG.
+- Links: Added the implemented entry and precise access, event,
+  artifact and current security references.
+- Verification: Navigation, required headings and whitespace passed.
+  Exact YAML passed actionlint 1.7.12. Confirmed explicit empty
+  permissions, one step with no external action, and no title expression
+  in shell source. Exact Bash 5.3.9 accepted Docs and Fix. Missing
+  subject, disallowed punctuation, excess length, two lines and empty
+  value each returned 1. No service access, credentials, actual fork
+  event or permission enforcement was exercised.
+- Remaining: 40 revision2 units beginning G11-3.3 and ending G15-4.1.
