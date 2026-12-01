@@ -3684,3 +3684,24 @@ Entries below record actual checks immediately after each unit, before advancing
   Navigation, required headings and whitespace passed. Hosted branch
   rules, fork runs and merge-queue enforcement were not exercised.
 - Remaining: 37 revision2 units beginning G11-6.1 and ending G15-4.1.
+
+#### G11-6.1 — Boundaries of repository automation
+
+- Done: Added a handoff exercise with local, PR, queue, artifact,
+  publication and deployment evidence. Completed domain 11.
+- Research: Searched the implemented domain and its branch, release
+  and delivery owners. Rechecked hooks, required checks, artifact
+  lifecycle and releases in primary documentation on 2026-12-01.
+  The constructed handoff uses the prior domain boundary and
+  JavaScript benchmark's targeted cross-links.
+- Files touched: New G11-6.1 leaf, domain11 and track indexes and active LOG.
+- Links: Added the implemented boundary entry and precise Git, hosted
+  governance, release and delivery owners. Removed domain11 in-progress
+  status after coverage verification.
+- Verification: Ran the navigation and required-headings validator
+  and git diff --check. The first coverage assertion used an incorrect count of 11.
+  Corrected it to the approved 12 and confirmed all 12 leaves and entries. Extracted all eight workflows to one temporary repo and
+  actionlint 1.7.12 passed. No new executable lab in this synthesis.
+  Its queue and release handoff is constructed. Prior local
+  workflow and read-only service evidence remains in each entry.
+- Remaining: 36 revision2 units beginning G12-1.1 and ending G15-4.1.

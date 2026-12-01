@@ -3,7 +3,7 @@
 Write reliable Git checks and reason about which event, revision and permissions
 govern a GitHub Actions run. Complete
 [repository composition](<../10 Repository Composition Portability and Large Assets/README.md>)
-first. This domain is in progress. Lessons distinguish local execution,
+first. Lessons distinguish local execution,
 documented hosted behavior and actual service runs.
 
 ## 1. Reliable local automation
@@ -84,5 +84,12 @@ documented hosted behavior and actual service runs.
 1. **Define what must fail and what must pass** using actual commits and observable outcomes.
 2. **Attach the gate to the candidate that needs approval** and identify rule evidence.
 3. **Review a proposed fork workflow before allowing it** by mapping inputs, runners and authority.
+
+## 6. Overlaps to avoid
+
+### [6.1. Boundaries of repository automation](<sections/6. Overlaps to avoid/6.1. Boundaries of repository automation.md>)
+
+1. **Route the question to the control that owns it** from local input to hosted admission and delivery.
+2. **Follow the identity through approval and delivery** using the records for a constructed handoff.
 
 [← Back to Git and GitHub](<../README.md>)
