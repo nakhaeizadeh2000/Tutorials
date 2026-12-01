@@ -4266,3 +4266,24 @@ Entries below record actual checks immediately after each unit, before advancing
   source remained correct. Navigation, headings and whitespace
   passed. No hosted cutover or access changes.
 - Remaining: 10 revision2 units beginning G14-4.1 and ending G15-4.1.
+
+#### G14-4.1 — Rehearse a leaked dummy credential and repository cutover
+
+- Done: Added a local containment, restorable backup, scoped rewrite,
+  destination verification and safe independent contributor replay.
+- Research: Searched the track for exposure, restore, filter and
+  patch owners. Read the tagged sensitive-data-removal and no-fetch
+  semantics and current GitHub removal guidance. The fixture's
+  already frozen mirror scopes the choice to skip a second fetch.
+- Files touched: New G14-4.1 leaf, domain14 index and active LOG.
+- Links: Opened implemented assessment with focused exposure,
+  maps, restore, cutover and patch owners.
+- Verification: Whole fixture passed on Git 2.56.1/Bash 5.3.9
+  and filter-repo v2.47.0. Issuer model rejected the old value.
+  Full bundle restored old exact ref and marker under restricted
+  scope. Mapped main, published two exact local refs, replayed only
+  example.txt with the clean parent and verified a fresh consumer.
+  Strict fsck and tracked-content scan across all reachable commits
+  passed. Old source retained its original tip. No live secret,
+  issuer or hosted operation. Navigation, headings and whitespace passed.
+- Remaining: 9 revision2 units beginning G14-5.1 and ending G15-4.1.

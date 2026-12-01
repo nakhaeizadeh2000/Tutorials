@@ -53,4 +53,12 @@ first. This domain is in progress.
 2. **Require a fresh reader to confirm both stores** through exact refs and LFS bytes.
 3. **Reconcile collaborators against the new baseline** before resuming writes.
 
+## 4. Operations assessment
+
+### [4.1. Rehearse a leaked dummy credential and repository cutover](<sections/4. Operations assessment/4.1. Rehearse a leaked dummy credential and repository cutover.md>)
+
+1. **Define the acceptance evidence before changing anything** across access, recovery and migration.
+2. **Run a local incident and cutover drill** and verify its original and rewritten copies.
+3. **Write the incident and migration handoff** with explicit limits on removal claims.
+
 [← Back to Git and GitHub](<../README.md>)
