@@ -13,4 +13,10 @@ first. This domain is in progress.
 2. **Time the command and inspect its execution separately** using repeat samples and Trace2.
 3. **Locate the expensive stage before changing it** across filesystem, graph, transfer and server work.
 
+### [1.2. Read cloning and indexing case studies critically](<sections/1. Diagnose before optimizing/1.2. Read cloning and indexing case studies critically.md>)
+
+1. **Extract the conditions behind each claim** about clone costs and indexed history.
+2. **Reproduce a bounded comparison with an identical result** by toggling one query structure.
+3. **Decide which conclusion transfers** using workload, sample spread and later cost.
+
 [← Back to Git and GitHub](<../README.md>)

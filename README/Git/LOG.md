@@ -3944,3 +3944,24 @@ Entries below record actual checks immediately after each unit, before advancing
   refresh. Setup had touched files. No forced cold cache or
   server measurements. Navigation, required headings and whitespace passed.
 - Remaining: 25 revision2 units beginning G13-1.2 and ending G15-4.1.
+
+#### G13-1.2 — Read cloning and indexing case studies critically
+
+- Done: Added a method comparison for historical clone and
+  commit-graph studies and an equivalent-result timing exercise.
+- Research: Searched the track for mechanism and measurement owners.
+  Read the original clone study methods, follow-up metrics and
+  background maintenance effects, and Derrick Stolee's 2022
+  commit-history comparison. Confirmed current graph flags and
+  fast-import record semantics on 2026-12-01. Carried over the
+  JavaScript benchmark's repeated-result and condition checks.
+- Files touched: New G13-1.2 leaf, domain13 index and active LOG.
+- Links: Added the implemented entry and focused clone, measurement
+  and history selection owners.
+- Verification: Full fixture passed on Git 2.56.1, Bash 5.3.9,
+  Python 3.14.4, Linux x86_64/tmpfs. Imported 3,000 commits and
+  verified the 181,112-byte graph. All ten alternating comparisons
+  produced 3,000 identical ordered IDs. Observed 11–12 ms without
+  the graph, 3 ms with it and 14 ms for graph creation. No cold
+  cache or hosted load test. Navigation, headings and whitespace passed.
+- Remaining: 24 revision2 units beginning G13-2.1 and ending G15-4.1.
