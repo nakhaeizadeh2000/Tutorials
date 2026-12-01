@@ -45,4 +45,12 @@ first. This domain is in progress.
 2. **Refresh stat data and inspect all three conflict inputs** before recording a resolution.
 3. **Explain what moved and what stayed private** across two worktrees in one repository.
 
+## 3. Exchanging objects
+
+### [3.1. Fetch and push negotiation over Git protocols](<sections/3. Exchanging objects/3.1. Fetch and push negotiation over Git protocols.md>)
+
+1. **Identify which process reads or receives objects** for fetch and push.
+2. **Trace one push and a fetch that share a baseline** and verify their reference effects.
+3. **Diagnose the boundary the trace can establish** across transport, objects and checkout.
+
 [← Back to Git and GitHub](<../README.md>)

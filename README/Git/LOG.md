@@ -3837,3 +3837,25 @@ Entries below record actual checks immediately after each unit, before advancing
   and untouched primary staged notes. Navigation, required headings
   and whitespace passed.
 - Remaining: 30 revision2 units beginning G12-3.1 and ending G15-4.1.
+
+#### G12-3.1 — Fetch and push negotiation over Git protocols
+
+- Done: Added a local writer, bare receiver and reader with distinct
+  fetch v2 and receive-pack packet evidence and a binary fetch capture.
+- Research: Searched the track for local tracking-ref, transport and
+  push owners. Read current Git v2, pack protocol, capability and
+  trace references on 2026-12-01. Read the protocol author's original
+  deployment account for reference-discovery rationale without
+  transferring its performance numbers to this workload.
+- Files touched: New G12-3.1 leaf, domain12 index and active LOG.
+- Links: Opened implemented object exchange section. The navigation
+  check caught an incorrect fetch-owner filename, corrected to its
+  actual path. Linked transport, push and pack owners.
+- Verification: Full fixture passed on Git 2.56.1/Bash 5.3.9.
+  Push trace contained old advertisement, old/new/ref, unpack ok and
+  per-ref ok. Fetch had ls-refs, fetch, want of the new ID, have of
+  the common baseline and actual PACK bytes. Server and tracking ref
+  reached the candidate, reader HEAD and working file retained the
+  baseline, and the fetched blob was readable. Navigation, required
+  headings and whitespace passed.
+- Remaining: 29 revision2 units beginning G12-3.2 and ending G15-4.1.
