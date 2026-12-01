@@ -2593,3 +2593,36 @@ Entries below record actual checks immediately after each unit, before advancing
   stack/link/rebase/partial merge, extension, CI or approval-retention test ran.
 - Remaining: 74 units beginning G08-3.1 through G15-4.1 in original revision1;
   70 of144 revision2 leaves are verified/committed after this unit commit.
+
+#### G08-3.1 — Branch protections rulesets and bypass policy
+
+- Done: Wrote classic selection versus ruleset aggregation, target/actor/state
+  diagnosis, bounded bypass design, complete layered-policy packet/variations and
+  an explicitly unexecuted sandbox enforcement procedure.
+- Research/decisions: Before section3 searched full README ruleset/protection/
+  CODEOWNERS coverage; read actual G05 remote-failure owner and full principal/
+  permission vocabulary owner. JavaScript holes/undefined calibration carries
+  forward for saved configuration versus observed effective state. Read current
+  GitHub about-protected-branches, managing-a-branch-protection-rule, about-rulesets,
+  creating-rulesets-for-a-repository and managing-rulesets-for-a-repository;
+  actual URLs cited inline. Read Enterprise Cloud creation status passages for
+  Evaluate, not a promise of availability on every plan. A broader retrieved regex
+  example contains suspect guidance and is not adopted; metadata regexes are
+  outside this leaf. All primary claims checked2026-12-01.
+- Practitioner input: Read Patrick Knight's original2023-07-24 repository-rules
+  article actual motivation and layered bot/For-all example via targeted passage
+  lookup; source URL cited. Transfer invariant-versus-exception design, rejecting
+  universal bot check bypass, promotional assurance and old universal eligibility.
+  Current docs control defaults, modes, pattern matching and permissions. Search
+  discovered audits/theses but their full bodies were not inspected or used.
+- Files touched: New G08-3.1 leaf, domain08 README and active LOG.
+- Links fixed / added: Actual governance section/entry/four promises; precise
+  role/access, review, remote outcome and stack-trunk owners plus primary sources.
+- Verification: Root/Git relative links, contiguous required headings and
+  git diff --check passed. Manually applied every packet row and both disabled/
+  classic variations to the stated rules. Read four promises against the lesson
+  and checked hosted procedure against current creation/insight references.
+  No Bash executable fence, live GitHub configuration, rejection/bypass attempt,
+  Rule Insights read or policy timing measurement is claimed. Reused local
+  deletion-denial evidence remains explicitly separate in its original owner.
+- Remaining: 73 revision2 units beginning G08-3.2, then every later original row.

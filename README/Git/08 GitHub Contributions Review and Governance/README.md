@@ -52,4 +52,13 @@ and plan eligibility remain specific to each feature.
 3. **Create and update the hosted relationship deliberately:** Follow documented web procedures and separate extension, local and server state.
 4. **Evaluate merge scope and the evidence for each layer:** Assess lower-layer requirements, partial integration and tested-revision limits.
 
+## 3. Governance and enforcement
+
+### [3.1. Branch protections rulesets and bypass policy](<sections/3. Governance and enforcement/3.1. Branch protections rulesets and bypass policy.md>)
+
+1. **Identify the policy mechanism, target and actor before predicting access:** Compare classic selection, ruleset layering and feature eligibility.
+2. **Separate enforced rules, evaluated rules and bypass authority:** Interpret state and exception scope without assuming universal administrator access.
+3. **Reason through the complete effective policy:** Solve layered-review, force-update and disabled-rule cases from explicit facts.
+4. **Verify a sandbox policy through observed attempts and resulting state:** Plan meaningful rejected/accepted checks and distinguish configuration from enforcement evidence.
+
 [← Back to Git and GitHub](<../README.md>)
