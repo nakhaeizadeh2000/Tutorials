@@ -1,0 +1,31 @@
+# Algorithm Design track
+
+Learn to turn a request into a precise problem, build a simple reference solution, and defend an algorithm using proofs, counterexamples, and measurements. The track assumes familiarity with JavaScript functions, loops, and arrays. Examples target Node.js 26.14.0 LTS, verified on December 2, 2026.
+
+## Proposed domains in learning order
+
+| # | Domain | What you’ll learn |
+|---|---|---|
+| 01 | Problem Modeling, Correctness, and Cost | Specify valid inputs, outputs, and ties. Transform a problem into a simpler one, build a reference solution, and justify correctness and cost. |
+| 02 | Data Structures and Workload Trade-offs | Choose structures for a mix of operations. Use a potential function to prove an amortized cost and augment a balanced tree with subtree counts to find the k-th item. |
+| 03 | Search, Sorting, and Selection | Derive binary search from a monotone condition and decide when to sort, select one rank, or retain the top k items. |
+| 04 | Sequences, Windows, and Range Queries | Derive two-pointer and sliding-window rules. Choose an index based on which ranges are queried and how often the data changes. |
+| 05 | Divide and Conquer, Backtracking, and Pruning | Split problems, analyze recurrences, enumerate choices, and prove when a branch can be discarded. |
+| 06 | Greedy Algorithms and Proofs | Prove when a local choice preserves an optimum. Construct a counterexample when a change to the objective breaks the rule. |
+| 07 | Dynamic Programming and Solution Reconstruction | Identify what each decision needs to know, derive a recurrence, and recover the actual sequence of choices. |
+| 08 | Graph Modeling, Traversal, and Shortest Paths | Model dependencies and routes, detect cycles, and choose a path algorithm using the graph’s direction and edge weights. |
+| 09 | Connectivity, Spanning Trees, Matching, and Flow | Connect a network, assign work, or move resources within capacity limits. Verify the result against the chosen objective. |
+| 10 | String Search and Text Indexing | Define what counts as a match, report offsets in the original text, and decide when repeated queries justify building an index. |
+| 11 | Arithmetic Algorithms and Computational Geometry | Design integer and geometric algorithms that handle precision, ties, collinear points, and other boundary cases. |
+| 12 | Intractability, Parameterized Algorithms, and Approximation | Use reductions to understand difficulty, exploit small parameters for exact solutions, and evaluate approximation guarantees. |
+| 13 | Randomized Algorithms, Sampling, and Streaming | Reason about random choices. Under a memory budget, sample fairly or estimate membership, counts, and quantiles with stated error guarantees. |
+| 14 | Production Algorithms under Resource Limits | Compare alternatives under memory, I/O, latency, and parallelism constraints. Measure where one becomes preferable as the workload changes. |
+| 15 | Algorithm Design Capstone and Mentor Review | Build a dependency and worker-assignment planner, defend the design, and review another solution using proofs, counterexamples, and measurements. |
+
+## Design exercises
+
+Some prompts leave the choice of technique to you. After domains 06 and 07, for example, you’ll receive the same list of jobs twice. Each job has a start time, a finish time, and a value. First choose compatible jobs to maximize the **number of jobs**. Then choose compatible jobs to maximize **total value**. Give a small input where the objectives favor different schedules, defend your choice of algorithm for each, and check both results against exhaustive search on small inputs.
+
+Earlier exercises introduce problem transformation through a daily workload limit. You’ll turn “What is the smallest workable limit?” into “Can these jobs fit under this limit?” and explain why a feasible plan stays feasible as the limit rises. Later, you’ll compare exact and approximate vertex cover on a large graph where only a few vertices may be selected.
+
+[Detailed curriculum and revision history](<LOG.md>) · [Back to Tutorials](<../../README.md>)

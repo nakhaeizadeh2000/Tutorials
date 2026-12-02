@@ -589,13 +589,26 @@ within a finite tractable input range.
 
 ## [2026-12-02 13:32] Session 2 — Record the revised track outline
 
-- Status: IN PROGRESS
+- Status: PARTIAL
 - Context read: Complete Session 1, root index, tutorial skill and shared workflow, plus the revised domain list and design notes in chat.
 - Plan: Phase: PROPOSAL. Record revision 2 as amendments to revision 1 and publish the requested domain outline in the track index.
 - Approval: The user requested the domains and notes in the track section before lesson 1. This authorizes the outline and its navigation. Lesson authorship awaits curriculum approval.
-- Done: Confirmed revision 1 is committed and the track contains only its log.
+- Done: Recorded all 15 domains and design exercise notes in the track overview and reconciled the detailed proposal as revision 2.
 - Decisions: The user's index request brings forward the index unit in the original proposal.
-- Files touched: README/AlgorithmDesign/LOG.md.
-- Links fixed / added: None yet.
-- Verification: Git status and staging were clean before the log opening.
-- Next steps: Add the outline and notes, verify the navigation and close this proposal checkpoint.
+- Files touched: README.md, README/AlgorithmDesign/README.md and README/AlgorithmDesign/LOG.md.
+- Links fixed / added: Root category 5 links to the outline, which links to the curriculum history and back to the root.
+- Verification: Validated all 15 ordered rows and their learning notes, the 107 original units plus three additions, and local navigation from the root, outline and log. Verified the prior session is intact and the track contains only its index and log.
+- Next steps: Await approval of curriculum revision 2 for lesson authorship. After approval, begin 01/1.1.
+
+### Curriculum revision 2
+
+Read the ordered unit list in revision 1 with the following amendments. The [track overview](<README.md>) supplies the revised domain names, order and learner-facing notes.
+
+- **01/1.1 and 03/1.2** introduce problem transformation using minimum daily workload. Derive a feasibility question in 01 and later prove monotonicity, account for the cost of each check, and recover a feasible allocation in 03.
+- **02/1.4, Potential Functions and Amortized Cost**, follows the sequence and hash-table lessons. Use the accumulated potential to bound the total cost of updates to a growing array.
+- **02/2.4, Augmenting a Balanced Tree**, follows structure selection. Maintain subtree sizes during updates and rotations, and use them to select the k-th item.
+- **06/1.3 and 07/2.5** use the same interval fixtures in open-ended design exercises. Ask for the largest compatible set and then the highest-value set. Require a distinguishing input, a correctness argument and a comparison with an exhaustive small-instance reference.
+- **12/1.3, Parameterized Exact Vertex Cover**, follows reductions. Branch on the endpoints of an uncovered edge, track the remaining budget k, and justify a runtime exponential in k and polynomial in graph size. Reuse the same problem in the approximation lesson.
+- **15/2.2** asks learners to transfer those design skills to an unfamiliar workload and explain the evidence behind their algorithm choice.
+
+Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 domains. The first teaching unit is 01/1.1. The published track outline fulfills the advance index request.
