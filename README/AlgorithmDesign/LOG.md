@@ -1,18 +1,588 @@
 # Algorithm Design track log
 
 ## [2026-12-02 13:20] Session 1 — Propose the Algorithm Design curriculum
-- Status: IN PROGRESS
+- Status: PARTIAL
 - Context read: Complete PROMPT.md, AGENTS.md, root README.md, .tutorial/WORKFLOW.md,
   .tutorial/QUALITY.md and the tutorial skill. Read the JavaScript track and
   Fundamentals indexes, JavaScript calibration leaves and relevant neighboring
   coverage. Algorithm Design has no track log, index or lessons in the current
   checkout, and the root README lists it as Planned.
-- Plan: Phase: PROPOSAL. Research and record an ordered full-track curriculum,
-  present curriculum revision 1 for approval and checkpoint the proposal.
+- Plan: Phase: PROPOSAL. Curriculum revision 1 follows below in execution order.
 - Approval: pending; curriculum revision 1.
-- Done: Confirmed the planned root entry and absence of an active track handoff.
-- Decisions: The proposal describes a new curriculum for the current checkout.
+- Done: Researched and recorded revision 1 with prerequisites, 15 ordered
+  domains, 107 planned lessons, stage assessments and a shared capstone.
+- Decisions: Use Node.js 26.14.0 LTS and dependency-free JavaScript examples by
+  default. Keep mathematical analysis tied to observable design choices.
+  The source map and canonical lesson links follow the curriculum.
 - Files touched: README/AlgorithmDesign/LOG.md.
-- Links fixed / added: None.
-- Verification: Git status and index were clean before opening this log.
-- Next steps: Record the detailed curriculum, source map and assessment plan.
+- Links fixed / added: Added internal source links to 13 existing benchmark or
+  prerequisite pages in the proposal log.
+- Verification: Verified the Node.js archive SHA-256 against the official
+  manifest and ran one passing `node:test` smoke test on v26.14.0 Linux x64.
+  The test checked stable nonmutating sorting and segmentation of a decomposed
+  grapheme. A Python check validated 15 ordered domains, 44 ordered sections,
+  107 ordered leaves, a final Overlaps to avoid leaf in each domain, and all 13
+  local links. Git checks verified only this proposal log changed and the root
+  entry still reads Planned. Lesson examples and benchmarks will be verified
+  during implementation.
+- Next steps: Await user approval of curriculum revision 1. After approval,
+  open an execution session, publish the initial indexes and proceed from
+  01/1.1 through 15/3.1 in order.
+
+### Curriculum revision 1
+
+**Track goal.** Given a new problem, state the allowed inputs and required output,
+build a simple reference solution, identify useful structure, and justify the
+chosen algorithm with a correctness argument and evidence for the actual
+workload. An algorithm choice may change when the update rate, memory budget,
+input order or acceptable error changes.
+
+**Audience and baseline.** Readers should be able to write JavaScript functions,
+loops and basic array operations and run an ES module from the command line.
+Use plain JavaScript ES modules, small synthetic fixtures and Node.js 26.14.0
+LTS as the initial execution baseline, verified on Linux x64 on 2026-12-02.
+Use the published ECMAScript 2026 specification for relevant language semantics
+and check each runtime-sensitive API against the pinned Node build. Core labs
+use built-in modules, with no package installation. Use pseudocode explicitly
+for algorithm variants or proofs where executable code would distract. The
+first domain provides the discrete mathematics and proof vocabulary needed
+throughout. TypeScript, frameworks and prior university mathematics are optional.
+
+**Learning outcomes and assessment**
+
+| Level | Observable assessment |
+| --- | --- |
+| Junior | Write a contract and a counted reference scan. Explain the result on empty inputs and duplicate keys, then state why the loop terminates. |
+| Mid | Implement a collection-backed or sorted search solution. Reproduce a seeded boundary bug and retain the smallest failing case as a regression. |
+| Senior | Defend a greedy, dynamic-programming or graph solution using its assumptions and proof. Include recovery of an actual solution and independently verify it. |
+| Master | Build the work planner from domain 15. Compare alternatives when eligibility, constraints or the input size changes and preserve deterministic tie behavior. |
+| Expert | Explain where the proposed design runs out of time, space or accuracy. Report measured workload crossovers and identify what evidence could overturn the decision. |
+| Mentor | Review a flawed design, select an input that exposes its assumption, and explain how a learner can derive the repair and independently check it. |
+
+**Scope boundaries.** The track owns algorithm selection, data-structure
+invariants, proofs, workload analysis and representative implementations.
+Existing JavaScript lessons own syntax, language APIs, numeric semantics and
+benchmark tooling. IT Vocabulary supplies quick definitions. Git owns revision
+commands and diagnostic workflows. Production examples remain self-contained
+and cover algorithm contracts and resource behavior. Database administration,
+distributed coordination, cryptographic algorithms, comprehensive numerical
+analysis, specialist solver implementation and competitive-programming puzzle
+catalogs are outside the proposed scope.
+
+After approval, the first unit creates the track index and registers it in the
+root README. The ordered domains and sections below use stable unit identifiers
+of the form domain number plus section and leaf number, for example 01/1.1.
+Each numbered item is one teaching leaf and is verified and committed with its
+affected indexes. Every domain ends with a linked Overlaps to avoid leaf. Every
+leaf has numbered Common confusion, Performance note and Mentor note sections,
+then Cross-links where needed.
+
+#### 01. Problem Modeling Correctness and Cost
+
+First establish the contract, the evidence for correctness and the cost model.
+Builds on basic JavaScript. Provides proof, testing and analysis vocabulary for
+the entire track.
+
+**1. From request to executable contract**
+
+- 1.1. Inputs Outputs Constraints and Ties — specify valid instances, equality,
+  empty cases, required output and tie policy with a small ranking example.
+- 1.2. Brute Force Baselines and Oracles — enumerate feasible pairs, count the
+  work and build a reference against which to check optimized solutions.
+- 1.3. Invariants Termination and Induction — derive and trace a loop invariant,
+  prove progress, and use induction on a small recursively defined result.
+
+**2. Analysis and verification**
+
+- 2.1. Time Space and Asymptotic Bounds — derive O, Ω and Θ bounds, name the
+  counted operation and input parameters, and account for output and stack space.
+  Motivate sums and logarithms with counts from real loops.
+- 2.2. Worst Case Expected and Amortized Work — separate the three guarantees,
+  introduce simple expectation and an aggregate argument, and count a mixed
+  operation sequence.
+- 2.3. Boundary Property and Differential Tests — compare with a trusted
+  reference on exhaustive tiny inputs and seeded larger cases. Preserve a minimal
+  counterexample and distinguish observed evidence from a proof.
+- 2.4. Contract and Cost Review — diagnose a fast implementation that violates
+  the tie contract. Evaluate the corrected implementation with comparison counts.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — route vocabulary, JavaScript execution and assertion
+  APIs to their owners. Keep algorithm contracts, proof and cost models here.
+
+#### 02. Data Structures and Workload Tradeoffs
+
+Select a structure by operation mix and maintained invariants. Builds on 01.
+Establishes the queue, heap and maps that later domains use.
+
+**1. Sequences and associative lookup**
+
+- 1.1. Arrays Dynamic Growth and Linked Lists — compare indexed access,
+  relocation and insertion with and without a node reference. Trace resizing.
+- 1.2. Stacks Queues and Ring Buffer Deques — implement a queue with explicit
+  head, tail and size. Test wraparound, draining and resizing.
+- 1.3. Hash Tables Maps and Sets — trace collisions, probing, deletion and load
+  factor in a teaching table. Use native collections with their actual API
+  guarantees and a stated equality policy.
+
+**2. Ordered structures**
+
+- 2.1. Binary Trees Search Trees and Balance — trace traversals, insert/remove
+  and height dependence. Work through an AVL rotation and its invariant.
+- 2.2. Binary Heaps and Priority Queues — implement a comparator-driven
+  priority queue, prove the heap invariant and count bottom-up heap construction.
+- 2.3. Choosing a Structure from an Operation Mix — compare append-heavy,
+  membership-heavy and ordered-query workloads. Include copying and memory costs.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link JavaScript collection semantics, range aggregates
+  in 04 and disjoint-set structures in 09. Keep general structure selection here.
+
+#### 03. Search Sorting and Selection
+
+Exploit order and return only the required amount of output. Builds on 01–02.
+Keeps search and sorting correctness distinct from any built-in implementation.
+
+**1. Search and order contracts**
+
+- 1.1. Binary Search and Boundary Positions — derive the half-open invariant,
+  lower and upper bounds, and the behavior with duplicates and missing targets.
+- 1.2. Binary Search on a Monotone Predicate — find the first feasible capacity,
+  account for predicate cost and expose false monotonicity on a concrete input.
+- 1.3. Comparison Order Stability and Ties — test comparator laws and stability
+  with duplicate-key records. Explain the cost of computing expensive sort keys.
+
+**2. Sorting and order statistics**
+
+- 2.1. Insertion Merge and Heap Sorting — compare three structures of work on
+  nearly sorted and irregular inputs. Trace stable merging and memory use.
+- 2.2. Partitioning Quicksort and Quickselect — trace three-way partitioning,
+  randomized pivots and poor splits. Relate output rank and ties to the contract.
+- 2.3. Counting Radix Sorting and the Comparison Lower Bound — explain the
+  comparison decision tree and when bounded integer keys permit different costs.
+- 2.4. Choosing Full Sort Selection or Top K — compare exact alternatives on
+  dense ties, repeated queries and single-pass input with an output-size budget.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link JavaScript sort semantics, heap implementation
+  in 02, recurrence analysis in 05 and external merge in 14.
+
+#### 04. Sequences Windows and Range Queries
+
+Choose state based on how an interval moves and which updates the workload
+permits. Builds on 01–03 and supplies range models for later geometry.
+
+**1. Moving boundaries**
+
+- 1.1. Two Pointers and Sliding Windows — derive the movement rule for sorted
+  pair search and fixed or variable windows. Show why negative values can invalidate
+  a sum-based shrink rule.
+- 1.2. Monotonic Stacks and Deques — use a maintained order to answer next
+  greater element and sliding maximum questions. Explain expiration and equalities.
+
+**2. Static and updated ranges**
+
+- 2.1. Prefix Sums Difference Arrays and Signed Subarrays — derive half-open
+  sum queries, offline range additions and exact subarray count via prefix
+  frequencies when values may be negative.
+- 2.2. Fenwick Trees and Coordinate Compression — design point updates and prefix
+  queries, preserve rank order and state index-width and arithmetic limits.
+- 2.3. Segment Trees and Lazy Range Updates — derive the combine operation and
+  neutral value. Trace a range update with pending tags and verify composition.
+- 2.4. Selecting a Range Query Index — compare scanning, prefix data, a sparse
+  table for static minima and update-friendly trees against the actual query mix.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link deque operations to 02, predicate search to 03
+  and stream time and lateness to 14.
+
+#### 05. Divide and Conquer and Backtracking
+
+Identify independent subproblems and search partially built solutions. Builds
+on 01 and reuses the merge example from 03 to generalize recursive cost.
+
+**1. Decomposition**
+
+- 1.1. Recursion Trees and Recurrences — derive the recurrence and stack debt,
+  solve it by expansion and explain when a Master theorem case applies.
+- 1.2. Inversion Counting during Merge — count crossing pairs without visiting
+  each pair. Derive when a tie qualifies as an inversion and test duplicates.
+- 1.3. Meet in the Middle — enumerate and join half-size state sets to find
+  a subset with a target total. Explain the time saved and memory spent.
+
+**2. Exact search**
+
+- 2.1. Backtracking State Choices and Undo — enumerate constrained assignments,
+  prove completeness and test that each branch restores shared state.
+- 2.2. Sound Pruning and Branch and Bound — compare feasibility pruning with
+  objective bounds. Demonstrate a bound that accidentally removes the optimum.
+- 2.3. Search Cost and Output Size — compare recursion and an explicit stack.
+  Make search counters and an incomplete-result status visible under a budget.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link elementary induction to 01, reused states to 07
+  and complexity-based solver selection to 12.
+
+#### 06. Greedy Algorithms and Proofs
+
+Justify irrevocable local choices and find the smallest case that breaks a
+plausible rule. Builds on 01 and sorting in 03.
+
+**1. Why a choice is safe**
+
+- 1.1. Interval Scheduling and the Exchange Argument — derive earliest finish,
+  specify touching endpoints and swap an optimal first choice constructively.
+- 1.2. Staying Ahead and Optimal Merge Patterns — compare proof forms using an
+  ordered matching example and heap-based file merging or Huffman code lengths.
+- 1.3. Greedy Failure and Constrained Choices — find counterexamples for
+  largest-coin change and highest-value interval selection. Test assumptions
+  independently and recognize where weighted cases need broader state.
+
+**2. Overlaps to avoid**
+
+- 2.1. Overlaps to avoid — link weighted scheduling to 07, spanning tree cut
+  arguments to 09 and approximation guarantees to 12.
+
+#### 07. Dynamic Programming and Reconstruction
+
+Model the information future decisions need, evaluate each reachable state
+and recover a witness. Builds on 01, 03 and 05. Uses counterexamples from 06.
+
+**1. State and evaluation order**
+
+- 1.1. Subproblems State and Recurrence — derive base cases and transitions
+  from an acyclic decision process. Count states and work per state.
+- 1.2. Memoization Tabulation and State Compression — handle unreachable
+  states, choose an evaluation order and demonstrate a rolling-state overwrite.
+- 1.3. Weighted Interval Scheduling and Reconstruction — link boundary search
+  to predecessor selection and return a valid chosen set with deterministic ties.
+
+**2. Problem families and limits**
+
+- 2.1. Knapsack and Pseudopolynomial Cost — distinguish 0/1 from unbounded
+  variants, explain loop direction and account for encoded input length.
+- 2.2. Sequence Alignment and Edit Distance — derive the table from edits and
+  reconstruct an edit script. Discuss space reduction and the cost of a witness.
+- 2.3. Subset States and Bitmasks — derive the state key for a small assignment
+  problem and explain exponential memory and JavaScript bit-width limits.
+- 2.4. Tree States and Postorder Evaluation — derive include and exclude states
+  for a weighted tree and recover a valid result on a hand-checkable example.
+- 2.5. State Review and Optimization Lab — repair a memoization key that loses
+  history and compare against exhaustive search before reducing memory.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link basic recursion to 05, concrete graph path
+  algorithms to 08 and text tokenization to 10.
+
+#### 08. Graph Models Traversal and Shortest Paths
+
+Choose a representation, define reachability or path cost, and return a useful
+path or diagnosis. Builds on 01–03 and uses state-order reasoning from 07.
+
+**1. Modeling and traversal**
+
+- 1.1. Graph Representation and Implicit Neighbors — choose edge list,
+  adjacency list or matrix for a workload. Specify direction, duplicate edges
+  and isolated vertices.
+- 1.2. Breadth First and Depth First Traversal — trace frontier or traversal
+  stack, choose when to mark visits and recover an unweighted shortest path.
+- 1.3. Topological Ordering Cycles and Dependency Paths — return a valid
+  dependency order or cycle evidence. Use the order to evaluate a path on a
+  directed acyclic graph, including a critical-path example.
+
+**2. Weighted routes**
+
+- 2.1. Relaxation and Dijkstra — use nonnegative edges, handle stale priority
+  entries and reconstruct a path. Test a graph where the weight assumption fails.
+- 2.2. Bellman Ford and Negative Cycles — detect reachable negative cycles,
+  distinguish unreachable vertices and explain when a finite answer exists.
+- 2.3. All Pairs Paths and Intermediate Vertices — derive Floyd–Warshall
+  updates and compare the dense baseline to repeated single-source searches.
+- 2.4. A Star and Heuristic Conditions — use admissible and consistent
+  heuristics on a one-target route. Identify when a state must reopen.
+- 2.5. Routing and Dependency Review — diagnose a wrong weight model or time
+  tie. Check path weights, accepted edges and unreachable behavior independently.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link queue and heap mechanics to 02, connectivity
+  and capacity questions to 09, and Git commands to their existing track.
+
+#### 09. Connectivity Spanning Trees Matching and Flow
+
+Distinguish linking, assigning and transporting from shortest paths. Builds
+on 02, exchange reasoning from 06 and graph representation from 08.
+
+**1. Connectivity and spanning structures**
+
+- 1.1. Disjoint Set Union — implement union by size and path compression for
+  incremental connectivity. State the performance bound and why deletion differs.
+- 1.2. Strongly Connected Components and Condensation — find mutually reachable
+  groups and produce an acyclic component graph for dependency analysis.
+- 1.3. Bridges and Articulation Points — trace low-link reasoning for failure
+  points in undirected graphs. Test parallel edges and the traversal root.
+- 1.4. Minimum Spanning Forests and Cut Properties — derive Kruskal and Prim
+  on a weighted graph with ties and disconnected components. Validate a forest.
+
+**2. Allocation and capacity**
+
+- 2.1. Residual Networks Maximum Flow and Minimum Cut — implement an
+  augmenting-path example, exercise reverse edges, and check a cut certificate.
+- 2.2. Bipartite Matching and Assignment — recover a maximum matching with
+  augmentations. Distinguish cardinality from total cost and model a small
+  costed assignment using min-cost flow.
+- 2.3. Selecting the Graph Objective — compare shortest path, spanning forest
+  and flow on the same small network. Identify the exact question each answers.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link routing to 08, generic greedy proofs to 06
+  and solver trade-offs for richer constraints to 12.
+
+#### 10. String Search and Text Indexing
+
+Choose the unit of comparison and decide whether to scan or preprocess.
+Builds on 02–04 and uses edit distance by reference to 07.
+
+**1. One or several patterns**
+
+- 1.1. Text Units Normalization and Offsets — specify byte, code unit,
+  code point or grapheme semantics. Explain original offsets after normalization.
+- 1.2. Exact Matching and Prefix Functions — compare a direct scan with the
+  Knuth–Morris–Pratt invariant. Preserve overlapping hits across chunk boundaries.
+- 1.3. Rolling Hashes and Verified Matches — demonstrate collisions deliberately
+  and verify matches when the contract requires exact answers.
+
+**2. Repeated queries**
+
+- 2.1. Tries and Multi Pattern Search — compare prefix lookup and Aho–Corasick
+  failure links. Count reported matches as part of the workload.
+- 2.2. Suffix Arrays and Substring Queries — build and query a small suffix
+  index, interpret longest common prefixes and explain when build cost pays off.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link JavaScript string APIs and regular expressions
+  to JavaScript, edit distance to 07 and probabilistic summaries to 13.
+
+#### 11. Algorithmic Arithmetic and Geometry
+
+Make the numeric representation part of the proof. Builds on 01, 03 and 04.
+Introduces only the arithmetic and geometry needed for representative problems.
+
+**1. Integer computation**
+
+- 1.1. GCD Modular Arithmetic and Repeated Squaring — use Euclid's invariant
+  and exponent bits. State remainder and inverse conditions and test exactness.
+- 1.2. Sieves Prime Queries and Bit Representations — choose trial division
+  or a sieve by workload. Treat bit width, packed storage and preprocessing costs
+  as explicit assumptions.
+
+**2. Geometry and sweeps**
+
+- 2.1. Orientation Segment Intersection and Boundaries — derive the orientation
+  sign and specify endpoint and collinearity behavior. Show a near-zero
+  floating-point failure and use exact arithmetic for bounded integer inputs.
+- 2.2. Convex Hull and Degenerate Inputs — build a monotone-chain hull with
+  a stated policy for collinear points, duplicates and inputs of size zero to two.
+- 2.3. Sweep Line and Event Ordering — compute interval union or overlap using
+  sorted events. Explain how equal-coordinate ordering changes the result.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link language numeric semantics to JavaScript,
+  range indexing to 04 and scheduling objectives to 06.
+
+#### 12. Intractability Approximation and Solver Choice
+
+Recognize hard problems and describe the guarantees of a tractable plan.
+Builds on 05–07 and 09. Formalizes reductions and introduces solver modeling
+on small checkable examples.
+
+**1. Limits of exact computation**
+
+- 1.1. Decision Problems Witnesses and Complexity Classes — distinguish P,
+  NP, NP-hard and NP-complete. State input encoding and what a certificate proves.
+- 1.2. Reductions and Restricting the Problem — construct a reduction with
+  both directions, then identify a restriction that permits an exact algorithm.
+
+**2. Guarantees and practical choices**
+
+- 2.1. Approximation Ratios and Counterexamples — derive the vertex cover
+  guarantee from a maximal matching, comparing solutions to a small exact oracle.
+- 2.2. Integer Models Relaxations and Bounds — formulate a small integer
+  optimization problem, reason about its linear relaxation and distinguish an
+  incumbent from a certified bound.
+- 2.3. Exact Approximate and Heuristic Solver Review — compare bounded exact
+  search, a guaranteed approximation and a heuristic. Report feasibility,
+  objective, bound or gap, and status under a time budget.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link pruning mechanics to 05, pseudopolynomial
+  examples to 07 and specialized matching and flow models to 09.
+
+#### 13. Randomization Sampling and Streaming Summaries
+
+Deliver a resource-bounded answer with a contract about randomness or error.
+Builds on expected-cost reasoning in 01 and hash tables and heaps in 02.
+
+**1. Randomness and sampling**
+
+- 1.1. Random Choices Expected Work and Failure Probability — compare exact
+  output with random runtime and probabilistic output. Use replayable seeds and
+  discuss independence and tails beyond the mean.
+- 1.2. Fisher Yates and Reservoir Sampling — derive a uniform shuffle and a
+  one-pass sample of unknown stream length. Diagnose a biased alternative.
+
+**2. One pass with bounded state**
+
+- 2.1. Streaming Contracts and Exact Baselines — define passes, retained state,
+  event multiplicity and merge rules. Benchmark exact counts and top k as baselines
+  before choosing what to approximate.
+- 2.2. Bloom Filters and Approximate Membership — observe false positives
+  against an exact set. State capacity, hash and update assumptions.
+- 2.3. Count Min and Heavy Hitter Candidates — compare frequency estimates to
+  exact counts. Pair the point-query sketch with explicit candidate discovery.
+- 2.4. HyperLogLog and Distinct Counts — explain register updates, compatible
+  merges and observed error against an exact set on seeded inputs.
+- 2.5. Quantile Sketches and Rank Error — distinguish rank error from value
+  error using a skewed stream. Evaluate a bounded summary against exact ranks.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link exact hash identity to 02, verified string
+  matching to 10 and stream timing and bounded execution to 14.
+
+#### 14. Production Algorithms under Resource Limits
+
+Adapt an algorithm to data size, latency and failure constraints, then verify the
+decision with a reproducible workload. Builds on 02–04 and 13.
+
+**1. Data movement and time constraints**
+
+- 1.1. External Sorting and K Way Merge — spill sorted runs, merge with a
+  bounded fan-in and account for read/write passes, tie stability and temp space.
+- 1.2. Locality Block Access and Search Indexes — compare contiguous scans,
+  random access and a block-oriented B-tree model. Account for the crossover
+  between index creation, updates and query savings.
+- 1.3. Online Decisions and Cache Policies — contrast LRU and an offline
+  optimum on a trace, state an input model and explain why later knowledge matters.
+- 1.4. Parallel Work Span and Merge Costs — design a partitioned reduction,
+  model the critical path and compare merge, copying and scheduling overhead.
+
+**2. Evaluate and ship**
+
+- 2.1. Reproducible Benchmarks and Crossover Points — compare equivalent
+  outputs across input sizes and distributions. Record time, peak memory,
+  operating conditions and uncertainty.
+- 2.2. Bounded Processing Cancellation and Ordering — choose the algorithm's
+  treatment of late, duplicate and out-of-order data. Exercise explicit limits
+  and document the contract for cancellation or incomplete output.
+- 2.3. Safe Substitution and Regression Evidence — replace an implementation
+  behind a fixed contract using replay, differential tests and observed resource
+  counters. Preserve a small fallback with documented capacity limits.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — link merge mechanics to 03, sketch error to 13 and
+  Node diagnostic tooling to JavaScript. Keep workload algorithm decisions here.
+
+#### 15. Design Lab and Mentor Review
+
+Bring the earlier tools together on a problem with several valid designs.
+Builds on 01–14, with a staged local service-work planner as the integrated
+assessment.
+
+**1. Design and build**
+
+- 1.1. Planner Contract and Exhaustive Reference — model jobs, prerequisites,
+  durations and skill eligibility. Build a tiny exact oracle for a single
+  scheduling window and tests for cycles, infeasibility and equal priorities.
+- 1.2. Planner Algorithms and Changing Requirements — produce a deterministic
+  dependency plan and critical path. For a fixed snapshot of ready jobs, model
+  worker assignment with matching, and explain what changes when costs or
+  cross-window constraints are added. Separate local assignment optimality
+  from any claim about overall schedule optimality.
+- 1.3. Planner Verification and Workload Evidence — compare small cases against
+  the reference, independently verify each result, stress dense eligibility,
+  measure cost, and document a bounded result policy for a larger workload.
+
+**2. Teach and review**
+
+- 2.1. Algorithm Design Review and Interview Reasoning — defend the design using
+  assumptions, invariants, counterexamples and a measured trade-off. Review a
+  flawed alternative and supply a teaching prompt and expected reasoning.
+- 2.2. Mentor Assessment and Transfer — apply the selection method to an
+  unfamiliar text, stream or spatial workload. Write a feedback rubric that
+  distinguishes broken correctness, unsupported cost and local polish.
+
+**3. Overlaps to avoid**
+
+- 3.1. Overlaps to avoid — map each planner decision to its canonical algorithm
+  leaf. Link Git workflow and JavaScript tooling without requiring app frameworks.
+
+### Canonical lessons and editorial calibration
+
+- Algorithm Design owns the progression from contracts and proof to algorithm
+  design, implementation and evaluation. Use the existing introduction to terms
+  as onboarding. [IT Vocabulary on algorithms and invariants](<../ITVocabulary/09 Programming Design and Architecture Language/sections/1. Reasoning about programs/1.1. Algorithms data structures complexity and invariants.md>)
+- Use the fundamentals index's progression from mental model to practice. Follow
+  the engine lesson's use of observable distinctions, the holes lesson's paired
+  examples and the promise lesson's step-by-step failure tracing. Validate all
+  runtime claims independently and write the causal explanation in connected
+  prose. [JavaScript index](<../JavaScript/README.md>), [Fundamentals index](<../JavaScript/01 Fundamentals and Mental Model/README.md>), [Engines and hosts](<../JavaScript/01 Fundamentals and Mental Model/sections/1. What JavaScript is/1.2. Engines runtimes and hosts V8 SpiderMonkey JavaScriptCore Node Deno Bun.md>), [Holes and undefined](<../JavaScript/08 Arrays/sections/2. Holes sparsity and length/2.1. Holes vs undefined sparse arrays and empty slots.md>), [Promise chains and errors](<../JavaScript/13 Async Event Loop and Promises/sections/3. Promises core/3.2. Chaining then catch finally and error propagation.md>)
+- Domains 02–04 own algorithmic operation mixes, data-structure invariants and
+  proof of ordering. Refer to JavaScript for native collection semantics.
+  [Map operations](<../JavaScript/09 Collections Map Set and Weak References/sections/1. Map deep dive/1.2. Map operations lookup mutation and Object vs Map trade offs.md>), [Array sorting and comparators](<../JavaScript/08 Arrays/sections/5. Transforming ordering and typed preview/5.2. Reducing and sorting reduce reduceRight sort stability and compareFn.md>)
+- Domain 08 may model ancestry as a graph. Git owns selection of revisions
+  and interpretation of its own commands.
+  [Revision expressions and merge bases](<../Git/07 History Investigation and Regression Diagnosis/sections/1. Selecting history/1.1. Revision expressions ancestry and merge bases.md>)
+- Domains 10–11 use string units and number representations to make algorithm
+  contracts precise. Link the language mechanics.
+  [String units and graphemes](<../JavaScript/11 Strings and Regular Expressions/sections/1. String model/1.2. Indexing length and iteration code units vs code points vs graphemes.md>), [Safe integers and BigInt](<../JavaScript/12 Numbers Dates Math and Temporal/sections/1. Number model/1.2. Safe integers BigInt boundary epsilon and precision.md>)
+- Domains 01 and 14 own test oracles and workload comparisons. Link the API and
+  instrument mechanics while separately validating any empirical claim.
+  [Node test runner](<../JavaScript/20 Testing and Tooling Essentials/sections/2. Node test runner and assertions/2.1. node test runner describe it test hooks filtering and test flags.md>), [Microbenchmark traps](<../JavaScript/19 Performance and JIT Mindset/sections/3. Measuring performance correctly/3.2. Microbenchmark traps warmup dead code and variance.md>)
+
+### Proposal source map
+
+The entries below record evidence used to choose coverage and sequence. Refine
+them by section during authorship, execute the examples, and pin relevant platform
+versions or source revisions when teaching an implementation-specific claim.
+
+| Scope | Consulted evidence and contribution | Applicability and checks |
+| --- | --- | --- |
+| Baseline | [Node release](https://nodejs.org/en/blog/release/v26.14.0), [release index](https://nodejs.org/dist/index.json), [Node test API](https://nodejs.org/api/test.html) and [ECMA-262 17th edition](https://262.ecma-international.org/17.0/index.html#sec-sortindexedproperties) | Node 26.14.0 LTS was released 2026-11-30. Published ECMA-262 defines stable sorting with a consistent comparator. A local smoke test checked stable `toSorted`, the unchanged original array, grapheme segmentation and `node:test` on the pinned build. |
+| Track breadth | [roadmap.sh coverage map](https://roadmap.sh/pdfs/roadmaps/datastructures-and-algorithms.pdf), [MIT 6.006](https://www.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/), [Erickson's Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) and [MIT 6.854](https://courses.csail.mit.edu/6.854/21/course_materials.html) | The roadmap surfaces common data structures and exercise patterns. MIT and Erickson supply progression and proof coverage, including cases the roadmap treats briefly. The course dates and examples do not establish JavaScript runtime behavior. |
+| 01–02 contracts, verification and structures | [MIT 6.006 introductory units](https://www.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/), [Cornell test-oracle lecture](https://www.cs.cornell.edu/courses/cs5150/2026sp/lecture/lec17-slides-fuzzing%202.pdf#page=17) and [fast-check teaching note](https://fast-check.dev/docs/introduction/why-property-based/) | Inform the interface-vs-implementation distinction, separate cost cases and independent checks. fast-check's accessible documentation was a preview, used for the idea of seeded replay. The lab baseline uses Node's built-in assertions. |
+| 03 search and sorting | [Bloch's JDK binary search postmortem](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/?m=1&v=0), [duplicate-search discussion](https://stackoverflow.com/questions/35147784/first-and-last-occurrence-for-binary-search-in-c) and [V8's sorting article](https://v8.dev/blog/array-sort) | The 2006 postmortem motivates boundary arithmetic. The C discussion exposes ambiguous first/last-match contracts. Derive and check the JS boundary invariant independently. V8's 2018 article supplies historical engineering context and ECMA-262 supplies the portable contract. |
+| 04 ranges | [Fenwick lesson](https://cp-algorithms.com/data_structures/fenwick.html) and [MIT 6.854 range-search materials](https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2005/pages/lecture-notes/) | The specialist lesson gives concrete index conventions and update/query distinctions. Translate index and bit operations with explicit JavaScript bounds, then compare against direct scans. |
+| 05–07 design paradigms | [Erickson's chapter index](https://jeffe.cs.illinois.edu/teaching/algorithms/), [MIT 6.006 recursive and DP notes](https://www.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/) and [knapsack teaching note](https://cp-algorithms.com/dynamic_programming/knapsack.html) | The text and course motivate the separate proof and state models. The knapsack note exposes why loop direction matters after compression. Verify with a one-item counterexample and an exhaustive oracle. |
+| 08 paths and dependencies | [MIT 6.006 graph notes](https://www.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/), [original A* paper](https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf) and [authors' correction](https://cse.sc.edu/~mgv/csce580sp15/astarHNR1972.pdf), plus [Git commit-graph design](https://git-scm.com/docs/commit-graph.html) | Use the correction to distinguish admissibility from when a closed state can stay closed. Git supplies a real reachability pruning example with explicit generation-number assumptions. |
+| 09 graph optimization | [Erickson's graph and flow chapters](https://jeffe.cs.illinois.edu/teaching/algorithms/), [MIT flow notes](https://courses.csail.mit.edu/6.854/16/Notes/n8-flow_computation.html), [bridge teaching note](https://cp-algorithms.com/graph/bridge-searching.html) and [OR-Tools assignment model](https://developers.google.com/optimization/flow/assignment_min_cost_flow) | Compare cut and flow certificates, test the parallel-edge case, and model weighted assignment with explicit capacities. The OR-Tools example contributes modeling ideas and supplies no required dependency or portable performance guarantee. |
+| 10 text | Unicode 17 [normalization](https://www.unicode.org/reports/tr15/tr15-57.html) and [segmentation](https://www.unicode.org/reports/tr29/tr29-47.html), [prefix-function lesson](https://cp-algorithms.com/string/prefix-function.html) and [suffix-array lesson](https://cp-algorithms.com/string/suffix-array.html) | The pinned Node binary reported ICU 78.3 and Unicode 17.0. Use the Unicode sources for text contracts and the specialist lessons for algorithm progression. Check offsets, overlap, and preprocessing cost in the actual examples. |
+| 11 arithmetic and geometry | [Repeated squaring lesson](https://cp-algorithms.com/algebra/binary-exp.html), [convex hull lesson](https://cp-algorithms.com/geometry/convex-hull.html) and [Shewchuk's robust predicates](https://www.cs.cmu.edu/~quake/robust.html) | Count multiplications separately from their bit cost. The hull example motivates collinearity policy. The original geometry work explains sign error near degeneracy and motivates exact integer test fixtures. |
+| 12 hardness and approximation | [MIT 6.046J reductions and approximation notes](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/) and [MIT 6.854 optimization material](https://courses.csail.mit.edu/6.854/21/course_materials.html) | Distinguish reductions, approximation ratios and bounds from relaxations. Check worked certificates with small exhaustive baselines. |
+| 13 bounded summaries | [Vitter's reservoir sampling paper](https://ittc.ku.edu/~jsv/Papers/Vit85.Reservoir.pdf), [Bloom's membership paper](https://courses.cs.washington.edu/courses/csep521/21wi/readings/bloom_cacm.pdf), [original Count-Min paper](https://www.cs.ox.ac.uk/people/graham.cormode/pubs/papers/cm-full.pdf), [Google HyperLogLog case study](https://research.google/pubs/hyperloglog-in-practice-algorithmic-engineering-of-a-state-of-the-art-cardinality-estimation-algorithm/) and [Karnin–Lang–Liberty quantiles](https://arxiv.org/abs/1603.05346) | These sources have different update models and error definitions. Preserve those distinctions and compare empirical error with each stated guarantee. Reproduce sample and small summary behavior with seeded fixtures. |
+| 14–15 production and integration | [MIT 6.854 external-memory and parallel materials](https://courses.csail.mit.edu/6.854/21/course_materials.html), [PostgreSQL sort implementation](https://doxygen.postgresql.org/tuplesort_8c_source.html), [SQLite query planning](https://www2.sqlite.org/queryplanner.html) and [OR-Tools assignment model](https://developers.google.com/optimization/flow/assignment_min_cost_flow) | PostgreSQL's development snapshot illustrates bounded runs and buffered merging, and identifies the k-way merge change as PostgreSQL 15. SQLite illustrates workload-sensitive indexing. The planner design uses a matching model on fixed snapshots and evaluates whole-plan behavior separately. |
+
+The browser could not retrieve versioned Node test API or Princeton string
+chapter URLs. The Node API page identified itself as 26.14.0, and the pinned
+binary confirmed the relevant execution. Accessible Unicode and specialist
+materials supplied text-algorithm coverage. The interactive roadmap's text
+view omitted topic details, so the linked PDF supplied the actual coverage map.
+
+**Evidence still to collect during authorship.** Preprocessing break-even points,
+latency, memory ceilings and empirical error distributions depend on fixtures
+and hardware. No thresholds are prescribed. Verify signed array windows, bit
+width, parallel edges, text offsets after normalization, graph unreachable
+states and deterministic ties with specific fixtures. The capstone must state
+which objective is optimized at each step and keep its small exact reference
+within a finite tractable input range.
