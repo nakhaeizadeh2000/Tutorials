@@ -586,3 +586,16 @@ width, parallel edges, text offsets after normalization, graph unreachable
 states and deterministic ties with specific fixtures. The capstone must state
 which objective is optimized at each step and keep its small exact reference
 within a finite tractable input range.
+
+## [2026-12-02 13:32] Session 2 — Record the revised track outline
+
+- Status: IN PROGRESS
+- Context read: Complete Session 1, root index, tutorial skill and shared workflow, plus the revised domain list and design notes in chat.
+- Plan: Phase: PROPOSAL. Record revision 2 as amendments to revision 1 and publish the requested domain outline in the track index.
+- Approval: The user requested the domains and notes in the track section before lesson 1. This authorizes the outline and its navigation. Lesson authorship awaits curriculum approval.
+- Done: Confirmed revision 1 is committed and the track contains only its log.
+- Decisions: The user's index request brings forward the index unit in the original proposal.
+- Files touched: README/AlgorithmDesign/LOG.md.
+- Links fixed / added: None yet.
+- Verification: Git status and staging were clean before the log opening.
+- Next steps: Add the outline and notes, verify the navigation and close this proposal checkpoint.
