@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: 01/1.1–01/1.3 and 01/2.1, with individual evidence below.
+- Done: 01/1.1–01/1.3 and 01/2.1–01/2.2, with individual evidence below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, README in 01 Problem Modeling Correctness and Cost, and lessons 01/1.1–01/1.3 and 01/2.1 in that domain.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, README in 01 Problem Modeling Correctness and Cost, and lessons 01/1.1–01/1.3 and 01/2.1–01/2.2 in that domain.
 - Links fixed / added: Root marks the track in progress. The track links 01, 01 links its first lesson, and the lesson links vocabulary and JavaScript array representation.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 01/2.2 Worst Case Expected and Amortized Work, then follow the full approved revision 2 order.
+- Next steps: Continue at 01/2.3 Boundary Property and Differential Tests, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -650,3 +650,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [MIT 6.006, Recitation 1](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/c6d8f06c6f11e3342633dec85498f551_MIT6_006S20_r01.pdf#page=3) (2020) defines asymptotic bounds and the word-cost model. [UC Irvine's analysis notes](https://ics.uci.edu/~kazuhak/notes/ics-46/topic-analysis/en-US/) model counting chosen operations before simplifying a formula. Readers can use the existing vocabulary lesson for terms. The JavaScript Microbenchmark traps leaf helped calibrate the separation of algorithm counts from runtime measurements. This unit proves concrete bounds and distinguishes input dimensions, retained output and stack use.
 - Files and links: Added 01/2.1 and the analysis section in the domain index. Linked the proof of prefix accumulation, the exact pair-count derivation and the JavaScript measurement lesson.
 - Verification: Extracted and ran the published example on Node 26.14.0 Windows x64. Eighteen assertions passed, covering integer halving around a power of two, exact row order, bounds for each streamed row and count. Checked the stdout, inequalities, output cost and working-storage argument, required numbered sections and local links. Ran `git diff --check`; there was no timing or memory benchmark.
+
+#### 01/2.2 Worst Case Expected and Amortized Work
+
+- Research and overlap: [MIT 6.046J Lecture 5](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/13e2c7d165259712327af0af312a068e_MIT6_046JS15_lec05.pdf#page=1) (2015) anchors the aggregate method. The [average versus amortized discussion](https://stackoverflow.com/questions/62963013/average-case-analysis-vs-amortized-analysis) surfaced confusion about what is averaged. Distinguish input probabilities from a bound over any legal history using new scan and batch fixtures. The JavaScript core mutating methods leaf provides a model for traces and retains ownership of native array API behavior. The simulated model claims only counted record writes, not V8 timings.
+- Files and links: Added 01/2.2 and its three promises. Linked prior bounds and JavaScript array mutation.
+- Verification: Ran the extracted program on Node 26.14.0 Windows x64. Five assertions passed, covering uniform-placement expectation, the full mixed-operation trace, exactly-once deliveries and total writes. Compared all four output lines, inspected the per-call and sequence guarantees, checked required headings and local links, and ran `git diff --check`. The sink is a local simulation.

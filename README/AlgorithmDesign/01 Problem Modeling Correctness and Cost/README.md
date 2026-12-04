@@ -33,4 +33,10 @@ with JavaScript functions, loops, and arrays.
 2. **Count repeated halving.** Derive a logarithmic round count and explain how the input parameter affects its meaning.
 3. **Account for retained data.** Analyze two independent input dimensions and distinguish working storage, returned output, and stack frames.
 
+### [2.2. Worst Case Expected and Amortized Work](<sections/2. Analysis and verification/2.2. Worst Case Expected and Amortized Work.md>)
+
+1. **Name what varies.** Distinguish the maximum work over allowed inputs from the expected work under a probability model.
+2. **Bound a sequence.** Count staged and flushed records over mixed operations and explain why an individual operation can still be expensive.
+3. **Choose the guarantee for the workload.** Use the batch example to reason about per-call latency and throughput separately.
+
 [Back to Algorithm Design](<../README.md>)
