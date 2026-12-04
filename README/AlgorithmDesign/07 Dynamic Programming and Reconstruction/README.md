@@ -14,4 +14,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Derive the recurrence and its proof.** Compare all valid final moves and evaluate the dependencies in index order.
 3. **Count states and transitions.** Compare repeated calls with evaluating each distinct landing once.
 
+### [1.2. Memoization Tabulation and State Compression](<sections/1. State and evaluation order/1.2. Memoization Tabulation and State Compression.md>)
+
+1. **Represent each state correctly.** Keep zero, computed unreachability and lack of an evaluated value distinct.
+2. **Choose what to compute and retain.** Compare request-driven memoization, a full table and the rolling predecessors.
+3. **Test a state overwrite.** Identify the old dependency lost by updating the loop variables too early.
+
 [Back to Algorithm Design](<../README.md>)
