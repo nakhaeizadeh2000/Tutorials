@@ -612,3 +612,16 @@ Read the ordered unit list in revision 1 with the following amendments. The [tra
 - **15/2.2** asks learners to transfer those design skills to an unfamiliar workload and explain the evidence behind their algorithm choice.
 
 Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 domains. The first teaching unit is 01/1.1. The published track outline fulfills the advance index request.
+
+## [2026-12-04 19:48] Session 3 — Implement the approved Algorithm Design curriculum
+
+- Status: IN PROGRESS
+- Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
+- Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
+- Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
+- Done: Verified recovery; no teaching units recorded yet.
+- Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
+- Files touched: README/AlgorithmDesign/LOG.md.
+- Links fixed / added: None at opening.
+- Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
+- Next steps: Research, write and verify 01/1.1, then continue in approved order.
