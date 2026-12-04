@@ -40,4 +40,10 @@ introduces boundary search on ordered keys.
 2. **Defer full-segment updates.** Reflect an update in the stored sum and postpone changes to the children until needed.
 3. **Compose pending updates in order.** Distinguish setting then adding from adding then setting and verify a partial query through pending state.
 
+### [2.4. Selecting a Range Query Index](<sections/2. Static and updated ranges/2.4. Selecting a Range Query Index.md>)
+
+1. **Start from the workload.** Compare scanning and precomputed summaries by query width, aggregation rule, update type, and freshness.
+2. **Build a static minimum index.** Use two overlapping power-of-two intervals and explain why the same trick does not give a range sum.
+3. **Price construction and updates.** Compare operation counts, validate snapshot behavior, and choose a live alternative when necessary.
+
 [Back to Algorithm Design](<../README.md>)
