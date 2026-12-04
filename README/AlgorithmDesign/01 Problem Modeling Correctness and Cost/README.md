@@ -39,4 +39,10 @@ with JavaScript functions, loops, and arrays.
 2. **Bound a sequence.** Count staged and flushed records over mixed operations and explain why an individual operation can still be expensive.
 3. **Choose the guarantee for the workload.** Use the batch example to reason about per-call latency and throughput separately.
 
+### [2.3. Boundary Property and Differential Tests](<sections/2. Analysis and verification/2.3. Boundary Property and Differential Tests.md>)
+
+1. **Pick cases from the contract.** Turn empty, equality, last-position, and signed-input boundaries into expected results.
+2. **Compare implementations and check a property.** Exercise every input in a tiny range and replay larger generated cases from a seed.
+3. **Preserve a small reproducible failure.** Reduce a counterexample without losing the mismatch and keep it as a regression fixture.
+
 [Back to Algorithm Design](<../README.md>)
