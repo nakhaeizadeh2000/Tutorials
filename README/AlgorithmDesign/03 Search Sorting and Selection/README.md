@@ -19,4 +19,10 @@ provides the sequence and heap models used here.
 2. **Check a cap and recover a plan.** Justify the grouping rule, find the smallest feasible cap, and return a concrete allocation.
 3. **Account for the work and assumptions.** Count searches separately from feasibility checks and diagnose a predicate whose answers can switch back.
 
+### [1.3. Comparison Order Stability and Ties](<sections/1. Search and order contracts/1.3. Comparison Order Stability and Ties.md>)
+
+1. **Check the ordering rule.** Use representative pairs and triples to catch inconsistent comparator signs.
+2. **State what ties must preserve.** Distinguish input-order stability from an ordering that uses a secondary key.
+3. **Move expensive work out of comparisons.** Cache sort keys once and count the extraction work for equivalent outputs.
+
 [Back to Algorithm Design](<../README.md>)
