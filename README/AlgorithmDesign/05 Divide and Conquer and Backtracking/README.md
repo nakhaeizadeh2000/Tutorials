@@ -38,4 +38,10 @@ to justify what each call does and to count which calls actually run.
 2. **Derive and challenge an upper bound.** Relax capacity and exhibit a plausible packing estimate that discards the optimum.
 3. **Account for search and bounds together.** Explain why a constant-time check can still leave exponentially many visits.
 
+### [2.3. Search Cost and Output Size](<sections/2. Exact search/2.3. Search Cost and Output Size.md>)
+
+1. **Translate suspended recursive calls into frames.** Resume each parent's candidate loop in the same order.
+2. **Expose the search budget and status.** Count visits and checks separately and test a limit reached exactly at completion.
+3. **Include the size of the result.** Price each witness, retained output and the separately bounded candidate loop.
+
 [Back to Algorithm Design](<../README.md>)
