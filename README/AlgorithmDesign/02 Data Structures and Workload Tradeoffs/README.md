@@ -24,4 +24,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Preserve lookup after deletion.** Find, update, and reinsert keys without breaking a probe sequence.
 3. **Use native collections with a defined equality policy.** Decide whether the workload requires membership or associated values and state the actual language guarantee.
 
+### [1.4. Potential Functions and Amortized Cost](<sections/1. Sequences and associative lookup/1.4. Potential Functions and Amortized Cost.md>)
+
+1. **Define credit using state.** Derive a potential from a growing array's size and capacity.
+2. **Check both transitions.** Calculate the amortized cost of ordinary writes and growth, then recover the sequence bound.
+3. **Review the assumptions.** Diagnose an insufficient potential and explain why changing the operation mix needs a new proof.
+
 [Back to Algorithm Design](<../README.md>)
