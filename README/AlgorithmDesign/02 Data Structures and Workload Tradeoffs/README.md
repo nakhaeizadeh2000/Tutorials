@@ -56,4 +56,11 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Select by rank.** Use the left subtree size to choose a branch and adjust the requested rank.
 3. **Check both metadata and results.** Compare an AVL tree with a sorted reference and diagnose a stale size that leaves keys in order.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Identify the unit of a query.** Distinguish membership, ordered rank, a positional aggregate, and a connectivity question using small examples.
+2. **Follow the right cost model.** Determine whether a change touches one key, an interval summary, or a component relation.
+
 [Back to Algorithm Design](<../README.md>)
