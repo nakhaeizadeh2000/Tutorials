@@ -33,4 +33,10 @@ provides the sequence and heap models used here.
 2. **Combine sorted runs.** Use stable merging and account for its reusable auxiliary array.
 3. **Shrink a heap into an ordered suffix.** Compare all three algorithms on equivalent outputs and diagnose a tie reversal.
 
+### [2.2. Partitioning Quicksort and Quickselect](<sections/2. Sorting and order statistics/2.2. Partitioning Quicksort and Quickselect.md>)
+
+1. **Partition into three regions.** Keep less-than, equal, and greater-than items separate while the unclassified range shrinks.
+2. **Follow only the work the result needs.** Sort both outer regions or select one rank, including ranks covered by repeated keys.
+3. **Analyze pivot choices.** Count an extreme split and state the distribution assumptions behind expected costs.
+
 [Back to Algorithm Design](<../README.md>)
