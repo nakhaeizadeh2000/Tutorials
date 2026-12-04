@@ -19,4 +19,10 @@ with JavaScript functions, loops, and arrays.
 2. **Count the work.** Derive the number of pair checks and see how a match changes the count.
 3. **Use a reference to check another implementation.** Detect a valid pair that breaks a deterministic tie policy and identify where the reference is trustworthy.
 
+### [1.3. Invariants Termination and Induction](<sections/1. From request to executable contract/1.3. Invariants Termination and Induction.md>)
+
+1. **Describe the processed prefix.** Derive an invariant for finding the first time a running total reaches a target.
+2. **Prove the exit and the progress.** Show why returning an index or reporting absence satisfies the contract, and verify an off-by-one failure.
+3. **Prove a recursive result by induction.** Connect the empty case and a smaller prefix to the result on a longer prefix.
+
 [Back to Algorithm Design](<../README.md>)
