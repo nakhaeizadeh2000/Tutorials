@@ -13,4 +13,10 @@ with JavaScript functions, loops, and arrays.
 2. **Turn policy into code.** Use a scan and targeted tests to distinguish two ways of resolving equal scores.
 3. **Transform an optimization question.** Check a candidate daily workload limit and explain how a feasible split witnesses feasibility.
 
+### [1.2. Brute Force Baselines and Oracles](<sections/1. From request to executable contract/1.2. Brute Force Baselines and Oracles.md>)
+
+1. **Enumerate the candidates.** Derive a baseline from a pair-selection contract and explain which index pairs it visits.
+2. **Count the work.** Derive the number of pair checks and see how a match changes the count.
+3. **Use a reference to check another implementation.** Detect a valid pair that breaks a deterministic tie policy and identify where the reference is trustworthy.
+
 [Back to Algorithm Design](<../README.md>)
