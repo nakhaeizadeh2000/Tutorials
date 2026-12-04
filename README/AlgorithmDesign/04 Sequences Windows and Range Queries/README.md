@@ -20,4 +20,12 @@ introduces boundary search on ordered keys.
 2. **Maintain live candidates.** Use window expiry and dominance to keep a deque of possible maxima.
 3. **Control equality and expiry.** Return the earliest tied maximum and exercise a window whose previous maximum leaves.
 
+## 2. Static and updated ranges
+
+### [2.1. Prefix Sums Difference Arrays and Signed Subarrays](<sections/2. Static and updated ranges/2.1. Prefix Sums Difference Arrays and Signed Subarrays.md>)
+
+1. **Subtract two prefix totals.** Derive a half-open range sum from a shared prefix table.
+2. **Record an update at its boundaries.** Apply many range additions and materialize the result in one scan afterward.
+3. **Count signed subarrays.** Use prefix frequencies to count all nonempty ranges hitting a target, including repeated prefix totals.
+
 [Back to Algorithm Design](<../README.md>)
