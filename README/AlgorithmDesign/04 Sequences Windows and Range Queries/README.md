@@ -1,0 +1,17 @@
+# Sequences, Windows, and Range Queries
+
+Reuse information as a range moves and choose a way to summarize ranges
+when queries or updates recur. Begin with [correctness and operation counts](<../01 Problem Modeling Correctness and Cost/README.md>).
+The [data structure domain](<../02 Data Structures and Workload Tradeoffs/README.md>)
+covers deques and maintained summaries. [Search, Sorting, and Selection](<../03 Search Sorting and Selection/README.md>)
+introduces boundary search on ordered keys.
+
+## 1. Moving boundaries
+
+### [1.1. Two Pointers and Sliding Windows](<sections/1. Moving boundaries/1.1. Two Pointers and Sliding Windows.md>)
+
+1. **Discard a partner safely.** Derive pointer movement for a sum over two positions in sorted input.
+2. **Update a fixed window by its boundary.** Track a running sum across adjacent ranges, including signed input.
+3. **Prove when a variable window may shrink.** Find the longest affordable range, then trace a signed-input counterexample.
+
+[Back to Algorithm Design](<../README.md>)
