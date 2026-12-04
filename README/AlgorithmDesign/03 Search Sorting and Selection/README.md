@@ -13,4 +13,10 @@ provides the sequence and heap models used here.
 2. **Derive the half-open search.** Prove which side each probe can rule out and why the range shrinks.
 3. **Use and test the result.** Find duplicates and insertion positions, then handle missing targets and array endpoints.
 
+### [1.2. Binary Search on a Monotone Predicate](<sections/1. Search and order contracts/1.2. Binary Search on a Monotone Predicate.md>)
+
+1. **Find a searchable decision.** Transform the minimum workload cap into a feasibility predicate and prove that relaxing the cap preserves its answer.
+2. **Check a cap and recover a plan.** Justify the grouping rule, find the smallest feasible cap, and return a concrete allocation.
+3. **Account for the work and assumptions.** Count searches separately from feasibility checks and diagnose a predicate whose answers can switch back.
+
 [Back to Algorithm Design](<../README.md>)
