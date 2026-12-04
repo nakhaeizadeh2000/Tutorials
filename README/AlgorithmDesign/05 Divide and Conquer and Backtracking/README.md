@@ -18,4 +18,10 @@ to justify what each call does and to count which calls actually run.
 2. **Count crossing pairs in groups.** Use sorted halves to count a suffix at once and justify the strict inequality.
 3. **Check duplicates and boundaries.** Compare against a direct oracle and price the cost of returning the pairs themselves.
 
+### [1.3. Meet in the Middle](<sections/1. Decomposition/1.3. Meet in the Middle.md>)
+
+1. **Turn subset search into a join.** Split positions, enumerate half choices, and find a complement.
+2. **Preserve a witness.** Decode original positions and decide when counts or extra constraints require more state.
+3. **Count enumerations and retained entries.** Compare against full search and state the assumptions behind the time model.
+
 [Back to Algorithm Design](<../README.md>)
