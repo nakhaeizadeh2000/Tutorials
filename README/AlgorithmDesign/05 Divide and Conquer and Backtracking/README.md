@@ -44,4 +44,11 @@ to justify what each call does and to count which calls actually run.
 2. **Expose the search budget and status.** Count visits and checks separately and test a limit reached exactly at completion.
 3. **Include the size of the result.** Price each witness, retained output and the separately bounded candidate loop.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route proof, stack mechanics, and pruning.** Find the existing explanation for each question.
+2. **Distinguish repeated state from distinct output.** Identify when two prefixes share completions and construct a counterexample to an incomplete state key.
+
 [Back to Algorithm Design](<../README.md>)

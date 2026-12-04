@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 decomposition and exact search complete (six lessons). Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 complete (seven lessons). Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–05 indexes, all lessons in domains 01–04, and 05/1.1–1.3 and 05/2.1–2.3.
-- Links fixed / added: Root marks the track in progress. The track links completed domains 01–04 and in-progress domain 05. Each domain index links the lessons published there. See per-unit links below.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–05 indexes, all lessons in domains 01–04, and all seven domain 05 lessons.
+- Links fixed / added: Root marks the track in progress. The track links completed domains 01–05. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 05/3.1 Overlaps to avoid, then follow the full approved revision 2 order.
+- Next steps: Continue at 06/1.1 Interval Scheduling and the Exchange Argument, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -854,3 +854,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [Princeton's nonrecursive DFS exercises](https://algs4.cs.princeton.edu/41graph/) distinguish explicit iterator frames from putting all siblings on a stack. [The official OR-Tools CP-SAT status documentation](https://developers.google.com/optimization/cp/cp_solver/) illustrates incomplete versus proven infeasible outcomes. [Strozecki's enumeration notes](https://yann-strozecki.github.io/Manuscript.pdf#page=19) inform the distinct work and output counts. The JavaScript recursion lesson calibrates the discussion of suspended loops. Reuse 05/2.1 for eligibility and 01/2.1 for work and storage definitions.
 - Files and links: Added 05/2.3 and its promises, linking recursion, costs and pruning.
 - Verification: Ran the extracted script on Node 26.14.0 Windows x64, with matching stdout and five assertions, including zero and exact check limits. A separate recursive event reference checked statuses, witnesses, visits and checks in 4,096 workload-and-budget combinations, plus the mentor's exact eleven-check case. Inspected numbered sections and changed links, and ran `git diff --check`.
+
+#### 05/3.1 Overlaps to avoid
+
+- Research and overlap: [MIT 6.006 dynamic programming recitation](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/6022dc36557c5e5df2ad0a77e9463855_MIT6_006S20_r15.pdf#page=1) establishes the distinction between divide-and-conquer and repeated subproblems. [OR-Tools employee scheduling](https://developers.google.com/optimization/scheduling/employee_scheduling) illustrates why a more constrained assignment may need a distinct model. JavaScript Functions boundaries supplies the editorial example for routing runtime mechanics. Use the existing induction, recursion and pruning leaves, and the published outline for future solver and dynamic programming chapters.
+- Files and links: Added 05/3.1, the domain's last index entry, and the completed domain label in the track index.
+- Verification: Independently checked three assignment quantities on Node 26.14.0 Windows x64, including a history-dependent eligibility variation. Confirmed all seven approved leaves are indexed, required numbered sections appear in order, and all 48 local links across ten pages resolve. Ran `git diff --check`.

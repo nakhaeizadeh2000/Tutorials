@@ -12,7 +12,7 @@ The approved curriculum is in progress. Follow a linked domain to read its publi
 | 02 | [Data Structures and Workload Trade-offs](<02 Data Structures and Workload Tradeoffs/README.md>) — complete | Choose structures for a mix of operations. Use a potential function to prove an amortized cost and augment a balanced tree with subtree counts to find the k-th item. |
 | 03 | [Search, Sorting, and Selection](<03 Search Sorting and Selection/README.md>) — complete | Derive binary search from a monotone condition and decide when to sort, select one rank, or retain the top k items. |
 | 04 | [Sequences, Windows, and Range Queries](<04 Sequences Windows and Range Queries/README.md>) — complete | Derive two-pointer and sliding-window rules. Choose an index based on which ranges are queried and how often the data changes. |
-| 05 | [Divide and Conquer, Backtracking, and Pruning](<05 Divide and Conquer and Backtracking/README.md>) — in progress | Split problems, analyze recurrences, enumerate choices, and prove when a branch can be discarded. |
+| 05 | [Divide and Conquer, Backtracking, and Pruning](<05 Divide and Conquer and Backtracking/README.md>) | Split problems, analyze recurrences, enumerate choices, and prove when a branch can be discarded. |
 | 06 | Greedy Algorithms and Proofs | Prove when a local choice preserves an optimum. Construct a counterexample when a change to the objective breaks the rule. |
 | 07 | Dynamic Programming and Solution Reconstruction | Identify what each decision needs to know, derive a recurrence, and recover the actual sequence of choices. |
 | 08 | Graph Modeling, Traversal, and Shortest Paths | Model dependencies and routes, detect cycles, and choose a path algorithm using the graph’s direction and edge weights. |
