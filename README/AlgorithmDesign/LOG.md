@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 includes 03/1.1–03/1.3 and 03/2.1–03/2.4. Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–03 indexes, all lessons in domains 01 and 02, and 03/1.1–03/1.3 and 03/2.1–03/2.4.
-- Links fixed / added: Root marks the track in progress. The track links completed domains 01 and 02 and in-progress domain 03. Each domain index links the lessons published there. See per-unit links below.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–03 indexes, all lessons in domains 01 and 02, and all eight domain 03 lessons.
+- Links fixed / added: Root marks the track in progress. The track links completed domains 01–03. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 03/3.1 Overlaps to avoid, then follow the full approved revision 2 order.
+- Next steps: Continue at 04/1.1 Two Pointers and Sliding Windows, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -770,3 +770,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [The C++ working draft's nth_element contract](https://eel.is/c++draft/alg.nth.element) distinguishes rank selection from fully ordering the sides. [CPython's heapq implementation notes](https://github.com/python/cpython/blob/main/Lib/heapq.py), consulted 2026-12-04, describe the single-pass bounded heap and data-dependent comparison costs. [Word Aligned's top-tags case study](https://wordaligned.org/articles/top-ten-tags) illustrates a workload with small k and a fixed ordered result. Its historical timings do not establish JavaScript performance. The JavaScript Reducing and sorting benchmark leaf supplies calibration for equal-output comparison. Reuse 02/2.2 and 03/2.2 declarations instead of redefining their algorithms.
 - Files and links: Added 03/2.4 and its promises, linking reusable examples and selection and tie reasoning.
 - Verification: Extracted the three exact prior selection declarations and the heap class, added the specified exports, and ran the three-file example on Node 26.14.0 Windows x64. All seven assertions passed, covering rank, dense cutoff ties, reversed source, zero and oversized k, and one-pass visits. Matched stdout, inspected the heap invariant and workload costs, verified required headings and local links, and ran `git diff --check`.
+
+#### 03/3.1 Overlaps to avoid
+
+- Research and overlap: [PostgreSQL's tuplesort source notes](https://doxygen.postgresql.org/tuplesort_8c_source.html), development snapshot consulted 2026-12-04, show real distinctions between local sorting, run generation, merge heads, buffering, and passes. The JavaScript Arrays boundaries leaf calibrates routing to an existing owner. The guide links native API mechanics, heap maintenance, and boundary and tie proofs, with references to the outline for forthcoming recurrence and external sorting domains.
+- Files and links: Added 03/3.1, its domain index entry, and the completed domain label in the track index.
+- Verification: Traced the four-item merge by hand and checked that discarding both unread tails loses records. Confirmed all eight approved leaves are indexed, required numbered sections appear in order, and all 51 local links across eleven pages resolve. Ran `git diff --check`.

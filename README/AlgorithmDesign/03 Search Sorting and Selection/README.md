@@ -51,4 +51,11 @@ provides the sequence and heap models used here.
 2. **Maintain a bounded candidate heap.** Keep the worst retained item at the root and resolve ties across the cutoff.
 3. **Choose for real workloads.** Explain when to reuse a sorted snapshot and when one pass with limited retained state is preferable.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Identify the level of the question.** Route API behavior, heap mechanics, and order proofs to the existing owner lessons.
+2. **Recognize a new constraint.** Explain why a recursive decomposition or a dataset larger than memory changes which evidence and tools matter.
+
 [Back to Algorithm Design](<../README.md>)
