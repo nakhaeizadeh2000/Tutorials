@@ -9,7 +9,7 @@ The approved curriculum is in progress. Follow a linked domain to read its publi
 | # | Domain | What you’ll learn |
 |---|---|---|
 | 01 | [Problem Modeling, Correctness, and Cost](<01 Problem Modeling Correctness and Cost/README.md>) — complete | Specify valid inputs, outputs, and ties. Transform a problem into a simpler one, build a reference solution, and justify correctness and cost. |
-| 02 | Data Structures and Workload Trade-offs | Choose structures for a mix of operations. Use a potential function to prove an amortized cost and augment a balanced tree with subtree counts to find the k-th item. |
+| 02 | [Data Structures and Workload Trade-offs](<02 Data Structures and Workload Tradeoffs/README.md>) — in progress | Choose structures for a mix of operations. Use a potential function to prove an amortized cost and augment a balanced tree with subtree counts to find the k-th item. |
 | 03 | Search, Sorting, and Selection | Derive binary search from a monotone condition and decide when to sort, select one rank, or retain the top k items. |
 | 04 | Sequences, Windows, and Range Queries | Derive two-pointer and sliding-window rules. Choose an index based on which ranges are queried and how often the data changes. |
 | 05 | Divide and Conquer, Backtracking, and Pruning | Split problems, analyze recurrences, enumerate choices, and prove when a branch can be discarded. |
