@@ -32,4 +32,10 @@ to justify what each call does and to count which calls actually run.
 2. **Prove the search covers every assignment.** Trace one dead end and follow any valid solution through the available branches.
 3. **Restore and snapshot.** Undo all local changes before a sibling starts and preserve completed witnesses.
 
+### [2.2. Sound Pruning and Branch and Bound](<sections/2. Exact search/2.2. Sound Pruning and Branch and Bound.md>)
+
+1. **Justify each skipped branch.** Distinguish an infeasible prefix from one that cannot improve the incumbent.
+2. **Derive and challenge an upper bound.** Relax capacity and exhibit a plausible packing estimate that discards the optimum.
+3. **Account for search and bounds together.** Explain why a constant-time check can still leave exponentially many visits.
+
 [Back to Algorithm Design](<../README.md>)
