@@ -38,4 +38,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Connect height to work.** Explain why sorted insertion can make a chain and why the AVL condition rules that chain out.
 3. **Trace a rotation.** Preserve the middle subtree and verify order and height before and after the change.
 
+### [2.2. Binary Heaps and Priority Queues](<sections/2. Ordered structures/2.2. Binary Heaps and Priority Queues.md>)
+
+1. **Keep the best item at the root.** Use a complete tree and a comparator to derive the heap invariant.
+2. **Restore order along one path.** Implement insert and remove operations and preserve a specified tie order.
+3. **Build from a batch.** Repair subtrees from the bottom up and derive the linear bound from the number of nodes at each possible height.
+
 [Back to Algorithm Design](<../README.md>)
