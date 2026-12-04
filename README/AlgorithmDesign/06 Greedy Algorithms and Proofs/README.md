@@ -14,4 +14,10 @@ and the ordering rules from
 2. **Make the exchange.** Replace the first booking of an optimum with the earliest finisher and prove the rest still fits.
 3. **Implement and test the selection.** Recover booked identifiers, keep deterministic ties, and inspect empty and touching cases.
 
+### [1.2. Staying Ahead and Optimal Merge Patterns](<sections/1. Why a choice is safe/1.2. Staying Ahead and Optimal Merge Patterns.md>)
+
+1. **Compare aligned prefixes.** Prove that the greedy slot index stays at or ahead of every feasible assignment at each job.
+2. **Exchange and contract a merge pair.** Derive weighted depth and show why the two smallest files can be merged first.
+3. **Run and price both designs.** Implement the ordered scan and reuse the heap for a complete merge plan.
+
 [Back to Algorithm Design](<../README.md>)
