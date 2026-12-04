@@ -615,16 +615,16 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 
 ## [2026-12-04 19:48] Session 3 — Implement the approved Algorithm Design curriculum
 
-- Status: IN PROGRESS
+- Status: PARTIAL
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 complete (seven lessons). Domain 06 complete (four lessons). Domain 07 state and evaluation order complete (three lessons). Individual evidence follows below.
-- Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–07 indexes, all lessons in domains 01–06, and 07/1.1–1.3.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 complete (seven lessons). Domain 06 complete (four lessons). Domain 07 state and evaluation order complete (three lessons), and 07/2.1 complete. Total verified lessons: 47 of 110. Individual evidence follows below.
+- Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries. The user asked on 2026-12-05 to commit the current lesson if finished and stop before starting the next one.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–07 indexes, all lessons in domains 01–06, and 07/1.1–1.3 and 07/2.1.
 - Links fixed / added: Root marks the track in progress. The track links completed domains 01–06 and in-progress domain 07. Each domain index links the lessons published there. See per-unit links below.
-- Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 07/2.1 Knapsack and Pseudopolynomial Cost, then follow the full approved revision 2 order.
+- Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions. Verified each published lesson and its navigation as recorded below.
+- Next steps: Work paused at the user's request after 07/2.1. On a new request to resume, begin with 07/2.2 Sequence Alignment and Edit Distance. The remaining 63 lessons are within the previously approved revision 2 curriculum.
 
 ### Execution evidence
 
@@ -902,3 +902,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [The official Kleinberg–Tardos companion slides](https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pearson/06DynamicProgramming.pdf#page=14) derive optimal prefix values and reconstruction. [The job scheduling problem](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) confirms a neighboring touching-endpoint contract. The JavaScript Reducing and sorting benchmark leaf calibrates stable tie behavior. Reuse 03/1.1 for upper-bound search and 06/1.3 for revision 2 fixtures and independent subset scores.
 - Files and links: Added 07/1.3 and its promises, linking the upper bound, greedy proof and counterexamples, and state-retention guidance.
 - Verification: Ran the three extracted modules on Node 26.14.0 Windows x64, with matching stdout and five assertions. Checked 700 generated cases against exhaustive scores and independently validated ID uniqueness, chronological compatibility and value; checked the changed tie fixture. Replacing the upper bound with a strict predecessor failed on touching bookings. Inspected numbered sections and changed links, and ran `git diff --check`.
+
+#### 07/2.1 Knapsack and Pseudopolynomial Cost
+
+- Research and overlap: [MIT 6.006's knapsack recitation](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/7232b0ff982f501556118a8552654762_MIT6_006S20_r19.pdf#page=1) establishes the capacity-indexed recurrence and encoding distinction. [The specialist knapsack guide](https://cp-algorithms.com/dynamic_programming/knapsack.html) gives the loop invariants. [AtCoder Knapsack 1](https://atcoder.jp/contests/dp/tasks/dp_d) and [its Codeforces loop-order discussion](https://codeforces.com/topic/117008/en1) surface the different stage orders. JavaScript Holes versus undefined calibrates the paired case with one changed condition. Reuse 05/2.2 for search and 07/1.2 for the general overwrite rule.
+- Files and links: Added 07/2.1 and the problem families and limits section. Linked the existing branch-and-bound, state compression and subset enumeration explanations.
+- Verification: Extracted the published code and ran it on Node 26.14.0 Windows x64, with six assertions and matching stdout. Checked 1,000 scores against a separate enumeration of feasible item counts and checked three exact-weight reachability cases. Changing the 0/1 loop to ascend failed as expected. Inspected numbered sections, validated local links and ran `git diff --check`.

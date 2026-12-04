@@ -26,4 +26,12 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Compare two exhaustive cases per prefix.** Derive take and skip values and explain why each can reuse an earlier optimum.
 3. **Recover a deterministic schedule.** Walk the decisions backward, keep ties consistent, and compare the value with an independent oracle.
 
+## 2. Problem families and limits
+
+### [2.1. Knapsack and Pseudopolynomial Cost](<sections/2. Problem families and limits/2.1. Knapsack and Pseudopolynomial Cost.md>)
+
+1. **Derive the two supply contracts.** Explain why each take decision reads either the previous row or the current row.
+2. **Preserve the row dependency under compression.** Trace downward and upward loops through a one-item counterexample.
+3. **Account for the encoded input.** Relate capacity-table size to the numeric capacity and to its binary length.
+
 [Back to Algorithm Design](<../README.md>)
