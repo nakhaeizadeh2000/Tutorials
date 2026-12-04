@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 started at 03/1.1. Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, the domain 01 and 02 indexes, all eight domain 01 lessons, and all nine domain 02 lessons.
-- Links fixed / added: Root marks the track in progress. The track links completed domains 01 and 02. Each domain index links the lessons published there. See per-unit links below.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–03 indexes, all lessons in domains 01 and 02, and 03/1.1.
+- Links fixed / added: Root marks the track in progress. The track links completed domains 01 and 02 and in-progress domain 03. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 03/1.1 Binary Search and Boundary Positions, then follow the full approved revision 2 order.
+- Next steps: Continue at 03/1.2 Binary Search on a Monotone Predicate, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -728,3 +728,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [The Fenwick tree teaching guide](https://cp-algorithms.com/data_structures/fenwick.html), consulted 2026-12-04, illustrates why positional updates change maintained aggregates. [Princeton COS 226 dynamic connectivity](https://www.cs.princeton.edu/courses/archive/fall19/cos226/lectures/15UnionFind.pdf#page=9) (2019) models components and edge insertion. Its companion HTML was inaccessible and the course slides supplied the fallback. Use the JavaScript Collections boundaries leaf as editorial calibration for precise routing. The range and connectivity domains are planned; the guide points to the track outline and existing collection and vocabulary owner lessons.
 - Files and links: Added 02/3.1, the domain's last index entry, and the completed domain label in the track index.
 - Verification: Checked the two worked interval totals independently on Node 26.14.0 Windows x64. Traced the connectivity examples by the named edges. Confirmed all nine approved leaves are indexed, required numbered sections appear in order, and all 49 local links across twelve pages resolve. Ran `git diff --check`.
+
+#### 03/1.1 Binary Search and Boundary Positions
+
+- Research and overlap: [Python bisect](https://docs.python.org/3/library/bisect.html), consulted 2026-12-04, defines left and right insertion partitions. [Bloch's engineering postmortem](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) (2006) establishes the midpoint representation failure in Java. [The binary search specialist guide](https://cp-algorithms.com/num_methods/binary_search.html) offers related boundary reasoning. JavaScript's Searching and testing leaf calibrates comparison of missing, equal and end-position behavior and retains ownership of language library scans. This unit owns the half-open boundary proof on indexed sorted data.
+- Files and links: Started domain 03, added 03/1.1, and linked the domain in the track index. Linked earlier invariants and JavaScript search APIs.
+- Verification: Ran the extracted program on Node 26.14.0 Windows x64 and matched stdout. Checked 18 published assertions and 1,260 exhaustive sorted-array and target cases against linear counts. Treating equal values as strictly smaller failed the expected lower-bound assertion. Inspected endpoints and shrinking range reasoning, checked required headings and local links, and ran `git diff --check`.
