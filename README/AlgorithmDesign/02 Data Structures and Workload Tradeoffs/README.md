@@ -44,4 +44,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Restore order along one path.** Implement insert and remove operations and preserve a specified tie order.
 3. **Build from a batch.** Repair subtrees from the bottom up and derive the linear bound from the number of nodes at each possible height.
 
+### [2.3. Choosing a Structure from an Operation Mix](<sections/2. Ordered structures/2.3. Choosing a Structure from an Operation Mix.md>)
+
+1. **Name the reads and writes.** Separate arrival-order history, membership, and ordered successor queries.
+2. **Compare equivalent behavior.** Count baseline scans and index operations and show when a snapshot stops reflecting current data.
+3. **Defend a workload decision.** Account for retained copies, update frequency, and the evidence needed to justify maintaining an index.
+
 [Back to Algorithm Design](<../README.md>)
