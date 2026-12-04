@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 includes 04/1.1–04/1.2 and 04/2.1–04/2.4. Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–04 indexes, all lessons in domains 01–03, and 04/1.1–04/1.2 and 04/2.1–04/2.4.
-- Links fixed / added: Root marks the track in progress. The track links completed domains 01–03 and in-progress domain 04. Each domain index links the lessons published there. See per-unit links below.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–04 indexes, all lessons in domains 01–03, and all seven domain 04 lessons.
+- Links fixed / added: Root marks the track in progress. The track links completed domains 01–04. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 04/3.1 Overlaps to avoid, then follow the full approved revision 2 order.
+- Next steps: Continue at 05/1.1 Recursion Trees and Recurrences, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -812,3 +812,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [The sparse table teaching guide](https://cp-algorithms.com/data_structures/sparse-table.html), consulted 2026-12-04, supports the overlapping-block proof and idempotence requirement. [Fischer and Heun's static RMQ paper](https://ae.iti.kit.edu/download/rmq.pdf) (2011) establishes that more space-efficient indexes exist under a static contract. This lesson returns minimum values, while that paper formally asks for minimum positions. JavaScript's Performance hidden costs leaf calibrates whole-workload cost comparisons. Link existing prefix, Fenwick, segment tree and deque explanations instead of repeating their algorithms.
 - Files and links: Added 04/2.4 and its promises, linking prior range structures, the general operation-mix lesson and fixed-width extrema.
 - Verification: Ran the extracted script on Node 26.14.0 Windows x64, with seven assertions and matching stdout. Checked every interval of 101 seeded snapshots against direct scans and independently verified the overlapping-block sum counterexample. Recorded build and query comparison counts, inspected stale-snapshot behavior and required sections, checked changed local links, and ran `git diff --check`.
+
+#### 04/3.1 Overlaps to avoid
+
+- Research and overlap: [Apache Beam's programming guide](https://beam.apache.org/documentation/programming-guide/#watermarks-and-late-data), consulted 2026-12-04, distinguishes event time from processing and defines late-data behavior. [The Dataflow Model practitioners' paper](https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/) (2015) explains why out-of-order data creates correctness, latency, and cost choices. The JavaScript Iterables boundaries leaf calibrates routing from position semantics to input delivery. Keep implementation of stream timing in the planned production domain.
+- Files and links: Added 04/3.1, the domain's last index entry, and the completed domain label in the track index. Links point to the existing deque, search, interval and iteration owners.
+- Verification: Independently checked three arrival versus event-time totals on Node 26.14.0 Windows x64. Confirmed all seven approved leaves are indexed, required numbered sections appear in order, and all 50 local links across ten pages resolve. Ran `git diff --check`.

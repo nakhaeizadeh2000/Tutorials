@@ -46,4 +46,11 @@ introduces boundary search on ordered keys.
 2. **Build a static minimum index.** Use two overlapping power-of-two intervals and explain why the same trick does not give a range sum.
 3. **Price construction and updates.** Compare operation counts, validate snapshot behavior, and choose a live alternative when necessary.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Identify the moving boundary.** Route deque mechanics and ordered cutoffs to the existing owner lessons.
+2. **Distinguish position from event time.** Explain how a late observation can change a time window after an earlier result was emitted.
+
 [Back to Algorithm Design](<../README.md>)
