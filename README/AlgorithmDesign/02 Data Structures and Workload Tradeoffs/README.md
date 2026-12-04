@@ -18,4 +18,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Maintain a circular layout.** Use head, tail, and size to implement both ends and preserve logical order during growth.
 3. **Test transitions.** Exercise a full wrapped buffer, a resize, a complete drain, and reuse.
 
+### [1.3. Hash Tables Maps and Sets](<sections/1. Sequences and associative lookup/1.3. Hash Tables Maps and Sets.md>)
+
+1. **Trace probing.** Follow a collision through occupied slots, a deletion marker and a never-used slot.
+2. **Preserve lookup after deletion.** Find, update, and reinsert keys without breaking a probe sequence.
+3. **Use native collections with a defined equality policy.** Decide whether the workload requires membership or associated values and state the actual language guarantee.
+
 [Back to Algorithm Design](<../README.md>)

@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 includes 02/1.1–02/1.2. Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 includes 02/1.1–02/1.3. Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, the domain 01 and 02 indexes, all eight domain 01 lessons, and 02/1.1–02/1.2.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, the domain 01 and 02 indexes, all eight domain 01 lessons, and 02/1.1–02/1.3.
 - Links fixed / added: Root marks the track in progress. The track links completed domain 01 and in-progress domain 02. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 02/1.3 Hash Tables Maps and Sets, then follow the full approved revision 2 order.
+- Next steps: Continue at 02/1.4 Potential Functions and Amortized Cost, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -686,3 +686,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [Morin's ArrayQueue](https://opendatastructures.org/ods-java/2_3_ArrayQueue_Array_Based_.html) and [ArrayDeque](https://opendatastructures.org/ods-java/2_4_ArrayDeque_Fast_Deque_O.html) establish the circular index model. The [Rust 1.100.1 VecDeque docs](https://doc.rust-lang.org/std/collections/struct.VecDeque.html), consulted 2026-12-04, show a growable ring interface and motivate explicit front/back operations. Use a teaching variant with both indices explicit and prove its full/empty distinction locally. The JavaScript core mutating methods lesson informs the transition-based example and retains the native array API.
 - Files and links: Added 02/1.2 and its three promises, linking the preceding growth proof and array mutation coverage.
 - Verification: Extracted and ran the example on Node 26.14.0 Windows x64. The twelve assertions passed and stdout matched. Confirmed wrapped-full state, growth preserving logical order, front and back removal, empty, and reuse as a stack. Replacing the growth copy with physical-order copying failed the drain assertion as expected. Inspected index invariants and required sections, validated local links, and ran `git diff --check`.
+
+#### 02/1.3 Hash Tables Maps and Sets
+
+- Research and overlap: [ECMAScript 2026](https://262.ecma-international.org/17.0/index.html#sec-map-objects) [and its Set clause](https://262.ecma-international.org/17.0/index.html#sec-set-objects) provide equality and average sublinear access requirements. [Morin's linear-probing chapter](https://opendatastructures.org/ods-java/5_2_LinearHashTable_Linear_.html) provides the never-used versus deleted invariant. [Abseil's Swiss Tables notes](https://abseil.io/about/design/swisstables), consulted 2026-12-04, give production context for deleted versus empty markers and qualify the cost model. JavaScript's Map operations leaf informs concrete API comparison; the normative guarantee here follows ECMAScript.
+- Files and links: Added 02/1.3 and its promises. Linked circular index movement and the JavaScript Map API owner.
+- Verification: Extracted and executed the example on Node 26.14.0 Windows x64. All 17 assertions passed, covering collisions, deletion, update behind a tombstone, reuse, a full probe cycle, native key distinctions and stored undefined. Replacing the tombstone assignment with undefined failed the expected through-deletion assertion. Checked exact stdout, probe reasoning, required sections and changed local links, and ran `git diff --check`.
