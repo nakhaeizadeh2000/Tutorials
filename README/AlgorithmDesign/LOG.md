@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 includes 04/1.1–04/1.2 and 04/2.1. Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 includes 04/1.1–04/1.2 and 04/2.1–04/2.2. Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–04 indexes, all lessons in domains 01–03, and 04/1.1–04/1.2 and 04/2.1.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–04 indexes, all lessons in domains 01–03, and 04/1.1–04/1.2 and 04/2.1–04/2.2.
 - Links fixed / added: Root marks the track in progress. The track links completed domains 01–03 and in-progress domain 04. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 04/2.2 Fenwick Trees and Coordinate Compression, then follow the full approved revision 2 order.
+- Next steps: Continue at 04/2.3 Segment Trees and Lazy Range Updates, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -794,3 +794,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [USACO Guide Prefix Sums](https://usaco.guide/silver/prefix-sums) explains static interval queries. [AtCoder's Range Addition editorial](https://atcoder.jp/contests/awc0044/editorial/18004?lang=en) gives the boundary-marker pattern. [CSES Subarray Sums II](https://cses.fi/problemset/task/1661/) supplies the signed exact-count contract. These sources were consulted 2026-12-04. The JavaScript Holes versus undefined benchmark leaf informs distinguishing adjacent boundary cases by observed results. Reuse 04/1.1 for signed-window failure and 02/1.3 for native map behavior.
 - Files and links: Added 04/2.1 and the static and updated ranges section, linking moving windows and hash-based lookup.
 - Verification: Ran the extracted program on Node 26.14.0 Windows x64. All nine assertions passed and stdout matched. A separate set of 2,548 exact-target cases, direct prefix comparisons, and 200 generated update batches matched independent baselines. Moving the frequency update before its query failed on the all-zero fixture as intended. Verified required sections, local links, and `git diff --check`.
+
+#### 04/2.2 Fenwick Trees and Coordinate Compression
+
+- Research and overlap: [Fenwick's original 1994 paper](https://www.plouffe.fr/OEIS/archive_in_pdf/spe884.pdf) establishes the binary block decomposition. The [Fenwick teaching guide](https://cp-algorithms.com/data_structures/fenwick.html) contrasts index conventions and [USACO Guide Coordinate Compression](https://usaco.guide/silver/sorting-custom#coordinate-compression) clarifies separating ranks from original positions. [ECMAScript 2026](https://262.ecma-international.org/17.0/index.html#sec-numberbitwiseop) defines signed bitwise conversion. The JavaScript Safe integers leaf informs explicit representation bounds. Reuse 04/2.1 for prefix subtraction and 03/1.1 for absent thresholds.
+- Files and links: Added 04/2.2 and its promises, linking prefix arrays and boundary search.
+- Verification: Ran the extracted script on Node 26.14.0 Windows x64, with ten published assertions and matching stdout. Independently checked every prefix endpoint after each of 1,000 seeded point updates. Observed the negative bitwise result at 2^31 and verified the constructor rejects that size before allocation. Checked block reasoning, required sections and changed local links, and ran `git diff --check`.

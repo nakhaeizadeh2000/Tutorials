@@ -28,4 +28,10 @@ introduces boundary search on ordered keys.
 2. **Record an update at its boundaries.** Apply many range additions and materialize the result in one scan afterward.
 3. **Count signed subarrays.** Use prefix frequencies to count all nonempty ranges hitting a target, including repeated prefix totals.
 
+### [2.2. Fenwick Trees and Coordinate Compression](<sections/2. Static and updated ranges/2.2. Fenwick Trees and Coordinate Compression.md>)
+
+1. **Store partial prefix blocks.** Derive which blocks a prefix query reads and which blocks a point update changes.
+2. **Encode ranks compactly.** Replace known coordinates with sorted distinct ranks and maintain their frequencies.
+3. **State representation limits.** Keep zero-based positions, one-based tree indices, and signed bitwise arithmetic distinct.
+
 [Back to Algorithm Design](<../README.md>)
