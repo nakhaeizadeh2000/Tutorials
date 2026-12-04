@@ -24,4 +24,12 @@ to justify what each call does and to count which calls actually run.
 2. **Preserve a witness.** Decode original positions and decide when counts or extra constraints require more state.
 3. **Count enumerations and retained entries.** Compare against full search and state the assumptions behind the time model.
 
+## 2. Exact search
+
+### [2.1. Backtracking State Choices and Undo](<sections/2. Exact search/2.1. Backtracking State Choices and Undo.md>)
+
+1. **Specify a valid prefix.** Maintain assignments and used identifiers as two views of the same state.
+2. **Prove the search covers every assignment.** Trace one dead end and follow any valid solution through the available branches.
+3. **Restore and snapshot.** Undo all local changes before a sibling starts and preserve completed witnesses.
+
 [Back to Algorithm Design](<../README.md>)
