@@ -50,4 +50,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Compare equivalent behavior.** Count baseline scans and index operations and show when a snapshot stops reflecting current data.
 3. **Defend a workload decision.** Account for retained copies, update frequency, and the evidence needed to justify maintaining an index.
 
+### [2.4. Augmenting a Balanced Tree](<sections/2. Ordered structures/2.4. Augmenting a Balanced Tree.md>)
+
+1. **Store a subtree summary.** Define the size invariant and refresh it through insertions, deletions, and rotations.
+2. **Select by rank.** Use the left subtree size to choose a branch and adjust the requested rank.
+3. **Check both metadata and results.** Compare an AVL tree with a sorted reference and diagnose a stale size that leaves keys in order.
+
 [Back to Algorithm Design](<../README.md>)
