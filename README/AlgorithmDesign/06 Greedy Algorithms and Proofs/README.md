@@ -20,4 +20,10 @@ and the ordering rules from
 2. **Exchange and contract a merge pair.** Derive weighted depth and show why the two smallest files can be merged first.
 3. **Run and price both designs.** Implement the ordered scan and reuse the heap for a complete merge plan.
 
+### [1.3. Greedy Failure and Constrained Choices](<sections/1. Why a choice is safe/1.3. Greedy Failure and Constrained Choices.md>)
+
+1. **Find a distinguishing input.** Show where the largest coin and highest single booking value lose to a combination.
+2. **Change the objective while holding feasibility fixed.** Solve both versions of two interval fixtures.
+3. **Test a claimed guarantee independently.** Check exact coin counts and compatible subsets with exhaustive references.
+
 [Back to Algorithm Design](<../README.md>)
