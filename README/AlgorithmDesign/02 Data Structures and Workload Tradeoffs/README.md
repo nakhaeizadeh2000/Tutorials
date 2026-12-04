@@ -30,4 +30,12 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Check both transitions.** Calculate the amortized cost of ordinary writes and growth, then recover the sequence bound.
 3. **Review the assumptions.** Diagnose an insufficient potential and explain why changing the operation mix needs a new proof.
 
+## 2. Ordered structures
+
+### [2.1. Binary Trees Search Trees and Balance](<sections/2. Ordered structures/2.1. Binary Trees Search Trees and Balance.md>)
+
+1. **Derive paths and traversal order.** Use the search-tree ordering rule to find, insert, remove, and visit keys.
+2. **Connect height to work.** Explain why sorted insertion can make a chain and why the AVL condition rules that chain out.
+3. **Trace a rotation.** Preserve the middle subtree and verify order and height before and after the change.
+
 [Back to Algorithm Design](<../README.md>)
