@@ -27,7 +27,7 @@ Recommended mentor path order — follow top-to-bottom (junior → mid → senio
 | 2 | TypeScript — typed JavaScript | [Open the TypeScript track](<README/TypeScript/README.md>) |
 | 3 | IT Vocabulary — keywords, acronyms & professional jargon | [Open the IT Vocabulary track](<README/ITVocabulary/README.md>) — complete |
 | 4 | Git & GitHub — version control, workflows & collaboration | [Open the Git & GitHub track](<README/Git/README.md>) — complete |
-| 5 | Algorithm Design — thinking & best algorithm | [Proposed domains and learning notes](<README/AlgorithmDesign/README.md>) |
+| 5 | Algorithm Design — thinking & best algorithm | [Open the Algorithm Design track](<README/AlgorithmDesign/README.md>) — in progress |
 | 6 | Design Patterns — SOLID & patterns | Planned |
 | 7 | Node.js — runtime & backend base | Planned |
 | 8 | TS-Node — TypeScript execution in Node | Planned |

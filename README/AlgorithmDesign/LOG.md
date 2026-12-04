@@ -619,9 +619,16 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Verified recovery; no teaching units recorded yet.
+- Done: 01/1.1 Inputs Outputs Constraints and Ties.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md.
-- Links fixed / added: None at opening.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, README in 01 Problem Modeling Correctness and Cost, and its 01/1.1 lesson under sections/1. From request to executable contract.
+- Links fixed / added: Root marks the track in progress. The track links 01, 01 links its first lesson, and the lesson links vocabulary and JavaScript array representation.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Research, write and verify 01/1.1, then continue in approved order.
+- Next steps: Continue at 01/1.2 Brute Force Baselines and Oracles, then follow the full approved revision 2 order.
+
+### Execution evidence
+
+#### 01/1.1 Inputs Outputs Constraints and Ties
+
+- Research and overlap: [MIT 6.006 recitation](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/c6d8f06c6f11e3342633dec85498f551_MIT6_006S20_r01.pdf#page=1) (2020) distinguishes allowed answers from the procedure producing them. [SQLite's ORDER BY contract](https://www.sqlite.org/lang_select.html#orderby), consulted 2026-12-04, supplies an example of leaving tied rows unordered. [The Split Array Largest Sum exercise](https://leetcode.com/problems/split-array-largest-sum/) supplies a neighboring model with exactly k groups and a scalar output. This lesson uses at most two days and a new fixture for checking feasibility. Retain vocabulary and sparse-array details in their existing owner lessons. Follow the JavaScript holes lesson's paired cases by changing only tie order to isolate the policy.
+- Verification: Official Windows x64 Node 26.14.0 executable matched the release manifest SHA-256, using the [release record](https://nodejs.org/en/blog/release/v26.14.0). Extracted and ran the exact ranking example on that build, observed winner Zoe and five passing assertions, and confirmed the intentional `>=` mutation failed with actual Ada and expected Zoe. Ran three independent checks of the workload allocation fixtures. Inspected promise coverage and the ordered, substantive required sections. Validated all local links on the four affected published pages and ran `git diff --check`.
