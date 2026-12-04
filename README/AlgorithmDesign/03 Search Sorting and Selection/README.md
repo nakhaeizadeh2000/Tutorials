@@ -45,4 +45,10 @@ provides the sequence and heap models used here.
 2. **Place records by bounded keys.** Derive counting sort from frequencies and starting positions while preserving ties.
 3. **Compose stable digit passes.** Trace least-significant-digit sorting and account for key range, pass count, storage, and representation.
 
+### [2.4. Choosing Full Sort Selection or Top K](<sections/2. Sorting and order statistics/2.4. Choosing Full Sort Selection or Top K.md>)
+
+1. **Ask what order the caller needs.** Compare all ordered records, one rank, and an ordered top-k subset.
+2. **Maintain a bounded candidate heap.** Keep the worst retained item at the root and resolve ties across the cutoff.
+3. **Choose for real workloads.** Explain when to reuse a sorted snapshot and when one pass with limited retained state is preferable.
+
 [Back to Algorithm Design](<../README.md>)
