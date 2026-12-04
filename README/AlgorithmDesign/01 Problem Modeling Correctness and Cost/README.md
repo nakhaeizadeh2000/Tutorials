@@ -25,4 +25,12 @@ with JavaScript functions, loops, and arrays.
 2. **Prove the exit and the progress.** Show why returning an index or reporting absence satisfies the contract, and verify an off-by-one failure.
 3. **Prove a recursive result by induction.** Connect the empty case and a smaller prefix to the result on a longer prefix.
 
+## 2. Analysis and verification
+
+### [2.1. Time Space and Asymptotic Bounds](<sections/2. Analysis and verification/2.1. Time Space and Asymptotic Bounds.md>)
+
+1. **Derive a growth bound.** Connect exact counts to upper, lower, and tight bounds under a stated cost model.
+2. **Count repeated halving.** Derive a logarithmic round count and explain how the input parameter affects its meaning.
+3. **Account for retained data.** Analyze two independent input dimensions and distinguish working storage, returned output, and stack frames.
+
 [Back to Algorithm Design](<../README.md>)
