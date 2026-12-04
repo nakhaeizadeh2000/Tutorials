@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: 01/1.1–01/1.3 and 01/2.1–01/2.4, with individual evidence below.
+- Done: Domain 01 complete, with all eight lessons, with individual evidence below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, README in 01 Problem Modeling Correctness and Cost, and lessons 01/1.1–01/1.3 and 01/2.1–01/2.4 in that domain.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, README in 01 Problem Modeling Correctness and Cost, and lessons 01/1.1–01/1.3, 01/2.1–01/2.4 and 01/3.1 in that domain.
 - Links fixed / added: Root marks the track in progress. The track links 01, 01 links its first lesson, and the lesson links vocabulary and JavaScript array representation.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 01/3.1 Overlaps to avoid, then follow the full approved revision 2 order.
+- Next steps: Continue at 02/1.1 Arrays Dynamic Growth and Linked Lists, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -668,3 +668,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [MPI 5.0 MINLOC/MAXLOC](https://www.mpi-forum.org/docs/mpi-5.0/mpi50-report/node135.htm) specifies maximum-with-location and establishes the production analogue for preserving a tie key. [Dean and Ghemawat's original MapReduce description](https://www.usenix.org/legacy/event/osdi04/tech/full_papers/dean/dean_html/) (2004), §4.3, supplies evidence for the communication trade-off of local representatives. The JavaScript Reducing and sorting leaf provides calibration for adjacent ordering cases and retains ownership of language APIs. This unit applies the earlier ranking contract to unordered partition results and leaves parallel timing analysis for 14.
 - Files and links: Added 01/2.4 and its promises, linking prior contract and testing lessons and the JavaScript ordering API owner.
 - Verification: Ran the extracted script on Node 26.14.0 Windows x64. Five assertions passed, covering score-only order dependence, corrected choice after reordering, empty input, and primary, secondary and summary counts. Observed wrong D versus correct A and compared the reported counts with the analytical argument. Validated required sections, promises and local links, and ran `git diff --check`. The process is a local simulation; no parallel performance claim was tested.
+
+#### 01/3.1 Overlaps to avoid
+
+- Research and overlap: The [Node 26.14.0 module documentation](https://nodejs.org/api/esm.html#enabling) confirms the explicit `.mjs` marker. The release-specific assertion URL was inaccessible; the [Node assertion documentation](https://nodejs.org/api/assert.html#strict-assertion-mode) identified the same version and corroborates the meaning of strict comparisons. MIT 6.006 Recitation 1 supports the separate correctness and cost questions. Calibrated against the JavaScript Fundamentals boundaries and execution lessons. Use the existing vocabulary, array representation, runtime, assertion and timing owners directly.
+- Files and links: Added 01/3.1 as the final domain leaf and marked domain 01 complete in the track index. Its diagnosis routes use existing local lessons rather than forward links.
+- Verification: The leaf contains worked reasoning. Ran three independent Node 26.14.0 Windows x64 assertions for the cumulative trace, the different first matching change and the missing sparse slot. Confirmed all eight approved lesson files are indexed and contain substantive numbered required sections. Checked all 49 local links across the eight leaves and three ancestor indexes and ran `git diff --check`.

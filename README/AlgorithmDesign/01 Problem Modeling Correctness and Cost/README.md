@@ -51,4 +51,11 @@ with JavaScript functions, loops, and arrays.
 2. **Preserve enough information to combine results.** Use a global ordinal in both local selection and final selection, then justify discarding the other records.
 3. **Review counts against the workload.** Count scored comparisons, tie comparisons, and records sent to the final chooser.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Find the source of a disagreement.** Separate a contract question from a language representation or execution question.
+2. **Choose evidence that answers the question.** Route assertions, operation counts, and runtime measurements to the lessons that explain what each can show.
+
 [Back to Algorithm Design](<../README.md>)
