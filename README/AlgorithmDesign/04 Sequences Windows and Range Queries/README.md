@@ -14,4 +14,10 @@ introduces boundary search on ordered keys.
 2. **Update a fixed window by its boundary.** Track a running sum across adjacent ranges, including signed input.
 3. **Prove when a variable window may shrink.** Find the longest affordable range, then trace a signed-input counterexample.
 
+### [1.2. Monotonic Stacks and Deques](<sections/1. Moving boundaries/1.2. Monotonic Stacks and Deques.md>)
+
+1. **Resolve a waiting position.** Find the next strictly greater value using a stack of unanswered indices.
+2. **Maintain live candidates.** Use window expiry and dominance to keep a deque of possible maxima.
+3. **Control equality and expiry.** Return the earliest tied maximum and exercise a window whose previous maximum leaves.
+
 [Back to Algorithm Design](<../README.md>)
