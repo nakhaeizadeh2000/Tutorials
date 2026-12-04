@@ -26,4 +26,11 @@ and the ordering rules from
 2. **Change the objective while holding feasibility fixed.** Solve both versions of two interval fixtures.
 3. **Test a claimed guarantee independently.** Check exact coin counts and compatible subsets with exhaustive references.
 
+## 2. Overlaps to avoid
+
+### [2.1. Overlaps to avoid](<sections/2. Overlaps to avoid/2.1. Overlaps to avoid.md>)
+
+1. **Identify the objective before choosing a proof.** Route weighted intervals, spanning trees and approximation guarantees to their domains.
+2. **Compare two graph objectives on a single instance.** Show how the best route changes while the cheapest way to connect every site stays the same.
+
 [Back to Algorithm Design](<../README.md>)
