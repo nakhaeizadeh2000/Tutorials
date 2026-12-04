@@ -39,4 +39,10 @@ provides the sequence and heap models used here.
 2. **Follow only the work the result needs.** Sort both outer regions or select one rank, including ranks covered by repeated keys.
 3. **Analyze pivot choices.** Count an extreme split and state the distribution assumptions behind expected costs.
 
+### [2.3. Counting Radix Sorting and the Comparison Lower Bound](<sections/2. Sorting and order statistics/2.3. Counting Radix Sorting and the Comparison Lower Bound.md>)
+
+1. **State what the lower bound measures.** Use a decision tree to explain why comparison-only sorting needs enough outcomes to distinguish permutations.
+2. **Place records by bounded keys.** Derive counting sort from frequencies and starting positions while preserving ties.
+3. **Compose stable digit passes.** Trace least-significant-digit sorting and account for key range, pass count, storage, and representation.
+
 [Back to Algorithm Design](<../README.md>)
