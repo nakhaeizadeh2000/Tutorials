@@ -45,4 +45,10 @@ with JavaScript functions, loops, and arrays.
 2. **Compare implementations and check a property.** Exercise every input in a tiny range and replay larger generated cases from a seed.
 3. **Preserve a small reproducible failure.** Reduce a counterexample without losing the mismatch and keep it as a regression fixture.
 
+### [2.4. Contract and Cost Review](<sections/2. Analysis and verification/2.4. Contract and Cost Review.md>)
+
+1. **Find which rule an optimization lost.** Reproduce the incorrect winner when partitioned scores tie and results arrive in a different order.
+2. **Preserve enough information to combine results.** Use a global ordinal in both local selection and final selection, then justify discarding the other records.
+3. **Review counts against the workload.** Count scored comparisons, tie comparisons, and records sent to the final chooser.
+
 [Back to Algorithm Design](<../README.md>)
