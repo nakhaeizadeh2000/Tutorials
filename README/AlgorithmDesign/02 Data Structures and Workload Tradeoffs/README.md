@@ -12,4 +12,10 @@ examples in [Problem Modeling, Correctness, and Cost](<../01 Problem Modeling Co
 2. **Trace array growth.** Keep size distinct from capacity, preserve existing values through a resize, and count moved elements.
 3. **Choose from an operation mix.** Compare frequent indexing, append, and insertion after an existing cursor.
 
+### [1.2. Stacks Queues and Ring Buffer Deques](<sections/1. Sequences and associative lookup/1.2. Stacks Queues and Ring Buffer Deques.md>)
+
+1. **Choose which end to use.** Match stack, queue, and deque operations to the order the caller needs.
+2. **Maintain a circular layout.** Use head, tail, and size to implement both ends and preserve logical order during growth.
+3. **Test transitions.** Exercise a full wrapped buffer, a resize, a complete drain, and reuse.
+
 [Back to Algorithm Design](<../README.md>)
