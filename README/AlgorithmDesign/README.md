@@ -14,7 +14,7 @@ The approved curriculum is in progress. Follow a linked domain to read its publi
 | 04 | [Sequences, Windows, and Range Queries](<04 Sequences Windows and Range Queries/README.md>) — complete | Derive two-pointer and sliding-window rules. Choose an index based on which ranges are queried and how often the data changes. |
 | 05 | [Divide and Conquer, Backtracking, and Pruning](<05 Divide and Conquer and Backtracking/README.md>) | Split problems, analyze recurrences, enumerate choices, and prove when a branch can be discarded. |
 | 06 | [Greedy Algorithms and Proofs](<06 Greedy Algorithms and Proofs/README.md>) | Prove when a local choice preserves an optimum. Construct a counterexample when a change to the objective breaks the rule. |
-| 07 | Dynamic Programming and Solution Reconstruction | Identify what each decision needs to know, derive a recurrence, and recover the actual sequence of choices. |
+| 07 | [Dynamic Programming and Solution Reconstruction](<07 Dynamic Programming and Reconstruction/README.md>) — in progress | Identify what each decision needs to know, derive a recurrence, and recover the actual sequence of choices. |
 | 08 | Graph Modeling, Traversal, and Shortest Paths | Model dependencies and routes, detect cycles, and choose a path algorithm using the graph’s direction and edge weights. |
 | 09 | Connectivity, Spanning Trees, Matching, and Flow | Connect a network, assign work, or move resources within capacity limits. Verify the result against the chosen objective. |
 | 10 | String Search and Text Indexing | Define what counts as a match, report offsets in the original text, and decide when repeated queries justify building an index. |

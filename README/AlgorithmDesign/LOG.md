@@ -619,12 +619,12 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Context read: Complete shared tutorial policy, workflow and quality guide, the root and Algorithm Design indexes, and both prior Algorithm Design log sessions. Git and disk show the committed outline and log as the only files in the track. Editorial calibration uses the JavaScript Fundamentals index, Engines and hosts, Holes and undefined, and Promise chains and errors referenced above. Use the paired observations and explicit causal tracing in those lessons to make boundary cases teachable.
 - Plan: Phase: EXECUTION. Implement all 110 units in curriculum revision 2, using the ordered revision 1 list with every revision 2 amendment above. Begin at 01/1.1 and finish at 15/3.1. Publish each domain and leaf through its ancestor indexes as it lands, verify and commit each lesson individually, then verify the full scope and close this session.
 - Approval: Approved in chat on 2026-12-04. The user wrote, “Yes, I approve revision 2 for all 110 Algorithm Design lessons. Start with 01/1.1 and continue through the full curriculum.”
-- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 complete (seven lessons). Domain 06 complete (four lessons). Individual evidence follows below.
+- Done: Domain 01 complete (eight lessons). Domain 02 complete (nine lessons). Domain 03 complete (eight lessons). Domain 04 complete (seven lessons). Domain 05 complete (seven lessons). Domain 06 complete (four lessons). Domain 07 under way with 07/1.1 complete. Individual evidence follows below.
 - Decisions: Carry forward the approved Node.js 26.14.0 LTS baseline and the published outline. Preserve all closed entries.
-- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–06 indexes, all lessons in domains 01–05, and all four domain 06 lessons.
-- Links fixed / added: Root marks the track in progress. The track links completed domains 01–06. Each domain index links the lessons published there. See per-unit links below.
+- Files touched: README/AlgorithmDesign/LOG.md, root README.md, track README.md, domain 01–07 indexes, all lessons in domains 01–06, and 07/1.1.
+- Links fixed / added: Root marks the track in progress. The track links completed domains 01–06 and in-progress domain 07. Each domain index links the lessons published there. See per-unit links below.
 - Verification: Git HEAD, index, working tree and the on-disk track inventory agreed with the recovery record. Counted 107 original units plus three additions and verified the proposal log and published outline links.
-- Next steps: Continue at 07/1.1 Subproblems State and Recurrence, then follow the full approved revision 2 order.
+- Next steps: Continue at 07/1.2 Memoization Tabulation and State Compression, then follow the full approved revision 2 order.
 
 ### Execution evidence
 
@@ -884,3 +884,9 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [MIT 6.046J's minimum spanning tree and approximation notes](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/resources/lecture-notes/) distinguish graph-specific exchange and global approximation guarantees. [The official MIT minimum spanning tree lecture](https://www.youtube.com/watch?v=tKwnms5iRBU) supports routing the tree and cut topic to its domain. The JavaScript Functions boundaries leaf calibrates owner-specific navigation. Route weighted interval reconstruction, graph-specific proofs and approximation to their approved domains.
 - Files and links: Added 06/2.1, the domain's last index entry, and the completed domain label in the track index.
 - Verification: Independently checked four tree and route quantities for the original and modified triangles on Node 26.14.0 Windows x64. Confirmed all four approved leaves are indexed, required numbered sections appear in order, and all 38 local links across seven pages resolve. Ran `git diff --check`.
+
+#### 07/1.1 Subproblems State and Recurrence
+
+- Research and overlap: [MIT 6.006 Lecture 15](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/9eb3e9a51a7b5b60b0f67c2277f8b0ee_MIT6_006S20_lec15.pdf) supplies the state, relation and dependency-order method. [AtCoder's Frog 1 task](https://atcoder.jp/contests/dp/tasks/dp_a) and [Neo Wang's specialist walkthrough](https://nwatx.me/post/atcoderdp) illustrate two predecessor choices with a different toll rule. The JavaScript recursion lesson calibrates tracing the way subcalls connect. Reuse 05/1.1 for call-tree costs and 06/1.3 for greedy counterexamples.
+- Files and links: Started domain 07 with its index and 07/1.1. Linked the existing decomposition and greedy lessons.
+- Verification: Extracted the published script and ran it on Node 26.14.0 Windows x64, with five assertions and matching stdout. Enumerated all short routes on 500 generated toll arrays and compared every landing cost, then checked the limited-jump mentor case independently. Inspected state sufficiency, both directions of the recurrence proof, numbered sections and changed local links, and ran `git diff --check`.
