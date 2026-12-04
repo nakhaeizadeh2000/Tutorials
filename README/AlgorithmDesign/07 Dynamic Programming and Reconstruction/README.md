@@ -20,4 +20,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Choose what to compute and retain.** Compare request-driven memoization, a full table and the rolling predecessors.
 3. **Test a state overwrite.** Identify the old dependency lost by updating the loop variables too early.
 
+### [1.3. Weighted Interval Scheduling and Reconstruction](<sections/1. State and evaluation order/1.3. Weighted Interval Scheduling and Reconstruction.md>)
+
+1. **Find the compatible prefix.** Reuse upper-bound search and keep touching endpoints eligible.
+2. **Compare two exhaustive cases per prefix.** Derive take and skip values and explain why each can reuse an earlier optimum.
+3. **Recover a deterministic schedule.** Walk the decisions backward, keep ties consistent, and compare the value with an independent oracle.
+
 [Back to Algorithm Design](<../README.md>)
