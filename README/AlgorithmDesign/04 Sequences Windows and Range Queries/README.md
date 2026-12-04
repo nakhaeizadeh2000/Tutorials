@@ -34,4 +34,10 @@ introduces boundary search on ordered keys.
 2. **Encode ranks compactly.** Replace known coordinates with sorted distinct ranks and maintain their frequencies.
 3. **State representation limits.** Keep zero-based positions, one-based tree indices, and signed bitwise arithmetic distinct.
 
+### [2.3. Segment Trees and Lazy Range Updates](<sections/2. Static and updated ranges/2.3. Segment Trees and Lazy Range Updates.md>)
+
+1. **Combine interval summaries.** Build a range sum from disjoint covered segments and choose a neutral result.
+2. **Defer full-segment updates.** Reflect an update in the stored sum and postpone changes to the children until needed.
+3. **Compose pending updates in order.** Distinguish setting then adding from adding then setting and verify a partial query through pending state.
+
 [Back to Algorithm Design](<../README.md>)
