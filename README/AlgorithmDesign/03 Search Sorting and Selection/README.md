@@ -25,4 +25,12 @@ provides the sequence and heap models used here.
 2. **State what ties must preserve.** Distinguish input-order stability from an ordering that uses a secondary key.
 3. **Move expensive work out of comparisons.** Cache sort keys once and count the extraction work for equivalent outputs.
 
+## 2. Sorting and order statistics
+
+### [2.1. Insertion Merge and Heap Sorting](<sections/2. Sorting and order statistics/2.1. Insertion Merge and Heap Sorting.md>)
+
+1. **Grow a sorted prefix.** Trace insertion sorting and relate the shifts to input order.
+2. **Combine sorted runs.** Use stable merging and account for its reusable auxiliary array.
+3. **Shrink a heap into an ordered suffix.** Compare all three algorithms on equivalent outputs and diagnose a tie reversal.
+
 [Back to Algorithm Design](<../README.md>)
