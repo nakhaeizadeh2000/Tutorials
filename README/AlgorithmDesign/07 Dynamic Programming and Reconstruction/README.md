@@ -40,4 +40,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Trace a minimum-cost witness.** Walk backward with explicit move costs and a deterministic tie policy.
 3. **Run and replay the edit script.** Check distance, complete source consumption and the reconstructed target.
 
+### [2.3. Subset States and Bitmasks](<sections/2. Problem families and limits/2.3. Subset States and Bitmasks.md>)
+
+1. **Find the information the next worker needs.** Merge histories with the same set of used jobs.
+2. **Derive the cheapest prefix and its parent.** Evaluate masks in dependency order and recover one minimum-cost assignment.
+3. **Run a bounded assignment table.** Check impossible inputs and separate bit-width from storage limits.
+
 [Back to Algorithm Design](<../README.md>)
