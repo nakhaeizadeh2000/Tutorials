@@ -13,4 +13,10 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Attach by size and shorten lookups.** Preserve the partition while bounding tree growth and compressing paths.
 3. **Run a sequence of cable installations.** Check repeated unions, component size and why deletion needs more information.
 
+### [1.2. Strongly Connected Components and Condensation](<sections/1. Connectivity and spanning structures/1.2. Strongly Connected Components and Condensation.md>)
+
+1. **Collapse mutual reachability into groups.** Explain why contracting the groups produces a DAG.
+2. **Use finish order to isolate the next component.** Justify the direction and start order of both traversals.
+3. **Run both passes and build the condensed graph.** Check group labels, isolated vertices and duplicate suppression.
+
 [Back to Algorithm Design](<../README.md>)

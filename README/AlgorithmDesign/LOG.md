@@ -1043,3 +1043,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 09 index and 09/1.1, linked the domain from the track index and updated this log.
 - Links fixed / added: Linked existing graph traversal and amortized analysis explanations.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Eleven published assertions passed. Checked 5,000 mixed steps against independent graph traversal, including observed component sizes and counts, plus the mentor's deletion cases. Dropping size accumulation failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/1.2 Strongly Connected Components and Condensation
+
+- Done: Implemented 09/1.2, bringing the track to 63 of 110 lessons.
+- Research and overlap: [Erickson's DFS chapter](https://courses.grainger.illinois.edu/cs374/fa2022/a/lec/notes/06-dfs.pdf#page=15) and [Princeton directed graphs](https://algs4.cs.princeton.edu/42digraph/) show the symmetric orientation with the transpose first. [The specialist condensation guide](https://cp-algorithms.com/graph/strongly-connected-components.html) establishes the maximum-finish lemma for the original graph first. Consulted on 2026-12-08. JavaScript Circular dependencies supplies a concrete dependency-cycle context and retains language-specific semantics. Use 08/1.3 for finishing frames and 09/1.1 for the undirected connectivity boundary.
+- Files touched: Added 09/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked existing topological ordering and disjoint-set explanations.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Eight assertions passed. Checked 400 generated graphs by comparing every component relation with mutual reachability and verifying all condensed edges and topological order. Checked both mentor variants. Consuming finish order without reversing it failed as expected. Inspected promise coverage, required headings, local links and staged diff.
