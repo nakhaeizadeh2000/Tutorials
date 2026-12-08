@@ -13,4 +13,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Choose storage from the queries and updates.** Compare edge lists, adjacency lists and matrices.
 3. **Generate neighbors from a rule.** Enumerate legal moves on a grid without materializing its edges.
 
+### [1.2. Breadth First and Depth First Traversal](<sections/1. Modeling and traversal/1.2. Breadth First and Depth First Traversal.md>)
+
+1. **Expand the frontier in hop order.** Use a queue and mark vertices on discovery.
+2. **Follow one branch with an explicit stack.** Preserve neighbor order with a resumable frame.
+3. **Recover a shortest path and check the boundary cases.** Follow parents and distinguish the source from unreachable vertices.
+
 [Back to Algorithm Design](<../README.md>)

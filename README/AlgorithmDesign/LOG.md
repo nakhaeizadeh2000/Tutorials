@@ -971,3 +971,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 08 index and 08/1.1, linked the domain from the track index, and updated this log.
 - Links fixed / added: Linked existing structure-selection, JavaScript Map, Git ancestry and dynamic programming lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 200 generated directed edge lists and all open-cell neighbors on 200 generated grids against direct references. Reversing the direction of stored edges failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/1.2 Breadth First and Depth First Traversal
+
+- Done: Implemented 08/1.2, bringing the track to 54 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's graph notes](https://algs4.cs.princeton.edu/41graph/) establish BFS layer order, discover-on-enqueue and retained parents. [Amit Patel's pathfinding article](https://www.redblobgames.com/pathfinding/a-star/introduction.html#breadth-first-search) supplies frontier and witness explanations. Sources consulted on 2026-12-08 via direct HTTP. JavaScript Recursion stacks calibrates the discussion of executing suspended frames. Reuse 02/1.2 for the deque, 05/2.3 for explicit cursors, and 08/1.1 for adjacency contracts.
+- Files touched: Added 08/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked existing graph representation, ring deque, bounded search and JavaScript stack lessons.
+- Verification: Extracted the exact prior RingDeque class and new traversal script, added the specified export, and ran them on Node 26.14.0 Linux x64. Seven published assertions passed and stdout matched. Compared 300 DFS discovery orders with recursive DFS and 1,950 BFS witnesses against independent synchronous hop relaxations. Tested the mentor tie under two neighbor orders. Replacing FIFO removal with LIFO failed on the reordered source fixture as expected. Inspected promise coverage, required headings, local links and staged diff.
