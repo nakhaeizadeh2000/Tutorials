@@ -1091,3 +1091,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous shortest-path, spanning-forest and maximum-flow explanations.
 - Verification: Independently enumerated simple paths, three-edge spanning sets and cuts in Python for the worked graph and both mentor variations. Verified published scores 1, 4 and 3, the capacity-only change to 2, and the changed map without the direct link. Inspected promise coverage, required headings, local links and staged diff. The published lesson is a worked comparison without an executable block.
+
+#### 09/3.1 Overlaps to avoid
+
+- Done: Implemented 09/3.1 and completed domain 09, bringing the track to 69 of 110 lessons.
+- Research and overlap: [OR-Tools employee scheduling](https://developers.google.com/optimization/scheduling/employee_scheduling) illustrates shared shift constraints. [OR-Tools minimum-cost assignment](https://developers.google.com/optimization/flow/assignment_min_cost_flow) documents a specialized network and the trade-off in expressiveness. Consulted both on 2026-12-08. JavaScript Functions boundaries calibrates owner-specific navigation. Reuse 08 for routing, 06 for exchange, 09 for graph objectives, and the track index for the approved solver domain.
+- Files touched: Added 09/3.1 and the domain's last index entry. Marked domain 09 complete in the track index and updated this log.
+- Links fixed / added: Linked published routing, graph optimization, exchange and exhaustive-search explanations.
+- Verification: Ran three independent worked-fixture and mentor assertions on Node 26.14.0 Linux x64. Confirmed all eight approved domain lessons are indexed with the required numbered sections. Checked all local links on nine domain pages and both ancestor indexes, promise coverage and staged diff.

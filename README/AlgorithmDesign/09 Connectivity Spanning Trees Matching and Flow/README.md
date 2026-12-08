@@ -51,4 +51,11 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Solve all three questions on the fixture.** Compare shortest route, spanning forest and maximum flow on the same links.
 3. **Review a design by checking its witness.** Match feasibility and optimality evidence to the requested objective.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route the design to its proof and constraint model.** Link path, exchange, capacity and solver decisions to their owners.
+2. **Check whether the assignment can be split by time.** Use a shared capacity constraint to expose an invalid decomposition.
+
 [Back to Algorithm Design](<../README.md>)
