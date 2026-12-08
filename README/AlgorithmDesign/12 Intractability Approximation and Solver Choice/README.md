@@ -19,4 +19,10 @@ and [graph objectives](<../09 Connectivity Spanning Trees Matching and Flow/READ
 2. **Explain what the direction lets you conclude.** Distinguish hardness evidence from an exact algorithm on a restriction.
 3. **Run a reduction and solve a restricted fixture.** Compare yes and no instances and verify a minimum tree cover.
 
+### [1.3. Parameterized Exact Vertex Cover](<sections/1. Limits of exact computation/1.3. Parameterized Exact Vertex Cover.md>)
+
+1. **Branch on a requirement every cover must meet.** Derive complete branches from one uncovered edge.
+2. **Separate graph size from the budget.** Bound the search depth and work using the parameter.
+3. **Run a branching witness and check it independently.** Verify successes, exhausted budgets and a large low-budget fixture.
+
 [Back to Algorithm Design](<../README.md>)

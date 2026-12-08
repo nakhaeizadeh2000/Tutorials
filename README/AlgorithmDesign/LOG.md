@@ -1211,3 +1211,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked budget verification and the restricted tree-state solver.
 - Verification: Extracted the prior cover and tree modules and ran the new example on Node 26.14.0 Linux x64. Six assertions passed and stdout matched. Compared 400 graphs across all admissible budgets to direct clique enumeration and 400 rooted tree covers to exhaustive cover search. Verified the mentor path and witness. Keeping the original budget instead of complementing it failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 12/1.3 Parameterized Exact Vertex Cover
+
+- Done: Implemented revision 2 addition 12/1.3, bringing the track to 84 of 110 lessons.
+- Research and overlap: [MIT 6.854 fixed parameter tractability](https://courses.csail.mit.edu/6.854/21/Notes/n22-fixedparam.html) derives endpoint branching. [Dalhousie's fixed-parameter notes](https://web.cs.dal.ca/~nzeh/Teaching/4113/book/coping_with_np_hardness/fpt.html) state the input-size and parameter separation. Consulted 2026-12-08. JavaScript Recursion stacks calibrates explicit active depth. Reuse 05/2.1 for search restoration and 12/1.1 for certificates.
+- Files touched: Added 12/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous backtracking and cover verification.
+- Verification: Extracted the prior cover reference and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed, including a 10,000-edge star. Checked 400 graphs across all admissible budgets against exhaustive cover answers, confirmed each witness and call bound, and checked both mentor budgets. Trying only the first endpoint failed as expected. Inspected promise coverage, required headings, local links and staged diff.
