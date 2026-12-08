@@ -1307,3 +1307,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/2.5 and its promises. Updated this log.
 - Links fixed / added: Linked previous probe, reservoir, selection and boundary-owner lessons.
 - Verification: Ran the prior modules and extracted example on Node 26.14.0 Linux x64 and matched stdout. Verified the gap counterexample and tie interval, compared 100 seed pairs before and after the monotone value shift and checked 1,275 tied-rank endpoints independently. A one-based indexing mutation failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/3.1 Overlaps to avoid
+
+- Done: Implemented 13/3.1 and completed domain 13, bringing the track to 96 of 110 lessons.
+- Research and overlap: Reuse the published identity, text verification and sketch lessons for their guarantees. [Apache Beam's guide](https://beam.apache.org/documentation/programming-guide/#watermarks-and-late-data), consulted 2026-12-08, connects exact results to input admission. JavaScript Functions boundaries calibrates owner-specific navigation.
+- Files touched: Added 13/3.1 and the domain's last index entry. Marked domain 13 complete in the track index and updated this log.
+- Links fixed / added: Linked published exact lookup, string verification, summaries and the production outline.
+- Verification: Ran four independent occurrence, distinct-count and replay assertions on Node 26.14.0 Linux x64. Confirmed all eight domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.

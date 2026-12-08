@@ -50,4 +50,11 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Use a bounded sample as a reference summary.** Compare sample quantiles to an exact skewed stream.
 3. **Choose between a sample and a quantile sketch.** Relate the error contract to memory and query requirements.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route by the requested guarantee.** Choose the owner of exact identity, verified matching, frequency, distinct count or rank.
+2. **Separate statistical error from input coverage.** Trace an apparently contradictory pair of streaming answers.
+
 [Back to Algorithm Design](<../README.md>)
