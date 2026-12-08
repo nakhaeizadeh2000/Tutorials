@@ -1011,3 +1011,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked single-source algorithms and JavaScript array initialization.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Compared 400 graphs and 10,200 ordered-pair labels with repeated Bellman–Ford. Checked every pair for the mentor's cycle mutation. Interchanging the source and intermediate loops failed on the published chain. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/2.4 A Star and Heuristic Conditions
+
+- Done: Implemented 08/2.4, bringing the track to 59 of 110 lessons.
+- Research and overlap: [Hart, Nilsson, and Raphael's correction](https://cse.sc.edu/~mgv/csce580sp15/astarHNR1972.pdf) distinguishes admissibility from the no-reopening consequence of consistency. The original paper's scanned pages lacked readable text in this tool. [Amit Patel's interactive article](https://www.redblobgames.com/pathfinding/a-star/introduction.html#astar) connects priority to grid movement and cost. Sources consulted on 2026-12-08. JavaScript Promise chaining calibrates causal traces. Reuse 08/2.1 for heap entries and edge witnesses and 08/1.1 for modeling grid moves.
+- Files touched: Added 08/2.4 and its promises. Updated this log.
+- Links fixed / added: Linked prior Dijkstra and implicit graph lessons.
+- Verification: Extracted the heap, route reconstruction and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 1,000 routes under consistent and varied admissible estimates against Dijkstra, validating their edge witnesses. Checked the mentor's adjusted costs. A fixed closed-set mutation failed as expected. Inspected promise coverage, required headings, local links and staged diff.

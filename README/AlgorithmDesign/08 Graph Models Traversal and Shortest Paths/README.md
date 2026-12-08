@@ -45,4 +45,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Classify each pair affected by a cycle.** Distinguish finite, unreachable and unbounded answers per pair.
 3. **Run a dense table and test phase order.** Use a route whose result exposes an invalid loop order.
 
+### [2.4. A Star and Heuristic Conditions](<sections/2. Weighted routes/2.4. A Star and Heuristic Conditions.md>)
+
+1. **Choose a lower bound and justify when to stop.** Score candidates by cost so far plus the estimated remainder.
+2. **Explain what consistency buys.** Derive adjusted edge costs and trace a reopening.
+3. **Run a route that needs reopening.** Compare admissible estimates and expose an overestimate with a small counterexample.
+
 [Back to Algorithm Design](<../README.md>)
