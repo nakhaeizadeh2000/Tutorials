@@ -1259,3 +1259,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 13 and its first leaf, registered domain navigation and updated this log.
 - Links fixed / added: Linked previous expected analysis and JavaScript random APIs.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven assertions passed. Checked seven additional boundary and probability assertions, the cap-zero case, and the equal preimage counts at all 256 sizes in a reduced word model. Omitting rejection failed the published excess-word case. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/1.2 Fisher Yates and Reservoir Sampling
+
+- Done: Implemented 13/1.2, bringing the track to 90 of 110 lessons.
+- Research and overlap: [Vitter's Algorithm R](https://ittc.ku.edu/~jsv/Papers/Vit85.Reservoir.pdf#page=3) and [Princeton's Knuth shuffle guide](https://www.cs.princeton.edu/courses/archive/spring19/cos226/lectures/study/21ElementarySorts.html) establish the update and shrinking range. Consulted 2026-12-08. JavaScript Randomness retains random API ownership. Follow its paired examples and build on 13/1.1 for draws and 03/1.3 for comparator contracts.
+- Files touched: Added 13/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked the previous random-index and comparison order lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Enumerated all six three-item shuffle histories and all 12 four-item reservoir histories, with each two-item subset observed twice. Checked repeated values and invalid sample size. Excluding the last eligible reservoir slot failed as expected. Inspected promise coverage, required headings, local links and staged diff.
