@@ -1203,3 +1203,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 12 and its first leaf, registered domain navigation and updated this log.
 - Links fixed / added: Linked previous enumeration and input-length explanations.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven assertions passed. Checked 400 minimum cover sizes against independent-set complements and verified edge coverage and unique IDs. Checked the mentor's two-edge graph. Requiring both ends of each edge failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 12/1.2 Reductions and Restricting the Problem
+
+- Done: Implemented 12/1.2, bringing the track to 83 of 110 lessons.
+- Research and overlap: [Illinois's reduction lecture](https://courses.grainger.illinois.edu/CS374AL1/fa2026/lectures/karp-reductions.html) establishes the clique, independent set and cover transformations. [Chalmers algorithms notes](https://www.cse.chalmers.se/edu/year/2018/course/TIN093_Algorithms_LP1/alg8-2018.pdf) provide the same witness correspondence. Consulted 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of changing one step. Reuse 12/1.1 for cover verification and 07/2.4 for exact independent set on trees.
+- Files touched: Added 12/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked budget verification and the restricted tree-state solver.
+- Verification: Extracted the prior cover and tree modules and ran the new example on Node 26.14.0 Linux x64. Six assertions passed and stdout matched. Compared 400 graphs across all admissible budgets to direct clique enumeration and 400 rooted tree covers to exhaustive cover search. Verified the mentor path and witness. Keeping the original budget instead of complementing it failed as expected. Inspected promise coverage, required headings, local links and staged diff.
