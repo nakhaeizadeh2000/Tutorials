@@ -979,3 +979,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked existing graph representation, ring deque, bounded search and JavaScript stack lessons.
 - Verification: Extracted the exact prior RingDeque class and new traversal script, added the specified export, and ran them on Node 26.14.0 Linux x64. Seven published assertions passed and stdout matched. Compared 300 DFS discovery orders with recursive DFS and 1,950 BFS witnesses against independent synchronous hop relaxations. Tested the mentor tie under two neighbor orders. Replacing FIFO removal with LIFO failed on the reordered source fixture as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/1.3 Topological Ordering Cycles and Dependency Paths
+
+- Done: Implemented 08/1.3, bringing the track to 55 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's directed graph notes](https://algs4.cs.princeton.edu/42digraph/) establish active-frame cycle detection and reverse postorder. Their [critical path material](https://algs4.cs.princeton.edu/44sp/) establishes the longest-path model for precedence with unlimited parallelism. Both pages were consulted on 2026-12-08. A direct attempt to check NetworkX's current DAG API timed out and no API claim is made. JavaScript Circular dependencies supplies the existing language-specific boundary. Reuse 08/1.2 for explicit DFS frames and 07/1.1 for dependency order.
+- Files touched: Added 08/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous traversal, recurrence and JavaScript cycle semantics.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven published assertions passed. Checked 400 generated graphs against an independent indegree algorithm, validating actual order or cycle edges, and compared scores and witnesses on DAGs against direct path enumeration. Checked the mentor tie. Omitting reversal of the finish list failed as expected. Inspected promise coverage, required headings, local links and staged diff.

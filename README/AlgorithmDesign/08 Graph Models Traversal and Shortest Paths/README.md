@@ -19,4 +19,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Follow one branch with an explicit stack.** Preserve neighbor order with a resumable frame.
 3. **Recover a shortest path and check the boundary cases.** Follow parents and distinguish the source from unreachable vertices.
 
+### [1.3. Topological Ordering Cycles and Dependency Paths](<sections/1. Modeling and traversal/1.3. Topological Ordering Cycles and Dependency Paths.md>)
+
+1. **Prove the order from finished frames.** Produce a dependency order or the edges of a cycle.
+2. **Compute a critical path in dependency order.** Derive earliest starts and recover a controlling chain.
+3. **Run a project and validate its cycle evidence.** Check the order, a known project duration and directed cycle witnesses.
+
 [Back to Algorithm Design](<../README.md>)
