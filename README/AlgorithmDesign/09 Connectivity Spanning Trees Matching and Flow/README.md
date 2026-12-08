@@ -25,4 +25,10 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Use a different boundary for vertex removal.** Explain equality and the separate root rule.
 3. **Run a graph with parallel edges and two root cases.** Keep edge identity and compare against isolated failure scenarios.
 
+### [1.4. Minimum Spanning Forests and Cut Properties](<sections/1. Connectivity and spanning structures/1.4. Minimum Spanning Forests and Cut Properties.md>)
+
+1. **Prove when a cheap crossing edge is safe.** Use an exchange that keeps previously accepted links.
+2. **Grow many trees or grow one tree at a time.** Derive Kruskal and Prim from their candidate cuts.
+3. **Run a disconnected example and verify its forest.** Check edge ties, isolated vertices, acyclicity and total cost.
+
 [Back to Algorithm Design](<../README.md>)

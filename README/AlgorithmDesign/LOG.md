@@ -1059,3 +1059,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked graph traversal and incremental connectivity.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Four published assertions passed. Checked 400 generated multigraphs by recomputing connected components for every separate edge and vertex deletion. Checked both mentor variants. Applying the articulation equality rule to bridges failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/1.4 Minimum Spanning Forests and Cut Properties
+
+- Done: Implemented 09/1.4, bringing the track to 65 of 110 lessons.
+- Research and overlap: [MIT 6.046J minimum spanning tree notes](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/6baf48ebe3babed294c31a907a916e08_MIT6_046JS12_lec03.pdf) support exchange and the two greedy choices. [Erickson's spanning-tree chapter](https://courses.grainger.illinois.edu/cs374al1/sp2025/notes/07-mst.pdf) supplies the forest invariant and weight-tie distinction. Consulted 2026-12-08. JavaScript Reducing and sorting calibrates observable tie order. Reuse 02/2.2 for heap, 09/1.1 for union–find, and 06/1.1 for the prior constructive exchange.
+- Files touched: Added 09/1.4 and its promises. Updated this log.
+- Links fixed / added: Linked heap, union–find, exchange and weighted route lessons.
+- Verification: Extracted the exact prior classes and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Checked both witnesses on the published disconnected fixture, zero-size inputs and the mentor's weight change. Compared 400 graphs with exhaustive edge subsets and independently validated preservation of connected components, edge counts and total cost. Accepting stale Prim edges failed as expected. Inspected promise coverage, required headings, local links and staged diff.
