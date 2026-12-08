@@ -1235,3 +1235,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous approximation and bound-driven search.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed. Checked 216 weighted triangles across candidate and multiplier vectors against explicit inequalities and checked the mentor's weighted certificate. Ignoring vertex multiplier capacities failed as expected. Inspected promise coverage, required headings, local links and staged diff. No external solver was needed for this certificate example.
+
+#### 12/2.3 Exact Approximate and Heuristic Solver Review
+
+- Done: Implemented 12/2.3, bringing the track to 87 of 110 lessons.
+- Research and overlap: [The official OR-Tools CP-SAT status guide](https://developers.google.com/optimization/cp/cp_solver) distinguishes feasible, optimal, infeasible and cutoff cases. [MIT 6.854 fixed-parameter notes](https://courses.csail.mit.edu/6.854/21/Notes/n22-fixedparam.html) support the reused endpoint branches. Consulted 2026-12-08. JavaScript Microbenchmark traps calibrates the distinction between deterministic control-flow checks and measurement. Reuse 12/1.3 and 12/2.1 for search and bounds respectively.
+- Files touched: Added 12/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous cover checks, approximation, branching and relaxed bounds.
+- Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 400 graphs under three synthetic budgets against exhaustive optima and separately verified the witness and lower bound in each case. Checked the mentor's two bounds and exercised the default monotonic clock once. Reporting the incumbent as a cutoff lower bound failed as expected. Inspected promise coverage, required headings, local links and staged diff. No wall-clock comparison was performed.

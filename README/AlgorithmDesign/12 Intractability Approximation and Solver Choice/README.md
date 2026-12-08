@@ -39,4 +39,10 @@ and [graph objectives](<../09 Connectivity Spanning Trees Matching and Flow/READ
 2. **Certify a lower bound without solving every instance.** Derive a multiplier certificate for the triangle.
 3. **Run a feasible-plan and bound checker.** Verify both bounds and distinguish them from an incumbent.
 
+### [2.3. Exact Approximate and Heuristic Solver Review](<sections/2. Guarantees and practical choices/2.3. Exact Approximate and Heuristic Solver Review.md>)
+
+1. **Compare the evidence each method provides.** Check the same cover with three kinds of guarantee.
+2. **Keep the incumbent when the deadline arrives.** Report an objective, certified bound and stopping status.
+3. **Run a deterministic cutoff and compare the reports.** Exercise both a feasible incomplete result and a certified optimum.
+
 [Back to Algorithm Design](<../README.md>)
