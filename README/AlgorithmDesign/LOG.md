@@ -1147,3 +1147,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 10/3.1 and the domain's last index entry. Marked domain 10 complete in the track index and updated this log.
 - Links fixed / added: Linked JavaScript regex, dynamic programming, Git filter, and existing text-search lessons.
 - Verification: Ran eight independent literal, regex and edit-score checks on Node 26.14.0 Linux x64 using the exact prior alignment declaration. Confirmed all six approved domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
+
+#### 11/1.1 GCD Modular Arithmetic and Repeated Squaring
+
+- Done: Started 11 and implemented 11/1.1, bringing the track to 76 of 110 lessons.
+- Research and overlap: [University of Washington's modular arithmetic notes](https://courses.cs.washington.edu/courses/cse311/20sp/lectures/lecture15.html) explain Bézout and repeated squaring. [MIT 6.042J](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/a03580fed17b49e312157151e4a8602d_MIT6_042JF10_rec05_sol.pdf) anchors factoring out reduced powers. [The binary exponentiation specialist guide](https://cp-algorithms.com/algebra/binary-exp.html) compares iterative and recursive forms. Consulted 2026-12-08. JavaScript Safe integers retains runtime representation, while 01/1.3 owns proof terminology and 10/1.3 owns the rolling-hash application.
+- Files touched: Added domain 11, its first leaf, and track navigation. Updated this log.
+- Links fixed / added: Linked previous proof, numeric representation and rolling-hash lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Ten published assertions passed. Checked 2,601 signed GCD and Bézout cases and 738 inverse and power combinations against direct references, including the mentor modulus and rejected arithmetic parameters. Reversing the odd-bit condition failed as expected. Inspected promise coverage, required headings, local links and staged diff.

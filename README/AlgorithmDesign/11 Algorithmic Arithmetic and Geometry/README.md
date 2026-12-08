@@ -1,0 +1,16 @@
+# Arithmetic Algorithms and Computational Geometry
+
+Use exact arithmetic, explicit bounds and geometric
+predicates to justify integer and spatial algorithms.
+Build on [correctness and cost](<../01 Problem Modeling Correctness and Cost/README.md>)
+and [search and ordering](<../03 Search Sorting and Selection/README.md>).
+
+## 1. Integer computation
+
+### [1.1. GCD Modular Arithmetic and Repeated Squaring](<sections/1. Integer computation/1.1. GCD Modular Arithmetic and Repeated Squaring.md>)
+
+1. **Preserve the common divisors through a remainder.** Prove Euclid's update and its termination.
+2. **Recover an inverse only when one exists.** Track Bézout coefficients and check the coprimality rule.
+3. **Square the base and halve the exponent.** Derive modular exponentiation from the exponent bits and verify exact arithmetic.
+
+[Back to Algorithm Design](<../README.md>)
