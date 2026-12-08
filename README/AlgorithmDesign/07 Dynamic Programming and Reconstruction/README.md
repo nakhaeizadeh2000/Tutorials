@@ -46,4 +46,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Derive the cheapest prefix and its parent.** Evaluate masks in dependency order and recover one minimum-cost assignment.
 3. **Run a bounded assignment table.** Check impossible inputs and separate bit-width from storage limits.
 
+### [2.4. Tree States and Postorder Evaluation](<sections/2. Problem families and limits/2.4. Tree States and Postorder Evaluation.md>)
+
+1. **Pass the parent's constraint through the state.** Derive take and skip scores from independent child subtrees.
+2. **Compute child scores before parent scores.** Use a reverse scan when parents precede their children.
+3. **Walk the decisions forward to recover the set.** Propagate the parent choice and verify an optimum on a small tree.
+
 [Back to Algorithm Design](<../README.md>)

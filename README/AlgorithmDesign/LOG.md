@@ -939,3 +939,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 07/2.3 and its domain index promises. Updated this log.
 - Links fixed / added: Linked existing backtracking, subset enumeration, recurrence and JavaScript numeric representation.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Eight assertions covered a valid minimum, a zero-cost tie, infeasible and empty cases, refusal above the teaching limit, and three shift boundaries. Compared 500 generated matrices against exhaustive search and independently checked witness cost and exclusive assignments. Overwriting the parent on equality failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 07/2.4 Tree States and Postorder Evaluation
+
+- Done: Implemented 07/2.4, bringing the track to 50 of 110 lessons.
+- Research and overlap: [Caltech CS38](https://users.cms.caltech.edu/~umans/cs38/lec17.pdf#page=18) establishes the weighted take and skip recurrences. [Illinois CS/ECE 374](https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/tree-dynamic-programming.html) compares child and grandchild recurrences and explains why aggregate edge counts matter. [Jue Guo's teaching note](https://jue-guo.com/teaching/algo/06-dynamic-programming/#independent-sets-in-trees) supplies an unweighted example of reversing discovery order and walking a witness downward. Sources consulted 2026-12-08. JavaScript Recursion stacks supplies the comparison with call depth. Reuse 02/2.1 for tree terminology and 07/1.3 for prior witness reasoning.
+- Files touched: Added 07/2.4 and its promises. Updated this log.
+- Links fixed / added: Linked existing binary tree, JavaScript recursion and weighted scheduling lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five published assertions passed. Checked 500 generated trees against exhaustive subsets, independently checked each witness, checked the score and witness at the mentor tie, and ran a 100,000-node chain. Dropping all benefits below excluded children failed as expected. Inspected promise coverage, required headings, local links and staged diff.
