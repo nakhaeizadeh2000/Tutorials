@@ -13,4 +13,10 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Merge from the current heads.** Use a heap and cap how many readers are open.
 3. **Count rewrite passes and check cleanup.** Compare against an in-memory reference and exercise interruption.
 
+### [1.2. Locality Block Access and Search Indexes](<sections/1. Data movement and time constraints/1.2. Locality Block Access and Search Indexes.md>)
+
+1. **Count transfers separately from comparisons.** Compare adjacent access with scattered probes.
+2. **Pack search decisions into pages.** Trace a static clustered index and compare it with a scan.
+3. **Include build and maintenance in the crossover.** Solve for the number of repeated lookups that repays the index.
+
 [Back to Algorithm Design](<../README.md>)

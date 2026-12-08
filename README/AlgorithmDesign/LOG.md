@@ -1323,3 +1323,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 14 and its first leaf, registered domain navigation and updated this log.
 - Links fixed / added: Linked previous heap, sort and order contracts.
 - Verification: Ran the prior heap and extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 24 real file sorts with an independent grouping oracle, including duplicate keys and UTF-8 records crossing multiple chunks. Checked empty, source and sink failure paths and temporary directory cleanup. Reversing the stable secondary key failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 14/1.2 Locality Block Access and Search Indexes
+
+- Done: Implemented 14/1.2, bringing the track to 98 of 110 lessons.
+- Research and overlap: [Morin's B-tree analysis](https://opendatastructures.org/ods-java/14_2_B_Trees.html) explains page fan-out and depth. [PostgreSQL index maintenance](https://www.postgresql.org/docs/current/indexes-intro.html) identifies the update cost. Consulted 2026-12-08. SQLite's page timed out in this unit. JavaScript collection performance calibrates the workload comparison. Reuse 02/2.1 for ordered trees, 03/1.1 for boundaries and 14/1.1 for sorting beyond memory.
+- Files touched: Added 14/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous balanced tree, external sorting and boundary lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 54 page layouts, including empty inputs, reversed layouts, misses and separator keys, against direct record search. Verified modeled page and mentor crossover counts. Excluding equality at separators failed as expected. Inspected promise coverage, required headings, local links and staged diff. Page visits are simulated.
