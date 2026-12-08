@@ -1331,3 +1331,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous balanced tree, external sorting and boundary lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 54 page layouts, including empty inputs, reversed layouts, misses and separator keys, against direct record search. Verified modeled page and mentor crossover counts. Excluding equality at separators failed as expected. Inspected promise coverage, required headings, local links and staged diff. Page visits are simulated.
+
+#### 14/1.3 Online Decisions and Cache Policies
+
+- Done: Implemented 14/1.3, bringing the track to 99 of 110 lessons.
+- Research and overlap: [Roughgarden's paging lecture](https://theory.stanford.edu/~tim/f09/l2.pdf#page=2) states the offline theorem and distinguishes it from recency. Consulted 2026-12-08. JavaScript Map operations calibrates the ordered update trace and retains API ownership. Reuse 06/1.1 for exchange and 14/1.2 for the block transfer model.
+- Files touched: Added 14/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous block locality, exchange and JavaScript Map lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 4,372 trace and capacity combinations against exhaustive offline eviction and an independent online order list. Skipping recency updates failed the mentor fixture. Inspected promise coverage, required headings, local links and staged diff.

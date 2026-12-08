@@ -19,4 +19,10 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Pack search decisions into pages.** Trace a static clustered index and compare it with a scan.
 3. **Include build and maintenance in the crossover.** Solve for the number of repeated lookups that repays the index.
 
+### [1.3. Online Decisions and Cache Policies](<sections/1. Data movement and time constraints/1.3. Online Decisions and Cache Policies.md>)
+
+1. **Fix the cache model before comparing policies.** Specify the legal information and miss cost.
+2. **Replay one trace under two policies.** Implement LRU and the offline farthest-future reference.
+3. **Interpret the difference as a workload result.** Find why a repeatable pattern makes recency fail.
+
 [Back to Algorithm Design](<../README.md>)
