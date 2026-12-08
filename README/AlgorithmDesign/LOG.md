@@ -1371,3 +1371,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous testing, benchmarks and bounded processing lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 1,800 snapshot and budget combinations against independent first-ID lookup and bound calculations. Observed the first/last ID mismatch, the seven fallback comparisons and conservative refusal. Permitting an overwrite failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 14/3.1 Overlaps to avoid
+
+- Done: Implemented 14/3.1 and completed domain 14, bringing the track to 104 of 110 lessons.
+- Research and overlap: Reuse the published merge and sketch contracts and the [PostgreSQL tuplesort notes](https://doxygen.postgresql.org/tuplesort_8c_source.html) consulted in this domain for buffer and pass distinctions. JavaScript Profiling and Measuring memory retain runtime instrumentation ownership. JavaScript Functions boundaries calibrates owner-specific navigation.
+- Files touched: Added 14/3.1 and the domain's last index entry. Marked domain 14 complete in the track index and updated this log.
+- Links fixed / added: Linked previous merge, sketches, bounded processing, benchmarking, substitution and JavaScript diagnostics.
+- Verification: Independently checked five temporary-traffic totals for the original and skewed runs using a Python layer model. Confirmed all eight domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.

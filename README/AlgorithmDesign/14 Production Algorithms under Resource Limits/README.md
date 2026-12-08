@@ -51,4 +51,11 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Replay the same input through both paths.** Inspect disagreements and count resources separately.
 3. **Keep fallback within its own limit.** Expose when neither implementation can finish within the configured budget.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Find the owner of the uncertain claim.** Route merge correctness, sketch accuracy and runtime instrumentation to their lessons.
+2. **Pick an experiment that isolates a cost.** Distinguish algorithm work from buffering and admitted input.
+
 [Back to Algorithm Design](<../README.md>)

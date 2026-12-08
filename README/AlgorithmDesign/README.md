@@ -21,7 +21,7 @@ The approved curriculum is in progress. Follow a linked domain to read its publi
 | 11 | [Arithmetic Algorithms and Computational Geometry](<11 Algorithmic Arithmetic and Geometry/README.md>) — complete | Design integer and geometric algorithms that handle precision, ties, collinear points, and other boundary cases. |
 | 12 | [Intractability, Parameterized Algorithms, and Approximation](<12 Intractability Approximation and Solver Choice/README.md>) — complete | Use reductions to understand difficulty, exploit small parameters for exact solutions, and evaluate approximation guarantees. |
 | 13 | [Randomized Algorithms, Sampling, and Streaming](<13 Randomization Sampling and Streaming Summaries/README.md>) — complete | Reason about random choices. Under a memory budget, sample fairly or estimate membership, counts, and quantiles with stated error guarantees. |
-| 14 | [Production Algorithms under Resource Limits](<14 Production Algorithms under Resource Limits/README.md>) — in progress | Compare alternatives under memory, I/O, latency, and parallelism constraints. Measure where one becomes preferable as the workload changes. |
+| 14 | [Production Algorithms under Resource Limits](<14 Production Algorithms under Resource Limits/README.md>) — complete | Compare alternatives under memory, I/O, latency, and parallelism constraints. Measure where one becomes preferable as the workload changes. |
 | 15 | Algorithm Design Capstone and Mentor Review | Build a dependency and worker-assignment planner, defend the design, and review another solution using proofs, counterexamples, and measurements. |
 
 ## Design exercises
