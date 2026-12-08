@@ -947,3 +947,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 07/2.4 and its promises. Updated this log.
 - Links fixed / added: Linked existing binary tree, JavaScript recursion and weighted scheduling lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five published assertions passed. Checked 500 generated trees against exhaustive subsets, independently checked each witness, checked the score and witness at the mentor tie, and ran a 100,000-node chain. Dropping all benefits below excluded children failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 07/2.5 State Review and Optimization Lab
+
+- Done: Implemented 07/2.5, bringing the track to 51 of 110 lessons.
+- Research and overlap: [The official Kleinberg–Tardos companion slides](https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pearson/06DynamicProgramming.pdf#page=14), consulted in session 3, are the existing source for weighted scheduling. [The dpvis author documentation](https://dpvis.readthedocs.io/en/latest/examples/wis/) illustrates why predecessor lengths remain live. [Dmitry Babichev's capped scheduling analysis](https://flykiller.github.io/leetcode/1751) illustrates a different endpoint and evaluation order with a count dimension. Both were consulted 2026-12-08. JavaScript Closure patterns provides the single-argument memoization example and retains ownership of closure mechanics. Reuse 06/1.3 fixtures and oracle, 06/1.1 count implementation, and 03/1.1 upper bound.
+- Files touched: Added 07/2.5 and its promises. Updated this log.
+- Links fixed / added: Linked the existing proof, fixtures, predecessor, independent testing, and memoization owners.
+- Verification: Extracted the three reused modules and the lab. Ran them on Node 26.14.0 Linux x64 and matched stdout. Twenty published assertions passed, including the observed overestimate of 19 with a prefix-only key and the corrected value of 17. Compared 2,200 generated workload-and-cap combinations against exhaustive search. Reading a newly written current-budget score during a take failed as expected. Inspected promise coverage, required headings, local links and staged diff.

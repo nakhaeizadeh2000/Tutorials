@@ -52,4 +52,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Compute child scores before parent scores.** Use a reverse scan when parents precede their children.
 3. **Walk the decisions forward to recover the set.** Propagate the parent choice and verify an optimum on a small tree.
 
+### [2.5. State Review and Optimization Lab](<sections/2. Problem families and limits/2.5. State Review and Optimization Lab.md>)
+
+1. **Choose an algorithm for each objective.** Revisit the common bookings under a count, value, and slot-limit contract.
+2. **Repair the memoization key against an oracle.** Expose the history collision and add the budget to the state.
+3. **Compress across budgets after checking the recurrence.** Preserve both dependency rows and account for witness retention.
+
 [Back to Algorithm Design](<../README.md>)
