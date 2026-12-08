@@ -39,4 +39,10 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Use reachability to certify the best result.** Show why the final cut capacity matches a feasible flow.
 3. **Run a case that cancels an earlier edge.** Verify conservation, capacities, edge identity and the final cut.
 
+### [2.2. Bipartite Matching and Assignment](<sections/2. Allocation and capacity/2.2. Bipartite Matching and Assignment.md>)
+
+1. **Model exclusive pairs with unit capacities.** Recover a maximum matching from an augmenting network.
+2. **Assign costs to the residual adjustments.** Use negative reverse costs to reassign earlier choices.
+3. **Run a costed instance with a reassignment.** Check cardinality, exclusivity, eligibility and total cost.
+
 [Back to Algorithm Design](<../README.md>)

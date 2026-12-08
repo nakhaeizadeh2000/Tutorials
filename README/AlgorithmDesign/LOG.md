@@ -1075,3 +1075,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/2.1 and the new section in its domain index. Updated this log.
 - Links fixed / added: Linked prior BFS and spanning-cut lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked the cancellation fixture, separate parallel and reciprocal edges, and zero capacity. Compared 400 random network outcomes with exhaustive cuts and independently checked capacities, conservation and cut equality. Removing reverse updates failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/2.2 Bipartite Matching and Assignment
+
+- Done: Implemented 09/2.2, bringing the track to 67 of 110 lessons.
+- Research and overlap: [The OR-Tools assignment model](https://developers.google.com/optimization/flow/assignment_min_cost_flow) documents a unit-capacity network with pair costs. [MIT 6.854 minimum-cost flow](https://courses.csail.mit.edu/6.854/21/Notes/n10-mincostflow.html) supports the successive-shortest-path invariant. [Dalhousie's lecture](https://web.cs.dal.ca/~nzeh/Teaching/4113/book/mincostflow/successive_shortest_paths/algorithm.html) supplies the broader reduced-cost approach, which is not required in the lab. Consulted 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of reversal. Reuse 09/2.1 residual mechanics, 08/2.2 signed distances, and 08/2.5 tight-edge recovery.
+- Files touched: Added 09/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked residual flow, Bellman–Ford, assignment-state and tight-route explanations.
+- Verification: Extracted the reused residual and Bellman–Ford modules and ran the lab on Node 26.14.0 Linux x64. Six published assertions passed and stdout matched. Compared 500 rectangular assignment cases with exhaustive matching and independently checked uniqueness, eligibility and cost. Tested the mentor's tie and changed-cost fixture. Charging a positive reverse cost failed the added boundary fixture as expected. Inspected promise coverage, required headings, local links and staged diff.
