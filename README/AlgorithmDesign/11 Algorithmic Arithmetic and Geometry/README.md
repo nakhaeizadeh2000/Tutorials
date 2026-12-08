@@ -19,4 +19,12 @@ and [search and ordering](<../03 Search Sorting and Selection/README.md>).
 2. **Store one mark per bit.** Keep bit masks within a byte and preserve larger indices with arithmetic.
 3. **Run a bounded table and compare it with trial division.** Check zero, one, queries at the limit and packed storage.
 
+## 2. Geometry and sweeps
+
+### [2.1. Orientation Segment Intersection and Boundaries](<sections/2. Geometry and sweeps/2.1. Orientation Segment Intersection and Boundaries.md>)
+
+1. **Use a determinant to classify a turn.** Observe a rounded result on exactly represented coordinates.
+2. **Separate strict crossing from boundary contact.** Handle closed endpoints, collinear overlap and point segments.
+3. **Run exact integer predicates and the rounded failure.** Check the geometry with BigInt and compare the Number result.
+
 [Back to Algorithm Design](<../README.md>)

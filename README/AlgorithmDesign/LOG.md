@@ -1163,3 +1163,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 11/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous subset masks and JavaScript typed arrays.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 33,153 in-range queries at all limits 0 through 256 against trial division and checked each byte count and the wide-shift example. Omitting the final square-root factor failed the inclusive square assertion. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 11/2.1 Orientation Segment Intersection and Boundaries
+
+- Done: Implemented 11/2.1, bringing the track to 78 of 110 lessons.
+- Research and overlap: [Shewchuk's robust predicates](https://www.cs.cmu.edu/~quake/robust.html) establish determinant sign failures and adaptive exact reasoning. [CGAL orientation](https://doc.cgal.org/latest/Kernel_23/group__orientation__grp.html) establishes the Cartesian left-turn and collinearity conventions. Consulted 2026-12-08. JavaScript Safe integers calibrates the observable arithmetic failure and remains the owner of representation. Reuse 01/1.1 for inclusive boundary contracts.
+- Files touched: Added 11/2.1 and the new geometry section. Updated this log.
+- Links fixed / added: Linked numeric representation and input contracts.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Nine assertions passed, including Number zero versus exact determinant one. Checked 1,500 pairs against an exact parametric reference, confirmed symmetry after reversing endpoints or swapping segments, and checked three mentor cases. Removing the collinear bounding check failed as expected. Inspected promise coverage, required headings, local links and staged diff.
