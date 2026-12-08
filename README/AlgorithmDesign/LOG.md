@@ -908,3 +908,18 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Research and overlap: [MIT 6.006's knapsack recitation](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/7232b0ff982f501556118a8552654762_MIT6_006S20_r19.pdf#page=1) establishes the capacity-indexed recurrence and encoding distinction. [The specialist knapsack guide](https://cp-algorithms.com/dynamic_programming/knapsack.html) gives the loop invariants. [AtCoder Knapsack 1](https://atcoder.jp/contests/dp/tasks/dp_d) and [its Codeforces loop-order discussion](https://codeforces.com/topic/117008/en1) surface the different stage orders. JavaScript Holes versus undefined calibrates the paired case with one changed condition. Reuse 05/2.2 for search and 07/1.2 for the general overwrite rule.
 - Files and links: Added 07/2.1 and the problem families and limits section. Linked the existing branch-and-bound, state compression and subset enumeration explanations.
 - Verification: Extracted the published code and ran it on Node 26.14.0 Windows x64, with six assertions and matching stdout. Checked 1,000 scores against a separate enumeration of feasible item counts and checked three exact-weight reachability cases. Changing the 0/1 loop to ascend failed as expected. Inspected numbered sections, validated local links and ran `git diff --check`.
+
+## [2026-12-08 15:48] Session 4 — Resume approved Algorithm Design curriculum revision 2
+
+- Status: IN PROGRESS
+- Context read: Complete shared policy, workflow, quality guide and continuation skill. Read all 910 lines of the prior track log, root and track indexes, dynamic programming index and neighboring recurrence, reconstruction and knapsack material. Use JavaScript's Promise chaining for step-by-step traces and String units for explicit token contracts.
+- Plan: Phase: EXECUTION. Continue every remaining unit of approved curriculum revision 2 in order. Units are 07/2.2–2.5 and 07/3.1, then all units in domains 08–15 as enumerated above, including the revision 2 addition 12/1.3. Verify and commit each before advancing. Close after final coverage and navigation checks.
+- Approval: Session 3 records explicit user approval on 2026-12-04 for all 110 units of revision 2. On 2026-12-08 the user invoked tutorial-continue for AlgorithmDesign from the paused point.
+- Done: Recovered 47 verified lessons. No new lesson committed in this session yet.
+- Decisions: Continue with Node.js 26.14.0 LTS, the existing specimen contracts and the published outline.
+- Files touched: README/AlgorithmDesign/LOG.md.
+- Links fixed / added: None at opening.
+- Verification: Matched all 47 previously completed unit IDs to their published paths, domain index entries and individual feature commits at HEAD . The working tree and index were clean. Downloaded the official Linux x64 Node archive, matched its SHA-256 against the official manifest, and checked that the executable reports v26.14.0 LTS.
+- Next steps: Implement 07/2.2 Sequence Alignment and Edit Distance, then continue with the remaining approved units.
+
+### Session 4 execution evidence
