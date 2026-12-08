@@ -1187,3 +1187,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 11/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked discrete range updates and interval scheduling.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five assertions passed. Checked 1,000 generated interval-policy results against direct point and open-unit-gap coverage and verified the mentor variants. Applying after-ends counting to the closed case failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 11/3.1 Overlaps to avoid
+
+- Done: Implemented 11/3.1 and completed domain 11, bringing the track to 81 of 110 lessons.
+- Research and overlap: Reuse the published coordinate compression and interval scheduling lessons for rank order and endpoint inclusion. [Erickson's Klee measure note](https://jeffe.web.engr.illinois.edu/open/klee.html), read in this session, distinguishes continuous union measure and dynamic indexing. [Shewchuk's predicates](https://www.cs.cmu.edu/~quake/robust.html) support the exact sign boundary while JavaScript Safe integers retains ownership of numeric representation. JavaScript Functions boundaries calibrates owner-specific navigation.
+- Files touched: Added 11/3.1 and the domain's last index entry. Marked domain 11 complete in the track index and updated this log.
+- Links fixed / added: Linked published range structures, numeric bounds, scheduling and geometry owners.
+- Verification: Ran five checks of original and compressed interval lengths and the mentor variants on Node 26.14.0 Linux x64 using the exact prior sweep function. Confirmed all six domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.

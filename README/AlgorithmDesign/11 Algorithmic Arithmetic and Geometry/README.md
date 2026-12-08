@@ -39,4 +39,11 @@ and [search and ordering](<../03 Search Sorting and Selection/README.md>).
 2. **Decide which count applies at a tied coordinate.** Distinguish closed and half-open peaks.
 3. **Run a touching example under both policies.** Verify overlap, point intervals and disjoint gaps.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Find the lesson that owns the unresolved choice.** Separate precision, predicates, indexing and scheduling.
+2. **Trace what changes when endpoints become ranks.** Preserve event order without losing metric lengths.
+
 [Back to Algorithm Design](<../README.md>)
