@@ -31,4 +31,12 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Grow many trees or grow one tree at a time.** Derive Kruskal and Prim from their candidate cuts.
 3. **Run a disconnected example and verify its forest.** Check edge ties, isolated vertices, acyclicity and total cost.
 
+## 2. Allocation and capacity
+
+### [2.1. Residual Networks Maximum Flow and Minimum Cut](<sections/2. Allocation and capacity/2.1. Residual Networks Maximum Flow and Minimum Cut.md>)
+
+1. **Allow both sending and undoing flow.** Trace separate forward and reverse residual records.
+2. **Use reachability to certify the best result.** Show why the final cut capacity matches a feasible flow.
+3. **Run a case that cancels an earlier edge.** Verify conservation, capacities, edge identity and the final cut.
+
 [Back to Algorithm Design](<../README.md>)

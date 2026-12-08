@@ -1067,3 +1067,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/1.4 and its promises. Updated this log.
 - Links fixed / added: Linked heap, union–find, exchange and weighted route lessons.
 - Verification: Extracted the exact prior classes and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Checked both witnesses on the published disconnected fixture, zero-size inputs and the mentor's weight change. Compared 400 graphs with exhaustive edge subsets and independently validated preservation of connected components, edge counts and total cost. Accepting stale Prim edges failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/2.1 Residual Networks Maximum Flow and Minimum Cut
+
+- Done: Implemented 09/2.1, bringing the track to 66 of 110 lessons.
+- Research and overlap: [Erickson's flow chapter](https://jeffe.cs.illinois.edu/teaching/algorithms/book/10-maxflow.pdf) establishes residual reassignment and the matching cut certificate. [Dalhousie's Edmonds–Karp analysis](https://web.cs.dal.ca/~nzeh/Teaching/4113/book/maxflow/augpath/edmonds_karp.html) and [Furini's lecture](https://fabiofurini.github.io/network-optimization/flows/maximum-flow/the-edmonds-karp-algorithm/) describe shortest residual distances and repeated bottleneck arcs. Consulted 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of each update. Reuse 08/1.2 for BFS, retaining residual edge identity here.
+- Files touched: Added 09/2.1 and the new section in its domain index. Updated this log.
+- Links fixed / added: Linked prior BFS and spanning-cut lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked the cancellation fixture, separate parallel and reciprocal edges, and zero capacity. Compared 400 random network outcomes with exhaustive cuts and independently checked capacities, conservation and cut equality. Removing reverse updates failed as expected. Inspected promise coverage, required headings, local links and staged diff.
