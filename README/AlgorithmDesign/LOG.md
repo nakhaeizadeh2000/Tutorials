@@ -1083,3 +1083,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked residual flow, Bellman–Ford, assignment-state and tight-route explanations.
 - Verification: Extracted the reused residual and Bellman–Ford modules and ran the lab on Node 26.14.0 Linux x64. Six published assertions passed and stdout matched. Compared 500 rectangular assignment cases with exhaustive matching and independently checked uniqueness, eligibility and cost. Tested the mentor's tie and changed-cost fixture. Charging a positive reverse cost failed the added boundary fixture as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/2.3 Selecting the Graph Objective
+
+- Done: Implemented 09/2.3, bringing the track to 68 of 110 lessons.
+- Research and overlap: Reused [Sedgewick and Wayne's shortest-path notes](https://algs4.cs.princeton.edu/44sp/), [MIT's spanning-tree lecture](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2012/6baf48ebe3babed294c31a907a916e08_MIT6_046JS12_lec03.pdf), and [Princeton maximum flow](https://algs4.cs.princeton.edu/64maxflow/) from this session for distinct witnesses. JavaScript collection performance calibrates operation-level comparison. The new fixture compares the three contracts using one shared map without repeating the algorithms.
+- Files touched: Added 09/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous shortest-path, spanning-forest and maximum-flow explanations.
+- Verification: Independently enumerated simple paths, three-edge spanning sets and cuts in Python for the worked graph and both mentor variations. Verified published scores 1, 4 and 3, the capacity-only change to 2, and the changed map without the direct link. Inspected promise coverage, required headings, local links and staged diff. The published lesson is a worked comparison without an executable block.

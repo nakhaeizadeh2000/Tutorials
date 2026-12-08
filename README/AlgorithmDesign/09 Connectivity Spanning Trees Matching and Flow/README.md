@@ -45,4 +45,10 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Assign costs to the residual adjustments.** Use negative reverse costs to reassign earlier choices.
 3. **Run a costed instance with a reassignment.** Check cardinality, exclusivity, eligibility and total cost.
 
+### [2.3. Selecting the Graph Objective](<sections/2. Allocation and capacity/2.3. Selecting the Graph Objective.md>)
+
+1. **Give each edge field a unit and a role.** Separate travel time, installation cost and capacity.
+2. **Solve all three questions on the fixture.** Compare shortest route, spanning forest and maximum flow on the same links.
+3. **Review a design by checking its witness.** Match feasibility and optimality evidence to the requested objective.
+
 [Back to Algorithm Design](<../README.md>)
