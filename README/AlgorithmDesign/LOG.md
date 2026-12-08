@@ -1155,3 +1155,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 11, its first leaf, and track navigation. Updated this log.
 - Links fixed / added: Linked previous proof, numeric representation and rolling-hash lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Ten published assertions passed. Checked 2,601 signed GCD and Bézout cases and 738 inverse and power combinations against direct references, including the mentor modulus and rejected arithmetic parameters. Reversing the odd-bit condition failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 11/1.2 Sieves Prime Queries and Bit Representations
+
+- Done: Implemented 11/1.2, bringing the track to 77 of 110 lessons.
+- Research and overlap: [The specialist sieve guide](https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html) establishes the squared starting multiple and prime harmonic bound. [Walisch's primesieve design notes](https://github.com/kimwalisch/primesieve/blob/master/doc/ALGORITHMS.md) supply a real segmented and packed implementation, without transferring its performance claims to this lab. Consulted 2026-12-08. JavaScript TypedArray explains the storage primitive; 07/2.3 supplies the whole-mask width boundary.
+- Files touched: Added 11/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous subset masks and JavaScript typed arrays.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 33,153 in-range queries at all limits 0 through 256 against trial division and checked each byte count and the wide-shift example. Omitting the final square-root factor failed the inclusive square assertion. Inspected promise coverage, required headings, local links and staged diff.

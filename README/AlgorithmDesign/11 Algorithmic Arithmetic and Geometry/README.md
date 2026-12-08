@@ -13,4 +13,10 @@ and [search and ordering](<../03 Search Sorting and Selection/README.md>).
 2. **Recover an inverse only when one exists.** Track Bézout coefficients and check the coprimality rule.
 3. **Square the base and halve the exponent.** Derive modular exponentiation from the exponent bits and verify exact arithmetic.
 
+### [1.2. Sieves Prime Queries and Bit Representations](<sections/1. Integer computation/1.2. Sieves Prime Queries and Bit Representations.md>)
+
+1. **Find composites through their smallest factors.** Explain trial division and the squared starting multiple.
+2. **Store one mark per bit.** Keep bit masks within a byte and preserve larger indices with arithmetic.
+3. **Run a bounded table and compare it with trial division.** Check zero, one, queries at the limit and packed storage.
+
 [Back to Algorithm Design](<../README.md>)
