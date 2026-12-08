@@ -45,4 +45,11 @@ and [graph objectives](<../09 Connectivity Spanning Trees Matching and Flow/READ
 2. **Keep the incumbent when the deadline arrives.** Report an objective, certified bound and stopping status.
 3. **Run a deterministic cutoff and compare the reports.** Exercise both a feasible incomplete result and a certified optimum.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route the missing proof to the right explanation.** Separate search mechanics, reductions and specialized graph models.
+2. **Compare certificates for one returned cover.** Contrast matching and relaxation bounds on the same graph.
+
 [Back to Algorithm Design](<../README.md>)

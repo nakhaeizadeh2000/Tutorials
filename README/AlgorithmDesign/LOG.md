@@ -1243,3 +1243,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous cover checks, approximation, branching and relaxed bounds.
 - Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 400 graphs under three synthetic budgets against exhaustive optima and separately verified the witness and lower bound in each case. Checked the mentor's two bounds and exercised the default monotonic clock once. Reporting the incumbent as a cutoff lower bound failed as expected. Inspected promise coverage, required headings, local links and staged diff. No wall-clock comparison was performed.
+
+#### 12/3.1 Overlaps to avoid
+
+- Done: Implemented 12/3.1 and completed domain 12, bringing the track to 88 of 110 lessons.
+- Research and overlap: Reuse the published pruning, knapsack and graph-model lessons for their respective proofs. [MIT 6.854 relaxation notes](https://people.csail.mit.edu/moitra/docs/6854lec14.pdf) and the [OR-Tools CP-SAT status guide](https://developers.google.com/optimization/cp/cp_solver), consulted in this domain, support the bounds and status distinction. JavaScript Functions boundaries calibrates owner-specific navigation.
+- Files touched: Added 12/3.1 and the domain's last index entry. Marked domain 12 complete in the track index and updated this log.
+- Links fixed / added: Linked published pruning, numeric capacity, matching, reductions, flow and solver evidence owners.
+- Verification: Ran six cover, certificate and weighted variation assertions on Node 26.14.0 Linux x64 with extracted prior checkers. Confirmed all seven domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
