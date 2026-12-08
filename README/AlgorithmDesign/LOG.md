@@ -1355,3 +1355,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/2.1 and the evaluate-and-ship section in the domain index. Updated this log.
 - Links fixed / added: Linked previous operation mixes, page transfer crossover and JavaScript benchmarking.
 - Verification: Ran the smoke script and eight independently expected result vectors on Node 26.14.0 Linux x64 and matched stdout. Inverting indexed answers failed as expected. Ran all 120 child trials, verified every output vector and recorded sampled medians, ranges and process peak RSS on an Intel Core i5-8400. For the larger far-or-miss workload, 64 and 128 probes bracketed a median advantage reversal. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 14/2.2 Bounded Processing Cancellation and Ordering
+
+- Done: Implemented 14/2.2, bringing the track to 102 of 110 lessons.
+- Research and overlap: [Apache Beam's watermark and late data guide](https://beam.apache.org/documentation/programming-guide/#watermarks-and-late-data) establishes the distinction between event time and progress. [Node 26.14.0 AbortSignal documentation](https://nodejs.org/dist/v26.14.0/docs/api/globals.html#class-abortsignal) establishes cooperative signal state. Consulted 2026-12-08. JavaScript Promise chaining calibrates awaited ordering. Reuse 13/2.1 for multiplicity, 04/1.1 for half-open windows and 05/2.3 for incomplete status.
+- Files touched: Added 14/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous streaming counts, moving windows and bounded search.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 100 reordered streams against independent fixed-window grouping. Checked the mentor budget, pre-aborted iterator, regressing watermark, source closure and exact watermark endpoint. Treating an event exactly at a closed window's end test as still admissible failed as expected. Inspected promise coverage, required headings, local links and staged diff.

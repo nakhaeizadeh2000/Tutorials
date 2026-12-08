@@ -39,4 +39,10 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Measure independent runs across workloads.** Record elapsed time and process peak resident memory.
 3. **Read a crossover within its conditions.** Compare sizes and query distributions without generalizing one run.
 
+### [2.2. Bounded Processing Cancellation and Ordering](<sections/2. Evaluate and ship/2.2. Bounded Processing Cancellation and Ordering.md>)
+
+1. **Define final windows and admission.** Specify event timestamps, late arrivals, duplicates and watermark movement.
+2. **Bound unresolved data and stop cooperatively.** Return an explicit partial status and release the source.
+3. **Check that reported output is final under the policy.** Exercise late, duplicate, reordered, bounded and cancelled traces.
+
 [Back to Algorithm Design](<../README.md>)
