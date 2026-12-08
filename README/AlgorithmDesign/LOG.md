@@ -1195,3 +1195,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 11/3.1 and the domain's last index entry. Marked domain 11 complete in the track index and updated this log.
 - Links fixed / added: Linked published range structures, numeric bounds, scheduling and geometry owners.
 - Verification: Ran five checks of original and compressed interval lengths and the mentor variants on Node 26.14.0 Linux x64 using the exact prior sweep function. Confirmed all six domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
+
+#### 12/1.1 Decision Problems Witnesses and Complexity Classes
+
+- Done: Started 12 and implemented 12/1.1, bringing the track to 82 of 110 lessons.
+- Research and overlap: [MIT 6.046J complexity recitation](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/1dee182d301235b901119a0ff57f05e2_MIT6_046JS15_Recitation8.pdf) and [Illinois's NP-hardness lecture](https://courses.grainger.illinois.edu/CS374AL1/fa2026/lectures/NP-hardness.html) establish the classes, certificate and graph example. Consulted 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of changing one condition. Use 01/1.2 for reference reasoning and 07/2.1 for encoded size versus numeric parameters.
+- Files touched: Added domain 12 and its first leaf, registered domain navigation and updated this log.
+- Links fixed / added: Linked previous enumeration and input-length explanations.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven assertions passed. Checked 400 minimum cover sizes against independent-set complements and verified edge coverage and unique IDs. Checked the mentor's two-edge graph. Requiring both ends of each edge failed as expected. Inspected promise coverage, required headings, local links and staged diff.
