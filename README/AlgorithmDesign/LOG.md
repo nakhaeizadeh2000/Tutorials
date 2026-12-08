@@ -1003,3 +1003,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked prior Dijkstra and dependency-order explanations.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Four published assertions passed. Checked 400 graphs against independent enumeration of simple paths and simple negative cycles. The mentor's forward and reversed links produced the predicted results. Omitting propagation beyond the initial affected seeds failed on a downstream target. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/2.3 All Pairs Paths and Intermediate Vertices
+
+- Done: Implemented 08/2.3, bringing the track to 58 of 110 lessons.
+- Research and overlap: [Erickson's all-pairs shortest paths chapter](https://courses.grainger.illinois.edu/cs374al1/sp2025/notes/09-apsp.pdf), downloaded and read on 2026-12-08, establishes the intermediate-vertex recurrence, matrix reuse and negative pair handling. The specialist Floyd–Warshall source was unavailable during this unit. JavaScript Mutating methods calibrates and owns the shared-array reference trap. Reuse 08/2.2 for cycle classification and 08/2.1 for the sparse nonnegative baseline.
+- Files touched: Added 08/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked single-source algorithms and JavaScript array initialization.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Compared 400 graphs and 10,200 ordered-pair labels with repeated Bellman–Ford. Checked every pair for the mentor's cycle mutation. Interchanging the source and intermediate loops failed on the published chain. Inspected promise coverage, required headings, local links and staged diff.

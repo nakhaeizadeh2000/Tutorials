@@ -39,4 +39,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Find affected targets after the last round.** Propagate unbounded costs only to reachable descendants.
 3. **Run a graph with all three outcomes.** Check signed edges, finite and unreachable labels, and negative cycles.
 
+### [2.3. All Pairs Paths and Intermediate Vertices](<sections/2. Weighted routes/2.3. All Pairs Paths and Intermediate Vertices.md>)
+
+1. **Allow one more intermediate vertex at a time.** Derive the Floyd–Warshall state and evaluate it in place.
+2. **Classify each pair affected by a cycle.** Distinguish finite, unreachable and unbounded answers per pair.
+3. **Run a dense table and test phase order.** Use a route whose result exposes an invalid loop order.
+
 [Back to Algorithm Design](<../README.md>)
