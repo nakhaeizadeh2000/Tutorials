@@ -1299,3 +1299,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/2.4 and its promises. Updated this log.
 - Links fixed / added: Linked previous Bloom, exact-counting and bit representation lessons.
 - Verification: Ran the prior hash module and extracted example on Node 26.14.0 Linux x64 and matched both seeded estimates against the published exact count of 12,000. Checked 40,000 register updates across four precisions against a binary-string reference, plus empty, one-key, mismatch and mentor cases. Adding registers instead of taking their maxima failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/2.5 Quantile Sketches and Rank Error
+
+- Done: Implemented 13/2.5, bringing the track to 95 of 110 lessons.
+- Research and overlap: [Karnin, Lang and Liberty](https://arxiv.org/abs/1603.05346) establish normalized rank error and randomized compaction. [Apache DataSketches](https://datasketches.apache.org/docs/KLL/KLLSketch.html) illustrates a documented KLL implementation and query contract. Consulted 2026-12-08. JavaScript Holes versus undefined calibrates adjacent cases with one changed condition. Reuse 13/1.1 and 13/1.2 for replay and sampling and 03 for boundaries and exact selection.
+- Files touched: Added 13/2.5 and its promises. Updated this log.
+- Links fixed / added: Linked previous probe, reservoir, selection and boundary-owner lessons.
+- Verification: Ran the prior modules and extracted example on Node 26.14.0 Linux x64 and matched stdout. Verified the gap counterexample and tie interval, compared 100 seed pairs before and after the monotone value shift and checked 1,275 tied-rank endpoints independently. A one-based indexing mutation failed as expected. Inspected promise coverage, required headings, local links and staged diff.

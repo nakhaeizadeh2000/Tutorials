@@ -44,4 +44,10 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Combine compatible sketches.** Use register maxima to preserve the same state as a single pass.
 3. **Measure error against an exact set.** Compare two seeds on a stream with repeated keys.
 
+### [2.5. Quantile Sketches and Rank Error](<sections/2. One pass with bounded state/2.5. Quantile Sketches and Rank Error.md>)
+
+1. **Define an error in positions.** Use a rank interval for repeated values and compare it with value error.
+2. **Use a bounded sample as a reference summary.** Compare sample quantiles to an exact skewed stream.
+3. **Choose between a sample and a quantile sketch.** Relate the error contract to memory and query requirements.
+
 [Back to Algorithm Design](<../README.md>)
