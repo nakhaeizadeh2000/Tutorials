@@ -38,4 +38,10 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Discover candidates separately.** Use bounded cancellation to retain every key above a strict frequency threshold.
 3. **Compare estimates with actual counts.** Check candidate recall, estimate error and an absent colliding key.
 
+### [2.4. HyperLogLog and Distinct Counts](<sections/2. One pass with bounded state/2.4. HyperLogLog and Distinct Counts.md>)
+
+1. **Record rare prefixes within buckets.** Derive how a register encodes evidence of distinct inputs.
+2. **Combine compatible sketches.** Use register maxima to preserve the same state as a single pass.
+3. **Measure error against an exact set.** Compare two seeds on a stream with repeated keys.
+
 [Back to Algorithm Design](<../README.md>)

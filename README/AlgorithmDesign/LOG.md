@@ -1291,3 +1291,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/2.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous Bloom, exact-counting and expected-cost lessons.
 - Verification: Ran the prior hash module and extracted example on Node 26.14.0 Linux x64 and matched stdout. Checked 16,383 exhaustive stream and slot combinations against direct counts, including the strict recall threshold and one-sided estimate. Checked the mentor trace and the published absent-key collision. Returning zero in place of the row minimum failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/2.4 HyperLogLog and Distinct Counts
+
+- Done: Implemented 13/2.4, bringing the track to 94 of 110 lessons.
+- Research and overlap: [Flajolet and coauthors](https://dmtcs.episciences.org/3545/pdf) establish the bit partition, original estimate, correction and typical relative error. [Heule, Nunkesser and Hall](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40671.pdf) establish the motivation for wider hashes and production bias handling. Consulted 2026-12-08. JavaScript Safe integers calibrates the discussion of word width. Reuse 13/2.2 for the lab mixer and 13/2.1 for the occurrence contract.
+- Files touched: Added 13/2.4 and its promises. Updated this log.
+- Links fixed / added: Linked previous Bloom, exact-counting and bit representation lessons.
+- Verification: Ran the prior hash module and extracted example on Node 26.14.0 Linux x64 and matched both seeded estimates against the published exact count of 12,000. Checked 40,000 register updates across four precisions against a binary-string reference, plus empty, one-key, mismatch and mentor cases. Adding registers instead of taking their maxima failed as expected. Inspected promise coverage, required headings, local links and staged diff.
