@@ -1227,3 +1227,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/2.1 and its promises. Updated this log.
 - Links fixed / added: Linked previous parameterized cover and matching lessons.
 - Verification: Extracted the prior cover reference and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Twelve assertions passed. Checked 400 graphs for feasible covers, disjoint lower bounds and the proved ratio against exhaustive search. Confirmed the weighted and mentor counterexamples. Selecting only one endpoint per matched edge failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 12/2.2 Integer Models Relaxations and Bounds
+
+- Done: Implemented 12/2.2, bringing the track to 86 of 110 lessons.
+- Research and overlap: [MIT 6.854 relaxation notes](https://people.csail.mit.edu/moitra/docs/6854lec14.pdf) establish the fractional triangle. [MIT approximation notes](https://courses.csail.mit.edu/6.854/21/Notes/n20-approx.html) connect the bound to weighted vertex cover. Consulted 2026-12-08. JavaScript Safe integers calibrates exact scaled arithmetic. Reuse 12/2.1 for matching-based lower bounds and 05/2.2 for pruning with bounds.
+- Files touched: Added 12/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous approximation and bound-driven search.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed. Checked 216 weighted triangles across candidate and multiplier vectors against explicit inequalities and checked the mentor's weighted certificate. Ignoring vertex multiplier capacities failed as expected. Inspected promise coverage, required headings, local links and staged diff. No external solver was needed for this certificate example.

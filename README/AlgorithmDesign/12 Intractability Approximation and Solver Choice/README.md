@@ -33,4 +33,10 @@ and [graph objectives](<../09 Connectivity Spanning Trees Matching and Flow/READ
 2. **Use an example to expose what the proof permits.** Show tightness and a weighted counterexample.
 3. **Run a cover and verify its two bounds.** Check feasibility, matching disjointness and the optimum on tiny inputs.
 
+### [2.2. Integer Models Relaxations and Bounds](<sections/2. Guarantees and practical choices/2.2. Integer Models Relaxations and Bounds.md>)
+
+1. **Write the variables, constraints and objective.** Express a binary model and relax it.
+2. **Certify a lower bound without solving every instance.** Derive a multiplier certificate for the triangle.
+3. **Run a feasible-plan and bound checker.** Verify both bounds and distinguish them from an incumbent.
+
 [Back to Algorithm Design](<../README.md>)
