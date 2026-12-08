@@ -919,7 +919,15 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Decisions: Continue with Node.js 26.14.0 LTS, the existing specimen contracts and the published outline.
 - Files touched: README/AlgorithmDesign/LOG.md.
 - Links fixed / added: None at opening.
-- Verification: Matched all 47 previously completed unit IDs to their published paths, domain index entries and individual feature commits at HEAD . The working tree and index were clean. Downloaded the official Linux x64 Node archive, matched its SHA-256 against the official manifest, and checked that the executable reports v26.14.0 LTS.
+- Verification: Matched all 47 previously completed unit IDs to their published paths, domain index entries and individual feature commits at HEAD 6326323b. The working tree and index were clean. Downloaded the official Linux x64 Node archive, matched its SHA-256 against the official manifest, and checked that the executable reports v26.14.0 LTS.
 - Next steps: Implement 07/2.2 Sequence Alignment and Edit Distance, then continue with the remaining approved units.
 
 ### Session 4 execution evidence
+
+#### 07/2.2 Sequence Alignment and Edit Distance
+
+- Done: Implemented 07/2.2, bringing the track to 48 of 110 lessons.
+- Research and overlap: [Wagner and Fischer (1974)](https://computingbiology.github.io/docs/wagner1974.pdf) connects edit operations to ordered alignment. [MIT 6.006 Recitation 16](https://live.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/487dc976eabd0f9bcd6a3c385203ea27_MIT6_006S20_r16.pdf#page=3) motivates prefix states and traceback. [CSES Edit Distance](https://cses.fi/problemset/task/1639) asks for only the score, clarifying when rolling rows suffice. [Drozdek's alignment paper abstract](https://journals.agh.edu.pl/csci/article/view/3601) corroborates the existence of linear-space reconstruction. These sources were consulted 2026-12-08. JavaScript Promise chaining calibrates causal tracing and JavaScript String units retains ownership of Unicode mechanics. Reuse 07/1.2 for compression and 07/1.3 for prior witness reasoning.
+- Files touched: Added the 07/2.2 leaf and its domain index promises. Updated this log, including a shell quoting omission in the recovery commit that had dropped the prior HEAD hash.
+- Links fixed / added: Linked existing state compression, weighted interval reconstruction and JavaScript string-unit lessons.
+- Verification: Extracted the published example and ran it on official Node 26.14.0 Linux x64. All published checks passed and stdout matched. Compared 961 binary string pairs with a separate breadth-first search over edited strings and checked that every script consumed its source, produced its target, and had the optimal cost. A zero-border mutation failed as expected. Inspected promise coverage, required headings, local links and the staged diff.

@@ -34,4 +34,10 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Preserve the row dependency under compression.** Trace downward and upward loops through a one-item counterexample.
 3. **Account for the encoded input.** Relate capacity-table size to the numeric capacity and to its binary length.
 
+### [2.2. Sequence Alignment and Edit Distance](<sections/2. Problem families and limits/2.2. Sequence Alignment and Edit Distance.md>)
+
+1. **Define the operations and the two prefixes.** Derive insertion, deletion and diagonal transitions from alignment columns.
+2. **Trace a minimum-cost witness.** Walk backward with explicit move costs and a deterministic tie policy.
+3. **Run and replay the edit script.** Check distance, complete source consumption and the reconstructed target.
+
 [Back to Algorithm Design](<../README.md>)
