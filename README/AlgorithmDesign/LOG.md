@@ -1267,3 +1267,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked the previous random-index and comparison order lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Enumerated all six three-item shuffle histories and all 12 four-item reservoir histories, with each two-item subset observed twice. Checked repeated values and invalid sample size. Excluding the last eligible reservoir slot failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/2.1 Streaming Contracts and Exact Baselines
+
+- Done: Implemented 13/2.1, bringing the track to 91 of 110 lessons.
+- Research and overlap: [Dean and Ghemawat's combiner example](https://research.google.com/archive/mapreduce-osdi04.pdf#page=8) establishes partitioned exact word counts and the role of associativity. Consulted 2026-12-08. JavaScript Microbenchmark traps calibrates the optional timing mode. Reuse 01/2.4 for partitioned ties and 03/2.4 for the final bounded-ranking alternative.
+- Files touched: Added 13/2.1 and the new section in the domain index. Updated this log.
+- Links fixed / added: Linked previous top k, tie policy and JavaScript benchmark lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Ten published assertions passed. Checked 325 split and ranking cases against direct occurrence counts and reproduced the top-local counterexample. Overwriting instead of adding counts failed as expected. The optional local measurements were 6.61/0.03 ms and 11.47/4.58 ms for counting/ranking at 10 and 10,000 keys respectively, one observation per workload. Inspected promise coverage, required headings, local links and staged diff.

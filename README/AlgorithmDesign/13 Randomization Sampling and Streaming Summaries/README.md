@@ -18,4 +18,12 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Maintain a uniform sample of a growing prefix.** Derive when to replace a reservoir entry.
 3. **Play through the choices.** Verify the two algorithms with a controlled random-index source.
 
+## 2. One pass with bounded state
+
+### [2.1. Streaming Contracts and Exact Baselines](<sections/2. One pass with bounded state/2.1. Streaming Contracts and Exact Baselines.md>)
+
+1. **Specify input passage and identity.** Decide whether duplicates count and whether inputs can be replayed.
+2. **Build and combine the exact baseline.** Retain counts, merge disjoint partitions, and order the top results.
+3. **Measure the cost of the baseline.** Separate event count, key count and reporting cost.
+
 [Back to Algorithm Design](<../README.md>)
