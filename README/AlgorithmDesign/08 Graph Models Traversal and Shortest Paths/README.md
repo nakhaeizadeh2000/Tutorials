@@ -57,4 +57,11 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Derive the graph of time-optimal transitions.** Recover a minimum-leg route among minimum-time routes.
 3. **Validate actual links independently of route construction.** Recalculate path time, link eligibility and unreachable behavior.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route each question to the model that answers it.** Link frontier structures, route objectives, connectivity, flow and Git ancestry.
+2. **Compare one route with simultaneous traffic.** Calculate the shortest trip and a capacity bound on the same small network.
+
 [Back to Algorithm Design](<../README.md>)

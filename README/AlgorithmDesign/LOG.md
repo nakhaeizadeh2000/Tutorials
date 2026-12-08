@@ -1027,3 +1027,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/2.5 and its promises. Updated this log.
 - Links fixed / added: Linked previous weighted search, graph traversal, dependency and contract lessons.
 - Verification: Extracted the three reused modules and the new example, ran them on Node 26.14.0 Linux x64 and matched stdout. Independently checked 500 generated routes and statuses against exhaustive simple open paths. Verified both mentor variants. Applying BFS to all open edges instead of tight ones failed the witness check as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/3.1 Overlaps to avoid
+
+- Done: Implemented 08/3.1 and completed domain 08, bringing the track to 61 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's flow notes](https://algs4.cs.princeton.edu/64maxflow/) establish edge capacities and network-flow questions. The [Git revision manual](https://git-scm.com/docs/gitrevisions) distinguishes selected parents from reachable history. Both consulted 2026-12-08. JavaScript Functions boundaries calibrates owner-specific navigation. Reuse 02 for frontier structures, 08 for routes and dependency paths, and Git for revision mechanics. Route upcoming connectivity and capacity objectives through the track index.
+- Files touched: Added 08/3.1 and the domain's final index entry. Marked domain 08 complete in the track index and updated this log.
+- Links fixed / added: Linked queue, heap, route, dependency and Git explanations.
+- Verification: Ran five independent route, throughput and ancestry assertions on Node 26.14.0 Linux x64. Confirmed nine indexed lessons, their required sections and all local links in the domain and its ancestor indexes. Inspected promise coverage and staged diff.
