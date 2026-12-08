@@ -31,4 +31,12 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Reduce independent chunks.** Compare a serial merge with a tree merge and preserve an associative contract.
 3. **Charge data movement and scheduling.** Use overhead and skew to explain when more workers help.
 
+## 2. Evaluate and ship
+
+### [2.1. Reproducible Benchmarks and Crossover Points](<sections/2. Evaluate and ship/2.1. Reproducible Benchmarks and Crossover Points.md>)
+
+1. **Benchmark one operation contract.** Charge index construction when the request needs it and check every result.
+2. **Measure independent runs across workloads.** Record elapsed time and process peak resident memory.
+3. **Read a crossover within its conditions.** Compare sizes and query distributions without generalizing one run.
+
 [Back to Algorithm Design](<../README.md>)

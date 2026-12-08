@@ -1347,3 +1347,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/1.4 and its promises. Updated this log.
 - Links fixed / added: Linked previous recurrences, partitioned ties and locality.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 400 chunk layouts against exact sums and a dependency-layer reference. Checked both mentor spans and floating-point regrouping. Adding sibling spans failed as expected. Inspected promise coverage, required headings, local links and staged diff. Dependency costs are modeled, with no worker timing claim.
+
+#### 14/2.1 Reproducible Benchmarks and Crossover Points
+
+- Done: Implemented 14/2.1, bringing the track to 101 of 110 lessons.
+- Research and overlap: [Node 26.14.0 process resource usage](https://nodejs.org/dist/v26.14.0/docs/api/process.html#processresourceusage) specifies the maxRSS counter. Consulted 2026-12-08. JavaScript Microbenchmark traps calibrates warmup, result consumption and variation. Reuse 02/2.3 and 14/1.2 for workload and build trade-offs. V8's timing article timed out in this unit and supplies no claim.
+- Files touched: Added 14/2.1 and the evaluate-and-ship section in the domain index. Updated this log.
+- Links fixed / added: Linked previous operation mixes, page transfer crossover and JavaScript benchmarking.
+- Verification: Ran the smoke script and eight independently expected result vectors on Node 26.14.0 Linux x64 and matched stdout. Inverting indexed answers failed as expected. Ran all 120 child trials, verified every output vector and recorded sampled medians, ranges and process peak RSS on an Intel Core i5-8400. For the larger far-or-miss workload, 64 and 128 probes bracketed a median advantage reversal. Inspected promise coverage, required headings, local links and staged diff.
