@@ -1315,3 +1315,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/3.1 and the domain's last index entry. Marked domain 13 complete in the track index and updated this log.
 - Links fixed / added: Linked published exact lookup, string verification, summaries and the production outline.
 - Verification: Ran four independent occurrence, distinct-count and replay assertions on Node 26.14.0 Linux x64. Confirmed all eight domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
+
+#### 14/1.1 External Sorting and K Way Merge
+
+- Done: Started 14 and implemented 14/1.1, bringing the track to 97 of 110 lessons.
+- Research and overlap: [PostgreSQL tuplesort notes](https://doxygen.postgresql.org/tuplesort_8c_source.html) establish runs, balanced merging and buffer locality. Consulted 2026-12-08. JavaScript Reducing and sorting calibrates observable stable ties. Reuse 02/2.2 for the heap and 03/2.1 for merging mechanics.
+- Files touched: Added domain 14 and its first leaf, registered domain navigation and updated this log.
+- Links fixed / added: Linked previous heap, sort and order contracts.
+- Verification: Ran the prior heap and extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 24 real file sorts with an independent grouping oracle, including duplicate keys and UTF-8 records crossing multiple chunks. Checked empty, source and sink failure paths and temporary directory cleanup. Reversing the stable secondary key failed as expected. Inspected promise coverage, required headings, local links and staged diff.
