@@ -26,4 +26,10 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Build and combine the exact baseline.** Retain counts, merge disjoint partitions, and order the top results.
 3. **Measure the cost of the baseline.** Separate event count, key count and reporting cost.
 
+### [2.2. Bloom Filters and Approximate Membership](<sections/2. One pass with bounded state/2.2. Bloom Filters and Approximate Membership.md>)
+
+1. **Read a negative as exclusion.** Derive the membership invariant for insert-only input.
+2. **Observe false positives against a set.** Count errors using a packed bit array and fixed hash configuration.
+3. **Budget for occupancy and verification.** Use capacity estimates and account for downstream lookups.
+
 [Back to Algorithm Design](<../README.md>)

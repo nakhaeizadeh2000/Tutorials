@@ -1275,3 +1275,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/2.1 and the new section in the domain index. Updated this log.
 - Links fixed / added: Linked previous top k, tie policy and JavaScript benchmark lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Ten published assertions passed. Checked 325 split and ranking cases against direct occurrence counts and reproduced the top-local counterexample. Overwriting instead of adding counts failed as expected. The optional local measurements were 6.61/0.03 ms and 11.47/4.58 ms for counting/ranking at 10 and 10,000 keys respectively, one observation per workload. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/2.2 Bloom Filters and Approximate Membership
+
+- Done: Implemented 13/2.2, bringing the track to 92 of 110 lessons.
+- Research and overlap: [Bloom's paper](https://courses.cs.washington.edu/courses/csep521/21wi/readings/bloom_cacm.pdf) establishes the allowable false positive trade-off. [Git commit-graph format](https://git-scm.com/docs/commit-graph-format) shows an applied negative prefilter. Consulted 2026-12-08. JavaScript Holes versus undefined calibrates tracing the evidence behind two outcomes. Reuse 02/1.3 for exact identity and 13/2.1 for contrasting additive merge.
+- Files touched: Added 13/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous hash table, streaming baseline and Git changed-path lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Observed 8 and 1,893 positives among 5,000 known-absent keys in the two configurations. Checked 2,100 inserted-key queries at seven bit widths, all seven OR representations and both mentor bit masks. Toggling instead of setting failed as expected. Inspected promise coverage, required headings, local links and staged diff.
