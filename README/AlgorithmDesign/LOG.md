@@ -1411,3 +1411,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 15/2.1 and the teach-and-review section in the domain index. Updated this log.
 - Links fixed / added: Linked previous greedy counterexamples, matching, approximation and capstone verification.
 - Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Checked 512 small eligibility graphs with the exact reference, independently validated every greedy witness and the half-optimum bound, and checked the equal-degree mentor case. Reversing the tested first-fit order failed the recorded counterexample. Measured nine repetitions per method on the dense fixture and observed 0.054 ms and 23.388 ms medians with identical answers. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 15/2.2 Mentor Assessment and Transfer
+
+- Done: Implemented 15/2.2, bringing the track to 109 of 110 lessons.
+- Research and overlap: [Erickson's interval measure discussion](https://jeffe.cs.illinois.edu/open/klee.html) establishes the static sweep and update distinction. [Carnegie Mellon's assessment guidance](https://www.cmu.edu/teaching/assessment/basics/alignment.html) distinguishes transfer tasks from recall. Consulted 2026-12-08. Reuse 11/2.3, 10/1.2, 13/2.5 and 14/2.2 as technical owners. The revision 2 level assessments supply progression, with original fixtures and feedback.
+- Files touched: Added 15/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous spatial, text, summary and ordering lessons.
+- Verification: Independently checked seven spatial fixtures in Python, including duplicate replay, adjacent ends, moved start and stretched coordinates, and both pattern match vectors. Inspected promise coverage, required headings, local links and staged diff. The published unit is a worked assessment without an executable block.

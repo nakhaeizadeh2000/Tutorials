@@ -33,4 +33,10 @@ different algorithm design.
 2. **Measure behavior after verifying objectives.** Compare first-fit and flow on the same dense fixture.
 3. **Explain the repair in an interview or review.** Cover assumptions, invariants, counterexamples and trade-offs.
 
+### [2.2. Mentor Assessment and Transfer](<sections/2. Teach and review/2.2. Mentor Assessment and Transfer.md>)
+
+1. **Transfer the method to an unfamiliar spatial workload.** State a contract, reference, invariant and changed requirement.
+2. **Evaluate a proposed solution with evidence.** Grade correctness, performance justification and communication separately.
+3. **Repeat with text or streaming data.** Explain which part of the reasoning survives a change of domain.
+
 [Back to Algorithm Design](<../README.md>)
