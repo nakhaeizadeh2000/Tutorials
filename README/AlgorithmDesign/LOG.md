@@ -963,3 +963,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 07/3.1, the domain index entry, and the complete status for domain 07 in the track index. Updated this log.
 - Links fixed / added: Linked the recurrence, interval and string-alignment owners, JavaScript string units and the published outline.
 - Verification: Ran six route-cost and Unicode assertions on Node 26.14.0 Linux x64 and traced the edit cost under the stated unit contract. Confirmed all nine approved domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and the staged diff.
+
+#### 08/1.1 Graph Representation and Implicit Neighbors
+
+- Done: Started 08 and implemented 08/1.1, bringing the track to 53 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's graph notes](https://algs4.cs.princeton.edu/41graph/) compare representation costs and explain model-dependent parallel edges. [Amit Patel's Red Blob Games guide](https://www.redblobgames.com/pathfinding/grids/graphs.html) supplies the implicit-grid neighbor model and contrasts one-way and two-way edges. Consulted both via direct HTTP on 2026-12-08 after web search failed. JavaScript Map operations supplies the API-owner link and examples of workload-driven lookup. Reuse 02/2.3 for build and update trade-offs and Git's ancestry lesson for an existing graph contract.
+- Files touched: Added domain 08 index and 08/1.1, linked the domain from the track index, and updated this log.
+- Links fixed / added: Linked existing structure-selection, JavaScript Map, Git ancestry and dynamic programming lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 200 generated directed edge lists and all open-cell neighbors on 200 generated grids against direct references. Reversing the direction of stored edges failed as expected. Inspected promise coverage, required headings, local links and staged diff.
