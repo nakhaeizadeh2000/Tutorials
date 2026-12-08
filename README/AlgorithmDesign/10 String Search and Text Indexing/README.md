@@ -1,0 +1,16 @@
+# String Search and Text Indexing
+
+Choose comparison units and offset semantics, then decide when
+to scan a sequence or preprocess it for repeated queries.
+Build on [search and ordering](<../03 Search Sorting and Selection/README.md>)
+and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressions/sections/1. String model/1.2. Indexing length and iteration code units vs code points vs graphemes.md>).
+
+## 1. One or several patterns
+
+### [1.1. Text Units Normalization and Offsets](<sections/1. One or several patterns/1.1. Text Units Normalization and Offsets.md>)
+
+1. **Choose the comparison unit for the contract.** Distinguish bytes, UTF-16 units, code points and grapheme clusters.
+2. **Attach original spans to normalized tokens.** Preserve source coordinates while comparing canonical equivalents.
+3. **Run a comparison and slice the original string.** Expose why normalized indices can split an original grapheme.
+
+[Back to Algorithm Design](<../README.md>)

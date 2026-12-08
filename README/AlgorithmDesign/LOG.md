@@ -1099,3 +1099,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/3.1 and the domain's last index entry. Marked domain 09 complete in the track index and updated this log.
 - Links fixed / added: Linked published routing, graph optimization, exchange and exhaustive-search explanations.
 - Verification: Ran three independent worked-fixture and mentor assertions on Node 26.14.0 Linux x64. Confirmed all eight approved domain lessons are indexed with the required numbered sections. Checked all local links on nine domain pages and both ancestor indexes, promise coverage and staged diff.
+
+#### 10/1.1 Text Units Normalization and Offsets
+
+- Done: Started 10 and implemented 10/1.1, bringing the track to 70 of 110 lessons.
+- Research and overlap: [Unicode 17 segmentation](https://www.unicode.org/reports/tr29/tr29-47.html) establishes grapheme boundaries, [normalization](https://www.unicode.org/reports/tr15/tr15-57.html) establishes canonical versus compatibility mappings, and [ECMA-402 2026](https://402.ecma-international.org/13.0/) specifies code-unit segment indices. The [TC39 proposal authors' examples](https://github.com/tc39/proposal-intl-segmenter) motivated an offset trace. Consulted 2026-12-08. JavaScript String units and Transforming retain encoding and API ownership. Reuse 07/2.2 for edit cost and specify source offsets here.
+- Files touched: Added domain 10 index and its first leaf, linked the new domain in the track index and updated this log.
+- Links fixed / added: Linked existing JavaScript representation and normalization and the edit-distance lesson.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and observed ICU 78.3 and Unicode 17.0. Nine published assertions passed and stdout matched. Confirmed 64 constructed source-span cases and the shifted mentor offset. Using normalized token length as the source span failed as expected. Inspected promise coverage, required headings, local links and staged diff.
