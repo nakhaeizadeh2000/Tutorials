@@ -25,4 +25,12 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Compute a critical path in dependency order.** Derive earliest starts and recover a controlling chain.
 3. **Run a project and validate its cycle evidence.** Check the order, a known project duration and directed cycle witnesses.
 
+## 2. Weighted routes
+
+### [2.1. Relaxation and Dijkstra](<sections/2. Weighted routes/2.1. Relaxation and Dijkstra.md>)
+
+1. **Relax a tentative distance.** Lower an upper bound only when a real route achieves the improved score.
+2. **Settle the smallest live candidate.** Justify the nonnegative requirement and skip obsolete heap entries.
+3. **Run a route and inspect the chosen edge.** Check zero costs, parallel edges, unreachable targets and rejected negative weights.
+
 [Back to Algorithm Design](<../README.md>)

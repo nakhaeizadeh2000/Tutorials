@@ -987,3 +987,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous traversal, recurrence and JavaScript cycle semantics.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven published assertions passed. Checked 400 generated graphs against an independent indegree algorithm, validating actual order or cycle edges, and compared scores and witnesses on DAGs against direct path enumeration. Checked the mentor tie. Omitting reversal of the finish list failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/2.1 Relaxation and Dijkstra
+
+- Done: Implemented 08/2.1, bringing the track to 56 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne](https://algs4.cs.princeton.edu/44sp/) establish relaxation and nonnegative settlement. [University of Washington Bothell's algorithm notes](https://mgav-uwb.github.io/UWB-CSS-343-AU26/textbook/graphs/algo-dijkstra.html) explain lazy stale entries with a full trace. [Chin's heap-entry walkthrough](https://wcchin.github.io/dsa-concepts/dijkstra/) clarifies validation of unreachable edges and the extra space for repeated candidates. Consulted 2026-12-08. JavaScript Promise chaining calibrates step-by-step reasoning. Reuse 02/2.2 for heap implementation and 08/1.2–1.3 for hop paths and acyclic evaluation order.
+- Files touched: Added 08/2.1 and the new section in its domain index. Updated this log.
+- Links fixed / added: Linked old heap, BFS and dependency order explanations.
+- Verification: Extracted the exact heap class and new script, added the specified export, and ran them on Node 26.14.0 Linux x64. Seven assertions passed and stdout matched. Compared 400 graphs with repeated edge relaxation and independently verified 2,584 target distances and edge witnesses. Checked equal parallel costs keep the first edge. Disabling detection of the obsolete larger offers failed the stale count. Inspected promise coverage, required headings, local links and staged diff.
