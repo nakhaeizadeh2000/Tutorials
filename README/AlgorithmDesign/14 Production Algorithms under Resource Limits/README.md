@@ -45,4 +45,10 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Bound unresolved data and stop cooperatively.** Return an explicit partial status and release the source.
 3. **Check that reported output is final under the policy.** Exercise late, duplicate, reordered, bounded and cancelled traces.
 
+### [2.3. Safe Substitution and Regression Evidence](<sections/2. Evaluate and ship/2.3. Safe Substitution and Regression Evidence.md>)
+
+1. **Freeze the observable contract.** Include duplicates, misses and the identity of the selected record.
+2. **Replay the same input through both paths.** Inspect disagreements and count resources separately.
+3. **Keep fallback within its own limit.** Expose when neither implementation can finish within the configured budget.
+
 [Back to Algorithm Design](<../README.md>)

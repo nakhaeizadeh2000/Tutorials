@@ -1363,3 +1363,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous streaming counts, moving windows and bounded search.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 100 reordered streams against independent fixed-window grouping. Checked the mentor budget, pre-aborted iterator, regressing watermark, source closure and exact watermark endpoint. Treating an event exactly at a closed window's end test as still admissible failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 14/2.3 Safe Substitution and Regression Evidence
+
+- Done: Implemented 14/2.3, bringing the track to 103 of 110 lessons.
+- Research and overlap: [Google's canary evaluation guidance](https://sre.google/workbook/canarying-releases/), consulted 2026-12-08, connects a limited rollout to observing failure and resource signals. Reuse 01/2.3 for differential tests, 14/2.1 for equal-output benchmark evidence, and 14/2.2 for cutoff semantics. JavaScript Map operations calibrates observable equality and presence cases.
+- Files touched: Added 14/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous testing, benchmarks and bounded processing lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 1,800 snapshot and budget combinations against independent first-ID lookup and bound calculations. Observed the first/last ID mismatch, the seven fallback comparisons and conservative refusal. Permitting an overwrite failed as expected. Inspected promise coverage, required headings, local links and staged diff.
