@@ -1251,3 +1251,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/3.1 and the domain's last index entry. Marked domain 12 complete in the track index and updated this log.
 - Links fixed / added: Linked published pruning, numeric capacity, matching, reductions, flow and solver evidence owners.
 - Verification: Ran six cover, certificate and weighted variation assertions on Node 26.14.0 Linux x64 with extracted prior checkers. Confirmed all seven domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
+
+#### 13/1.1 Random Choices Expected Work and Failure Probability
+
+- Done: Started 13 and implemented 13/1.1, bringing the track to 89 of 110 lessons.
+- Research and overlap: [Pishro-Nik's geometric distribution lesson](https://www.probabilitycourse.com/chapter3/3_1_5_special_discrete_distr.php) establishes the independent tail and mean. [Lemire's modulo reduction note](https://lemire.me/blog/2016/06/27/a-fast-alternative-to-the-modulo-reduction/) establishes the rejection trade-off. Consulted 2026-12-08. JavaScript Randomness gives the existing source and integer-draw context; the lesson uses it for calibration and teaches the different policies for an exhausted probe budget. Reuse 01/2.2 for expected-cost terminology.
+- Files touched: Added domain 13 and its first leaf, registered domain navigation and updated this log.
+- Links fixed / added: Linked previous expected analysis and JavaScript random APIs.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Seven assertions passed. Checked seven additional boundary and probability assertions, the cap-zero case, and the equal preimage counts at all 256 sizes in a reduced word model. Omitting rejection failed the published excess-word case. Inspected promise coverage, required headings, local links and staged diff.
