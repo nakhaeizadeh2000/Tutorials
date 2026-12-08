@@ -33,4 +33,10 @@ and [search and ordering](<../03 Search Sorting and Selection/README.md>).
 2. **Maintain an outside chain with a stack.** Derive the monotone-chain pop rule from orientation.
 3. **Run a hull with duplicates and collinear points.** Return corner vertices and check boundary policy.
 
+### [2.3. Sweep Line and Event Ordering](<sections/2. Geometry and sweeps/2.3. Sweep Line and Event Ordering.md>)
+
+1. **Accumulate length only between events.** Count each covered gap once.
+2. **Decide which count applies at a tied coordinate.** Distinguish closed and half-open peaks.
+3. **Run a touching example under both policies.** Verify overlap, point intervals and disjoint gaps.
+
 [Back to Algorithm Design](<../README.md>)

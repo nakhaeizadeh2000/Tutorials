@@ -1179,3 +1179,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 11/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked orientation and order contracts.
 - Verification: Extracted the prior exact turn functions and the hull script, then ran them on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed. Checked 500 generated hulls against independent gift wrapping and independently validated supporting sides for nondegenerate hulls. Keeping collinear points with a strict pop condition failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 11/2.3 Sweep Line and Event Ordering
+
+- Done: Implemented 11/2.3, bringing the track to 80 of 110 lessons.
+- Research and overlap: [Erickson's Klee measure note](https://jeffe.web.engr.illinois.edu/open/klee.html) establishes the static sweep and dynamic extension boundary. [The specialist interval union guide](https://cp-algorithms.com/geometry/length-of-segments-union.html) supports the active-gap invariant. Consulted 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of changing update order. Reuse 04/2.1 for discrete deltas and 06/1.1 for half-open scheduling; own runtime-independent point-versus-gap semantics here.
+- Files touched: Added 11/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked discrete range updates and interval scheduling.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five assertions passed. Checked 1,000 generated interval-policy results against direct point and open-unit-gap coverage and verified the mentor variants. Applying after-ends counting to the closed case failed as expected. Inspected promise coverage, required headings, local links and staged diff.
