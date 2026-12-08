@@ -51,4 +51,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Explain what consistency buys.** Derive adjusted edge costs and trace a reopening.
 3. **Run a route that needs reopening.** Compare admissible estimates and expose an overestimate with a small counterexample.
 
+### [2.5. Routing and Dependency Review](<sections/2. Weighted routes/2.5. Routing and Dependency Review.md>)
+
+1. **Write the feasibility and objective checks.** Separate available links, time and the fewer-legs tie policy.
+2. **Derive the graph of time-optimal transitions.** Recover a minimum-leg route among minimum-time routes.
+3. **Validate actual links independently of route construction.** Recalculate path time, link eligibility and unreachable behavior.
+
 [Back to Algorithm Design](<../README.md>)

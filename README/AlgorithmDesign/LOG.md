@@ -1019,3 +1019,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/2.4 and its promises. Updated this log.
 - Links fixed / added: Linked prior Dijkstra and implicit graph lessons.
 - Verification: Extracted the heap, route reconstruction and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 1,000 routes under consistent and varied admissible estimates against Dijkstra, validating their edge witnesses. Checked the mentor's adjusted costs. A fixed closed-set mutation failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/2.5 Routing and Dependency Review
+
+- Done: Implemented 08/2.5, bringing the track to 60 of 110 lessons.
+- Research and overlap: [University of Washington Bothell's algorithm notes](https://mgav-uwb.github.io/UWB-CSS-343-AU26/textbook/graphs/algo-dijkstra.html) establish labels and edge relaxation. The lab combines tight edges with the BFS argument from [Sedgewick and Wayne's graph notes](https://algs4.cs.princeton.edu/41graph/) and proves the secondary result in place. NetworkX's current hidden-edge example timed out and is not relied on. JavaScript Promise chaining calibrates review by tracing consequences of each stage. Reuse 08/1.2 for minimum hops, 08/2.1 for minimum time and 01/2.4 for explicit secondary ordering.
+- Files touched: Added 08/2.5 and its promises. Updated this log.
+- Links fixed / added: Linked previous weighted search, graph traversal, dependency and contract lessons.
+- Verification: Extracted the three reused modules and the new example, ran them on Node 26.14.0 Linux x64 and matched stdout. Independently checked 500 generated routes and statuses against exhaustive simple open paths. Verified both mentor variants. Applying BFS to all open edges instead of tight ones failed the witness check as expected. Inspected promise coverage, required headings, local links and staged diff.
