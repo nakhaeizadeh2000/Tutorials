@@ -1379,3 +1379,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/3.1 and the domain's last index entry. Marked domain 14 complete in the track index and updated this log.
 - Links fixed / added: Linked previous merge, sketches, bounded processing, benchmarking, substitution and JavaScript diagnostics.
 - Verification: Independently checked five temporary-traffic totals for the original and skewed runs using a Python layer model. Confirmed all eight domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.
+
+#### 15/1.1 Planner Contract and Exhaustive Reference
+
+- Done: Started 15 and implemented 15/1.1, bringing the track to 105 of 110 lessons.
+- Research and overlap: [Princeton's critical-path model](https://algs4.cs.princeton.edu/44sp/) establishes the precedence-only finish. Consulted 2026-12-08. The OR-Tools scheduling page returned 403 during this unit; use the approved fixed-window model and existing matching lesson for the separate assignment contract. JavaScript Promise chaining calibrates causal tracing. Reuse 01/1.2 for the oracle role, 05/2.1 for exhaustive search and 08/1.3 for paths and cycle evidence.
+- Files touched: Added domain 15 and its first leaf, registered domain navigation and updated this log.
+- Links fixed / added: Linked previous reference, backtracking and dependency lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 192 tiny eligibility matrices and widths against exhaustive edge subsets and verified both mentor widths and the oracle cap. Allowing repeated workers failed the published witness. Inspected promise coverage, required headings, local links and staged diff.
