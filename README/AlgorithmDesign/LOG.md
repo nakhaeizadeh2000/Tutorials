@@ -995,3 +995,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/2.1 and the new section in its domain index. Updated this log.
 - Links fixed / added: Linked old heap, BFS and dependency order explanations.
 - Verification: Extracted the exact heap class and new script, added the specified export, and ran them on Node 26.14.0 Linux x64. Seven assertions passed and stdout matched. Compared 400 graphs with repeated edge relaxation and independently verified 2,584 target distances and edge witnesses. Checked equal parallel costs keep the first edge. Disabling detection of the obsolete larger offers failed the stale count. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 08/2.2 Bellman Ford and Negative Cycles
+
+- Done: Implemented 08/2.2, bringing the track to 57 of 110 lessons.
+- Research and overlap: [Erickson's single-source shortest paths chapter](https://courses.grainger.illinois.edu/cs374al1/sp2025/notes/08-sssp.pdf) derives the round bound. [Sedgewick and Wayne](https://algs4.cs.princeton.edu/44sp/) supply the condition for finite answers and contrast single-source detection with an unreachable cycle. Sources consulted on 2026-12-08. JavaScript Promise chaining calibrates tracing the consequences of preserving or altering a propagation step. Reuse 08/2.1 for relaxation and 08/1.3 for acyclic order.
+- Files touched: Added 08/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked prior Dijkstra and dependency-order explanations.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Four published assertions passed. Checked 400 graphs against independent enumeration of simple paths and simple negative cycles. The mentor's forward and reversed links produced the predicted results. Omitting propagation beyond the initial affected seeds failed on a downstream target. Inspected promise coverage, required headings, local links and staged diff.

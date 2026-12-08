@@ -33,4 +33,10 @@ and [state dependencies and reconstruction](<../07 Dynamic Programming and Recon
 2. **Settle the smallest live candidate.** Justify the nonnegative requirement and skip obsolete heap entries.
 3. **Run a route and inspect the chosen edge.** Check zero costs, parallel edges, unreachable targets and rejected negative weights.
 
+### [2.2. Bellman Ford and Negative Cycles](<sections/2. Weighted routes/2.2. Bellman Ford and Negative Cycles.md>)
+
+1. **Bound the number of rounds for finite answers.** Relate repeated relaxation to simple paths.
+2. **Find affected targets after the last round.** Propagate unbounded costs only to reachable descendants.
+3. **Run a graph with all three outcomes.** Check signed edges, finite and unreachable labels, and negative cycles.
+
 [Back to Algorithm Design](<../README.md>)
