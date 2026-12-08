@@ -1395,3 +1395,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 15/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous dependency, flow, assignment and lower-bound lessons and the capstone reference.
 - Verification: Ran the prior modules and extracted example on Node 26.14.0 Linux x64 and matched stdout. Checked 300 generated assignments against the tiny oracle, shuffled input order, and compared dependency lower bounds with an independent forward calculation. Checked empty, missing prerequisite and both cost examples. Ignoring skills failed the published witness case. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 15/1.3 Planner Verification and Workload Evidence
+
+- Done: Implemented 15/1.3, bringing the track to 107 of 110 lessons.
+- Research and overlap: [Node 26.14.0 performance hooks](https://nodejs.org/dist/v26.14.0/docs/api/perf_hooks.html#performancenow) establishes the elapsed clock. Use the already consulted OR-Tools CP-SAT status model and published 12/2.3 bounds for the cutoff distinction. JavaScript benchmark traps calibrates evidence claims. Reuse 01/2.3, 14/2.1 and the two earlier planner modules.
+- Files touched: Added 15/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous testing, benchmarks, cutoff and planner lessons.
+- Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Checked all 64 small eligibility graphs against the oracle and verified witnesses independently. Checked dense known optima at 16, 64 and 128 jobs, four sparse variants, exact and one-below pair caps and cycle certificates. Ignoring duplicate workers failed as expected. Measured five dense samples per size with medians 0.51, 4.36 and 18.95 ms on the recorded host. Inspected promise coverage, required headings, local links and staged diff.

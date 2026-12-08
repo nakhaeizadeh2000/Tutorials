@@ -19,4 +19,10 @@ different algorithm design.
 2. **Optimize one ready snapshot.** Build a matching network and recover assigned IDs.
 3. **Revisit the model when requirements change.** Distinguish pair costs and cross-window constraints from cardinality.
 
+### [1.3. Planner Verification and Workload Evidence](<sections/1. Design and build/1.3. Planner Verification and Workload Evidence.md>)
+
+1. **Check feasibility independently of the optimizer.** Verify assignments, dependency paths and cycle edges from the original records.
+2. **Compare exact scores and stress dense inputs.** Check tiny cases exhaustively and measure known optima at larger sizes.
+3. **Return an honest resource-limited result.** Reject a matrix beyond its pair cap and report bounds without claiming optimality.
+
 [Back to Algorithm Design](<../README.md>)
