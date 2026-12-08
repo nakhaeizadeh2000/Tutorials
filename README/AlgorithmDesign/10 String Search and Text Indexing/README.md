@@ -19,4 +19,10 @@ and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressio
 2. **Carry the same invariant across chunks.** Preserve overlapping matches and global token positions.
 3. **Run a direct scan and compare every hit.** Verify the prefix matcher on multiple chunk splits.
 
+### [1.3. Rolling Hashes and Verified Matches](<sections/1. One or several patterns/1.3. Rolling Hashes and Verified Matches.md>)
+
+1. **Update a polynomial fingerprint in constant work.** Remove the outgoing byte and append the incoming one.
+2. **Verify the candidates and observe a collision.** Check actual bytes before reporting a match.
+3. **Run a byte search with explicit arithmetic limits.** Verify overlaps, byte offsets and chosen numeric bounds.
+
 [Back to Algorithm Design](<../README.md>)

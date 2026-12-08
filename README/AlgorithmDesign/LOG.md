@@ -1115,3 +1115,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 10/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked existing text-unit mapping and native search APIs.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 111,166 binary text, pattern and split combinations against direct prefix checks, plus the mentor mismatch and a pretokenized Unicode case. Resetting after a hit failed on an overlap as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 10/1.3 Rolling Hashes and Verified Matches
+
+- Done: Implemented 10/1.3, bringing the track to 72 of 110 lessons.
+- Research and overlap: [Princeton's verified Rabin–Karp implementation](https://algs4.cs.princeton.edu/53substring/RabinKarp.java.html) supports the remove-shift-append formula and exact verification. [The specialist prefix-hash guide](https://cp-algorithms.com/string/rabin-karp.html) provides a contrast with candidate-only comparisons. The historical IBM publication listing was inaccessible. Consulted the available resources on 2026-12-08. JavaScript Safe integers calibrates explicit limits. Reuse 10/1.1 for offsets, 10/1.2 for exact search and 02/1.3 for collision and identity terminology.
+- Files touched: Added 10/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous text-unit, exact matching and hash-table lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five published assertions passed. Checked 500 byte searches against direct byte equality and independently rebuilt BigInt polynomials for every window. Checked the mentor modulus. Accepting equal hashes without validation failed on the deliberate collision. Inspected promise coverage, required headings, local links and staged diff.
