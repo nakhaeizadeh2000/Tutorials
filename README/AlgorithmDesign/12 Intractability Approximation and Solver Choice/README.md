@@ -25,4 +25,12 @@ and [graph objectives](<../09 Connectivity Spanning Trees Matching and Flow/READ
 2. **Separate graph size from the budget.** Bound the search depth and work using the parameter.
 3. **Run a branching witness and check it independently.** Verify successes, exhausted budgets and a large low-budget fixture.
 
+## 2. Guarantees and practical choices
+
+### [2.1. Approximation Ratios and Counterexamples](<sections/2. Guarantees and practical choices/2.1. Approximation Ratios and Counterexamples.md>)
+
+1. **Find a lower bound from disjoint edges.** Derive the factor-two guarantee for unweighted vertex cover.
+2. **Use an example to expose what the proof permits.** Show tightness and a weighted counterexample.
+3. **Run a cover and verify its two bounds.** Check feasibility, matching disjointness and the optimum on tiny inputs.
+
 [Back to Algorithm Design](<../README.md>)

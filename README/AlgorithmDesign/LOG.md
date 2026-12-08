@@ -1219,3 +1219,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 12/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous backtracking and cover verification.
 - Verification: Extracted the prior cover reference and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed, including a 10,000-edge star. Checked 400 graphs across all admissible budgets against exhaustive cover answers, confirmed each witness and call bound, and checked both mentor budgets. Trying only the first endpoint failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 12/2.1 Approximation Ratios and Counterexamples
+
+- Done: Implemented 12/2.1, bringing the track to 85 of 110 lessons.
+- Research and overlap: [MIT 6.046J](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/a4a7f356ba3e65a00ad2bdcfed6e0f35_MIT6_046JS15_lec17.pdf#page=2) and [David Mount's approximation lecture](https://www.cs.umd.edu/class/spring2025/cmsc451-0101/Lects/lect20-apx-vc-tsp.pdf#page=3) establish the disjoint-edges lower bound and maximal-matching construction. Consulted 2026-12-08. JavaScript Holes versus undefined calibrates paired examples that differ in one condition. Reuse 12/1.1 and 12/1.3 for exact cover checks and 09/2.2 for the maximum-matching distinction.
+- Files touched: Added 12/2.1 and its promises. Updated this log.
+- Links fixed / added: Linked previous parameterized cover and matching lessons.
+- Verification: Extracted the prior cover reference and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Twelve assertions passed. Checked 400 graphs for feasible covers, disjoint lower bounds and the proved ratio against exhaustive search. Confirmed the weighted and mentor counterexamples. Selecting only one endpoint per matched edge failed as expected. Inspected promise coverage, required headings, local links and staged diff.
