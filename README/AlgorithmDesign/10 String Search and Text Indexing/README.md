@@ -13,4 +13,10 @@ and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressio
 2. **Attach original spans to normalized tokens.** Preserve source coordinates while comparing canonical equivalents.
 3. **Run a comparison and slice the original string.** Expose why normalized indices can split an original grapheme.
 
+### [1.2. Exact Matching and Prefix Functions](<sections/1. One or several patterns/1.2. Exact Matching and Prefix Functions.md>)
+
+1. **Find the proper prefix that can be reused.** Derive border lengths and the fallback table.
+2. **Carry the same invariant across chunks.** Preserve overlapping matches and global token positions.
+3. **Run a direct scan and compare every hit.** Verify the prefix matcher on multiple chunk splits.
+
 [Back to Algorithm Design](<../README.md>)

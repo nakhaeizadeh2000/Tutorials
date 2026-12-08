@@ -1107,3 +1107,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 10 index and its first leaf, linked the new domain in the track index and updated this log.
 - Links fixed / added: Linked existing JavaScript representation and normalization and the edit-distance lesson.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and observed ICU 78.3 and Unicode 17.0. Nine published assertions passed and stdout matched. Confirmed 64 constructed source-span cases and the shifted mentor offset. Using normalized token length as the source span failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 10/1.2 Exact Matching and Prefix Functions
+
+- Done: Implemented 10/1.2, bringing the track to 71 of 110 lessons.
+- Research and overlap: [The original KMP paper](https://www.cin.ufpe.br/~paguso/courses/if767/bib/KMP_1977.pdf) establishes exact search without backing up in the text. [Charras and Lecroq's pattern matching notes](https://www-igm.univ-mlv.fr/~lecroq/string/node8.html) illustrate border shifts and use a stronger failure table than the plain prefix table taught here. Consulted 2026-12-08. JavaScript searching and testing retains native API semantics. Reuse 10/1.1 for source units and reflect its distinction between token and raw-text boundaries.
+- Files touched: Added 10/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked existing text-unit mapping and native search APIs.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 111,104 binary text, pattern and split combinations against direct prefix checks, plus the mentor mismatch and a pretokenized Unicode case. Resetting after a hit failed on an overlap as expected. Inspected promise coverage, required headings, local links and staged diff.
