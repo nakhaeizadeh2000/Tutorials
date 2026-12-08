@@ -1171,3 +1171,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 11/2.1 and the new geometry section. Updated this log.
 - Links fixed / added: Linked numeric representation and input contracts.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Nine assertions passed, including Number zero versus exact determinant one. Checked 1,500 pairs against an exact parametric reference, confirmed symmetry after reversing endpoints or swapping segments, and checked three mentor cases. Removing the collinear bounding check failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 11/2.2 Convex Hull and Degenerate Inputs
+
+- Done: Implemented 11/2.2, bringing the track to 79 of 110 lessons.
+- Research and overlap: [Carleton computational geometry notes](https://people.scs.carleton.ca/~michiel/lecturenotes/ALGGEOM/convexhull.pdf) establish the chained hull scan and lexicographic extremes. [DGtal hull documentation](https://www.dgtal.org/doc/2.2/moduleHull2D.html) documents Andrew's method in a real geometry library. [The specialist convex-hull guide](https://cp-algorithms.com/geometry/convex-hull.html) highlights the output-policy difference for collinear cases. Consulted 2026-12-08. JavaScript Reducing and sorting calibrates lexicographic ties. Reuse 11/2.1 for exact orientation and 03/1.3 for comparator reasoning.
+- Files touched: Added 11/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked orientation and order contracts.
+- Verification: Extracted the prior exact turn functions and the hull script, then ran them on Node 26.14.0 Linux x64 and matched stdout. Six assertions passed. Checked 500 generated hulls against independent gift wrapping and independently validated supporting sides for nondegenerate hulls. Keeping collinear points with a strict pop condition failed as expected. Inspected promise coverage, required headings, local links and staged diff.

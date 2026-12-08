@@ -27,4 +27,10 @@ and [search and ordering](<../03 Search Sorting and Selection/README.md>).
 2. **Separate strict crossing from boundary contact.** Handle closed endpoints, collinear overlap and point segments.
 3. **Run exact integer predicates and the rounded failure.** Check the geometry with BigInt and compare the Number result.
 
+### [2.2. Convex Hull and Degenerate Inputs](<sections/2. Geometry and sweeps/2.2. Convex Hull and Degenerate Inputs.md>)
+
+1. **Fix the output when there is no polygon.** Handle duplicate, collinear, empty and two-point inputs.
+2. **Maintain an outside chain with a stack.** Derive the monotone-chain pop rule from orientation.
+3. **Run a hull with duplicates and collinear points.** Return corner vertices and check boundary policy.
+
 [Back to Algorithm Design](<../README.md>)
