@@ -1387,3 +1387,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added domain 15 and its first leaf, registered domain navigation and updated this log.
 - Links fixed / added: Linked previous reference, backtracking and dependency lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 192 tiny eligibility matrices and widths against exhaustive edge subsets and verified both mentor widths and the oracle cap. Allowing repeated workers failed the published witness. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 15/1.2 Planner Algorithms and Changing Requirements
+
+- Done: Implemented 15/1.2, bringing the track to 106 of 110 lessons.
+- Research and overlap: [Princeton's maximum flow notes](https://algs4.cs.princeton.edu/64maxflow/) establish the matching reduction. [OR-Tools' minimum-cost assignment model](https://developers.google.com/optimization/flow/assignment_min_cost_flow) documents pair cost and capacity. Consulted 2026-12-08. JavaScript Promise chaining calibrates causal example traces. Reuse 08/1.3, 09/2.1, 09/2.2 and 15/1.1 declarations.
+- Files touched: Added 15/1.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous dependency, flow, assignment and lower-bound lessons and the capstone reference.
+- Verification: Ran the prior modules and extracted example on Node 26.14.0 Linux x64 and matched stdout. Checked 300 generated assignments against the tiny oracle, shuffled input order, and compared dependency lower bounds with an independent forward calculation. Checked empty, missing prerequisite and both cost examples. Ignoring skills failed the published witness case. Inspected promise coverage, required headings, local links and staged diff.
