@@ -25,4 +25,12 @@ and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressio
 2. **Verify the candidates and observe a collision.** Check actual bytes before reporting a match.
 3. **Run a byte search with explicit arithmetic limits.** Verify overlaps, byte offsets and chosen numeric bounds.
 
+## 2. Repeated queries
+
+### [2.1. Tries and Multi Pattern Search](<sections/2. Repeated queries/2.1. Tries and Multi Pattern Search.md>)
+
+1. **Share the dictionary prefixes.** Distinguish a trie prefix from a complete pattern.
+2. **Follow failure links and report terminal suffixes.** Recover overlapping and nested matches in one scan.
+3. **Run a prefix query and a multi-pattern scan.** Verify suffix outputs, duplicate IDs and token ranges.
+
 [Back to Algorithm Design](<../README.md>)

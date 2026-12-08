@@ -1123,3 +1123,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 10/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous text-unit, exact matching and hash-table lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Five published assertions passed. Checked 500 byte searches against direct byte equality and independently rebuilt BigInt polynomials for every window. Checked the mentor modulus. Accepting equal hashes without validation failed on the deliberate collision. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 10/2.1 Tries and Multi Pattern Search
+
+- Done: Implemented 10/2.1, bringing the track to 73 of 110 lessons.
+- Research and overlap: [The specialist Aho–Corasick guide](https://cp-algorithms.com/string/aho_corasick.html) supports breadth-first failure construction and links to terminal suffixes. The original paper's DOI did not open. Consulted the available guide on 2026-12-08. JavaScript Map operations retains API ownership. Reuse 10/1.2 for single-pattern fallback and 10/1.1 for token ranges. The sparse implementation accounts for fallback during construction rather than using a dense table bound.
+- Files touched: Added 10/2.1 and the repeated-queries section in the domain index. Updated this log.
+- Links fixed / added: Linked previous prefix matching, sparse hash lookup and source-offset lessons.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 500 dictionary and text pairs against direct suffix matching at each end, including whole-prefix probes. Checked the mentor's nested patterns. Dropping terminal suffix links failed as expected. Inspected promise coverage, required headings, local links and staged diff.
