@@ -1403,3 +1403,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 15/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous testing, benchmarks, cutoff and planner lessons.
 - Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Checked all 64 small eligibility graphs against the oracle and verified witnesses independently. Checked dense known optima at 16, 64 and 128 jobs, four sparse variants, exact and one-below pair caps and cycle certificates. Ignoring duplicate workers failed as expected. Measured five dense samples per size with medians 0.51, 4.36 and 18.95 ms on the recorded host. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 15/2.1 Algorithm Design Review and Interview Reasoning
+
+- Done: Implemented 15/2.1, bringing the track to 108 of 110 lessons.
+- Research and overlap: [Goemans's matching notes](https://math.mit.edu/~goemans/18433S13/matching-notes.pdf#page=3), consulted 2026-12-08, establish augmentation and recovery. JavaScript Promise chaining calibrates causal explanation. Reuse 06/1.3, 09/2.2, 12/2.1 and the capstone fixture for greedy claims, augmentations and evidence.
+- Files touched: Added 15/2.1 and the teach-and-review section in the domain index. Updated this log.
+- Links fixed / added: Linked previous greedy counterexamples, matching, approximation and capstone verification.
+- Verification: Ran the prior modules and extracted lab on Node 26.14.0 Linux x64 and matched stdout. Checked 512 small eligibility graphs with the exact reference, independently validated every greedy witness and the half-optimum bound, and checked the equal-degree mentor case. Reversing the tested first-fit order failed the recorded counterexample. Measured nine repetitions per method on the dense fixture and observed 0.054 ms and 23.388 ms medians with identical answers. Inspected promise coverage, required headings, local links and staged diff.

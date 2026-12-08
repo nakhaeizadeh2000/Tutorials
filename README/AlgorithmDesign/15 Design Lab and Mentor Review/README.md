@@ -25,4 +25,12 @@ different algorithm design.
 2. **Compare exact scores and stress dense inputs.** Check tiny cases exhaustively and measure known optima at larger sizes.
 3. **Return an honest resource-limited result.** Reject a matrix beyond its pair cap and report bounds without claiming optimality.
 
+## 2. Teach and review
+
+### [2.1. Algorithm Design Review and Interview Reasoning](<sections/2. Teach and review/2.1. Algorithm Design Review and Interview Reasoning.md>)
+
+1. **Review the claim against the contract.** Refute the first-fit optimum claim with a minimal eligibility pattern.
+2. **Measure behavior after verifying objectives.** Compare first-fit and flow on the same dense fixture.
+3. **Explain the repair in an interview or review.** Cover assumptions, invariants, counterexamples and trade-offs.
+
 [Back to Algorithm Design](<../README.md>)
