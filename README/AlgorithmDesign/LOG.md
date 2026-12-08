@@ -1419,3 +1419,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 15/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous spatial, text, summary and ordering lessons.
 - Verification: Independently checked seven spatial fixtures in Python, including duplicate replay, adjacent ends, moved start and stretched coordinates, and both pattern match vectors. Inspected promise coverage, required headings, local links and staged diff. The published unit is a worked assessment without an executable block.
+
+#### 15/3.1 Overlaps to avoid
+
+- Done: Implemented 15/3.1 and completed domain 15, bringing the track to 110 of 110 lessons.
+- Research and overlap: Reuse the published dependency, matching, cutoff and benchmark guides for their respective decisions. [Git bisect documentation](https://git-scm.com/docs/git-bisect), consulted 2026-12-08, establishes reproducible revision diagnosis. JavaScript Functions boundaries calibrates owner-specific navigation, and the existing testing and profiling guides own tool usage.
+- Files touched: Added 15/3.1 and the domain's last index entry. Marked the track and final domain complete in their ancestor indexes and aligned the status labels for previously completed domains 05–06. Updated this log.
+- Links fixed / added: Linked published algorithm, capstone, Git and JavaScript tool owners.
+- Verification: Ran the previous planner modules and checked the worker shortage, changed widths, available pairs, witnesses and unchanged lower bound on Node 26.14.0 Linux x64. Confirmed all six domain lessons and all 110 track leaves are indexed, required headings appear in order and all checked local links resolve. Inspected promise coverage and staged diff.

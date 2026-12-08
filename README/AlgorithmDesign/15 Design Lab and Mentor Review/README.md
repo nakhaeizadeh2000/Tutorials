@@ -39,4 +39,11 @@ different algorithm design.
 2. **Evaluate a proposed solution with evidence.** Grade correctness, performance justification and communication separately.
 3. **Repeat with text or streaming data.** Explain which part of the reasoning survives a change of domain.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Route each planner decision to its algorithm.** Find the owner of the dependency, assignment, budget and verification contracts.
+2. **Diagnose a change by the evidence it leaves.** Choose a witness check, benchmark or Git investigation for the observed failure.
+
 [Back to Algorithm Design](<../README.md>)
