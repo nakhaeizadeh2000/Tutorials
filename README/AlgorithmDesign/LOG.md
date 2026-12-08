@@ -1051,3 +1051,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 09/1.2 and its promises. Updated this log.
 - Links fixed / added: Linked existing topological ordering and disjoint-set explanations.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Eight assertions passed. Checked 400 generated graphs by comparing every component relation with mutual reachability and verifying all condensed edges and topological order. Checked both mentor variants. Consuming finish order without reversing it failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 09/1.3 Bridges and Articulation Points
+
+- Done: Implemented 09/1.3, bringing the track to 64 of 110 lessons.
+- Research and overlap: [Princeton's bridge code](https://algs4.cs.princeton.edu/41graph/Bridge.java.html) establishes the discovery and low-value calculation for its graph model. [The specialist articulation guide](https://cp-algorithms.com/graph/cutpoints.html) supplies the equality and DFS-root conditions. The companion bridge guide timed out. Consulted the available sources on 2026-12-08. JavaScript Recursion stacks calibrates the bounded-depth discussion. Keep DFS frames in 08/1.2 and distinguish insertion-only union–find in 09/1.1. The lab tests parallel edges by identity.
+- Files touched: Added 09/1.3 and its promises. Updated this log.
+- Links fixed / added: Linked graph traversal and incremental connectivity.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Four published assertions passed. Checked 400 generated multigraphs by recomputing connected components for every separate edge and vertex deletion. Checked both mentor variants. Applying the articulation equality rule to bridges failed as expected. Inspected promise coverage, required headings, local links and staged diff.

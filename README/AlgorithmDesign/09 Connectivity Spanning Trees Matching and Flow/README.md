@@ -19,4 +19,10 @@ and [greedy proofs](<../06 Greedy Algorithms and Proofs/README.md>).
 2. **Use finish order to isolate the next component.** Justify the direction and start order of both traversals.
 3. **Run both passes and build the condensed graph.** Check group labels, isolated vertices and duplicate suppression.
 
+### [1.3. Bridges and Articulation Points](<sections/1. Connectivity and spanning structures/1.3. Bridges and Articulation Points.md>)
+
+1. **Track whether a DFS subtree has another exit.** Derive low-link values and the edge-removal test.
+2. **Use a different boundary for vertex removal.** Explain equality and the separate root rule.
+3. **Run a graph with parallel edges and two root cases.** Keep edge identity and compare against isolated failure scenarios.
+
 [Back to Algorithm Design](<../README.md>)
