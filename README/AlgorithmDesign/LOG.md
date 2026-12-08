@@ -1035,3 +1035,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 08/3.1 and the domain's final index entry. Marked domain 08 complete in the track index and updated this log.
 - Links fixed / added: Linked queue, heap, route, dependency and Git explanations.
 - Verification: Ran five independent route, throughput and ancestry assertions on Node 26.14.0 Linux x64. Confirmed nine indexed lessons, their required sections and all local links in the domain and its ancestor indexes. Inspected promise coverage and staged diff.
+
+#### 09/1.1 Disjoint Set Union
+
+- Done: Started 09 and implemented 09/1.1, bringing the track to 62 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's dynamic connectivity chapter](https://algs4.cs.princeton.edu/15uf/) distinguishes incremental and fully dynamic connectivity. [Princeton's union–find analysis slides](https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/UnionFind-2x2.pdf#page=15) state the Tarjan–van Leeuwen bound for weighting and compression. Consulted 2026-12-08. JavaScript collection performance calibrates workload comparisons without copying engine-specific details. Retain the graph path algorithm in 08/1.2 and use 01/2.2 for amortized terminology.
+- Files touched: Added domain 09 index and 09/1.1, linked the domain from the track index and updated this log.
+- Links fixed / added: Linked existing graph traversal and amortized analysis explanations.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Eleven published assertions passed. Checked 5,000 mixed steps against independent graph traversal, including observed component sizes and counts, plus the mentor's deletion cases. Dropping size accumulation failed as expected. Inspected promise coverage, required headings, local links and staged diff.
