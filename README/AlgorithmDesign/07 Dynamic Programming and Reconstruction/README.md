@@ -58,4 +58,11 @@ and [greedy proofs and counterexamples](<../06 Greedy Algorithms and Proofs/READ
 2. **Repair the memoization key against an oracle.** Expose the history collision and add the budget to the state.
 3. **Compress across budgets after checking the recurrence.** Preserve both dependency rows and account for witness retention.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Find the lesson that owns the decision.** Route state design, recursion, graph algorithms and text representation to their explanations.
+2. **Change the dependencies or change the input units.** Diagnose what changed in a route and an editing example.
+
 [Back to Algorithm Design](<../README.md>)

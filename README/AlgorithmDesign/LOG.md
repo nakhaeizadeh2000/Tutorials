@@ -955,3 +955,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 07/2.5 and its promises. Updated this log.
 - Links fixed / added: Linked the existing proof, fixtures, predecessor, independent testing, and memoization owners.
 - Verification: Extracted the three reused modules and the lab. Ran them on Node 26.14.0 Linux x64 and matched stdout. Twenty published assertions passed, including the observed overestimate of 19 with a prefix-only key and the corrected value of 17. Compared 2,200 generated workload-and-cap combinations against exhaustive search. Reading a newly written current-budget score during a take failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 07/3.1 Overlaps to avoid
+
+- Done: Implemented 07/3.1 and completed domain 07, bringing the track to 52 of 110 lessons.
+- Research and overlap: [Sedgewick and Wayne's shortest-path notes](https://algs4.cs.princeton.edu/44sp/) distinguish nonnegative weighted routing from processing an acyclic order. [Unicode segmentation 17.0](https://www.unicode.org/reports/tr29/tr29-47.html) distinguishes grapheme boundaries from equality rules. The published Unicode normalization specification already consulted in session 1 supplies the canonical equivalence contract. JavaScript Functions boundaries calibrates routing learners to an existing owner. Use precise local links for recursion and string units and the track index for the approved graph and text domains.
+- Files touched: Added 07/3.1, the domain index entry, and the complete status for domain 07 in the track index. Updated this log.
+- Links fixed / added: Linked the recurrence, interval and string-alignment owners, JavaScript string units and the published outline.
+- Verification: Ran six route-cost and Unicode assertions on Node 26.14.0 Linux x64 and traced the edit cost under the stated unit contract. Confirmed all nine approved domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and the staged diff.
