@@ -1283,3 +1283,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 13/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous hash table, streaming baseline and Git changed-path lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Observed 8 and 1,893 positives among 5,000 known-absent keys in the two configurations. Checked 2,100 inserted-key queries at seven bit widths, all seven OR representations and both mentor bit masks. Toggling instead of setting failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 13/2.3 Count Min and Heavy Hitter Candidates
+
+- Done: Implemented 13/2.3, bringing the track to 93 of 110 lessons.
+- Research and overlap: [Cormode and Muthukrishnan](https://www.cs.ox.ac.uk/people/graham.cormode/pubs/papers/cm-full.pdf) establish the point-query and hash assumptions. [Misra and Gries](https://www.cs.utexas.edu/~misra/scannedPdf.dir/FindRepeatedElements.pdf#page=4) establish cancellation of distinct occurrences. Consulted 2026-12-08. JavaScript Promise chaining calibrates causal traces. Reuse 13/2.2 for the lab mixer, 13/2.1 for exact counts and 01/2.2 for aggregate cost.
+- Files touched: Added 13/2.3 and its promises. Updated this log.
+- Links fixed / added: Linked previous Bloom, exact-counting and expected-cost lessons.
+- Verification: Ran the prior hash module and extracted example on Node 26.14.0 Linux x64 and matched stdout. Checked 16,383 exhaustive stream and slot combinations against direct counts, including the strict recall threshold and one-sided estimate. Checked the mentor trace and the published absent-key collision. Returning zero in place of the row minimum failed as expected. Inspected promise coverage, required headings, local links and staged diff.

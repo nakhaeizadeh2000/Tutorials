@@ -32,4 +32,10 @@ and [hash tables and heaps](<../02 Data Structures and Workload Tradeoffs/README
 2. **Observe false positives against a set.** Count errors using a packed bit array and fixed hash configuration.
 3. **Budget for occupancy and verification.** Use capacity estimates and account for downstream lookups.
 
+### [2.3. Count Min and Heavy Hitter Candidates](<sections/2. One pass with bounded state/2.3. Count Min and Heavy Hitter Candidates.md>)
+
+1. **Estimate the frequency of a supplied key.** Derive the one-sided error for nonnegative increments.
+2. **Discover candidates separately.** Use bounded cancellation to retain every key above a strict frequency threshold.
+3. **Compare estimates with actual counts.** Check candidate recall, estimate error and an absent colliding key.
+
 [Back to Algorithm Design](<../README.md>)
