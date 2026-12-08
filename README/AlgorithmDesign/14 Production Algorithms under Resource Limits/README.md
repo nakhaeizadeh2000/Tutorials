@@ -25,4 +25,10 @@ Survey resource trade-offs, then test the decision under a repeatable workload.
 2. **Replay one trace under two policies.** Implement LRU and the offline farthest-future reference.
 3. **Interpret the difference as a workload result.** Find why a repeatable pattern makes recency fail.
 
+### [1.4. Parallel Work Span and Merge Costs](<sections/1. Data movement and time constraints/1.4. Parallel Work Span and Merge Costs.md>)
+
+1. **Model operations and dependencies.** Distinguish total work from the longest chain.
+2. **Reduce independent chunks.** Compare a serial merge with a tree merge and preserve an associative contract.
+3. **Charge data movement and scheduling.** Use overhead and skew to explain when more workers help.
+
 [Back to Algorithm Design](<../README.md>)

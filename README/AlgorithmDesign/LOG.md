@@ -1339,3 +1339,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 14/1.3 and its promises. Updated this log.
 - Links fixed / added: Linked previous block locality, exchange and JavaScript Map lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 4,372 trace and capacity combinations against exhaustive offline eviction and an independent online order list. Skipping recency updates failed the mentor fixture. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 14/1.4 Parallel Work Span and Merge Costs
+
+- Done: Implemented 14/1.4, bringing the track to 100 of 110 lessons.
+- Research and overlap: [CMU's work and span notes](https://www.cs.cmu.edu/afs/cs/academic/class/15210-f13/www/lectures/lecture02.pdf#page=9) and [reduction contract](https://www.cs.cmu.edu/~15210-s26/cppdocs/algorithms.html#aggregation) establish the cost and algebraic assumptions. [Node 26.14.0 worker messaging](https://nodejs.org/dist/v26.14.0/docs/api/worker_threads.html#portpostmessagevalue-transferlist) supplies the runtime ownership example. Consulted 2026-12-08. JavaScript Promise chaining calibrates causal traces. Reuse 01/2.4 for partitioned correctness and 05/1.1 for work by layer.
+- Files touched: Added 14/1.4 and its promises. Updated this log.
+- Links fixed / added: Linked previous recurrences, partitioned ties and locality.
+- Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Checked 400 chunk layouts against exact sums and a dependency-layer reference. Checked both mentor spans and floating-point regrouping. Adding sibling spans failed as expected. Inspected promise coverage, required headings, local links and staged diff. Dependency costs are modeled, with no worker timing claim.
