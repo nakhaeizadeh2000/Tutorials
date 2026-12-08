@@ -33,4 +33,10 @@ and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressio
 2. **Follow failure links and report terminal suffixes.** Recover overlapping and nested matches in one scan.
 3. **Run a prefix query and a multi-pattern scan.** Verify suffix outputs, duplicate IDs and token ranges.
 
+### [2.2. Suffix Arrays and Substring Queries](<sections/2. Repeated queries/2.2. Suffix Arrays and Substring Queries.md>)
+
+1. **Sort positions by the suffixes they name.** Interpret order and common prefix lengths without storing suffix copies.
+2. **Use two boundaries to find the match block.** Return the original offsets that share the requested prefix.
+3. **Run a suffix index and inspect its query order.** Verify results and judge whether repeated queries justify a build.
+
 [Back to Algorithm Design](<../README.md>)

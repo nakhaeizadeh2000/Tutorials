@@ -1131,3 +1131,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 10/2.1 and the repeated-queries section in the domain index. Updated this log.
 - Links fixed / added: Linked previous prefix matching, sparse hash lookup and source-offset lessons.
 - Verification: Ran the extracted script on Node 26.14.0 Linux x64 and matched stdout. Six published assertions passed. Checked 500 dictionary and text pairs against direct suffix matching at each end, including whole-prefix probes. Checked the mentor's nested patterns. Dropping terminal suffix links failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 10/2.2 Suffix Arrays and Substring Queries
+
+- Done: Implemented 10/2.2, bringing the track to 74 of 110 lessons.
+- Research and overlap: [Manber and Myers's original suffix-array paper](https://publications.mpi-cbg.de/Manber_1993_5474.pdf) establishes a sort-and-search index, contiguous query intervals and the role of adjacent common prefixes. [The specialist suffix-array guide](https://cp-algorithms.com/string/suffix-array.html) supplies the alternative rank-doubling and LCP construction discussion. Consulted 2026-12-08. JavaScript Reducing and sorting calibrates explicit observable order. Reuse 03/1.1 for binary boundaries and 04/2.4 for amortizing a repeated-query build.
+- Files touched: Added 10/2.2 and its promises. Updated this log.
+- Links fixed / added: Linked previous binary search, exact matching and range index lessons.
+- Verification: Extracted the prior boundary helper and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Eight assertions passed. Checked 500 suffix and LCP arrays with an independent materialized reference, compared 5,000 queries using direct prefix checks and verified the mentor queries. Replacing the upper-bound comparison with the lower-bound predicate failed as expected. Inspected promise coverage, required headings, local links and staged diff.
