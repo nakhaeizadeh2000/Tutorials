@@ -1139,3 +1139,11 @@ Revision 2 adds three units to the prior 107, for 110 planned lessons in 15 doma
 - Files touched: Added 10/2.2 and its promises. Updated this log.
 - Links fixed / added: Linked previous binary search, exact matching and range index lessons.
 - Verification: Extracted the prior boundary helper and new script. Ran on Node 26.14.0 Linux x64 and matched stdout. Eight assertions passed. Checked 500 suffix and LCP arrays with an independent materialized reference, compared 5,000 queries using direct prefix checks and verified the mentor queries. Replacing the upper-bound comparison with the lower-bound predicate failed as expected. Inspected promise coverage, required headings, local links and staged diff.
+
+#### 10/3.1 Overlaps to avoid
+
+- Done: Implemented 10/3.1 and completed domain 10, bringing the track to 75 of 110 lessons.
+- Research and overlap: Reuse the published JavaScript String boundaries and regular-expression search lessons for the benchmark and API contract, the existing Git changed-path lesson for a concrete probabilistic filter, and the published edit-distance lab for score semantics. The [Unicode units evidence](https://www.unicode.org/reports/tr29/tr29-47.html) consulted in this domain informs the literal comparison unit. Use the track index for upcoming randomized summaries.
+- Files touched: Added 10/3.1 and the domain's last index entry. Marked domain 10 complete in the track index and updated this log.
+- Links fixed / added: Linked JavaScript regex, dynamic programming, Git filter, and existing text-search lessons.
+- Verification: Ran eight independent literal, regex and edit-score checks on Node 26.14.0 Linux x64 using the exact prior alignment declaration. Confirmed all six approved domain lessons are indexed with the required numbered sections. Checked local links throughout the domain and its two ancestor indexes, promise coverage and staged diff.

@@ -39,4 +39,11 @@ and [JavaScript string units](<../../JavaScript/11 Strings and Regular Expressio
 2. **Use two boundaries to find the match block.** Return the original offsets that share the requested prefix.
 3. **Run a suffix index and inspect its query order.** Verify results and judge whether repeated queries justify a build.
 
+## 3. Overlaps to avoid
+
+### [3.1. Overlaps to avoid](<sections/3. Overlaps to avoid/3.1. Overlaps to avoid.md>)
+
+1. **Find the owner of the match rule.** Route text representation, literal matching, regular expressions, edits and filter guarantees.
+2. **Run a contract comparison on the same tokens.** Contrast literal, pattern and distance results as the input changes.
+
 [Back to Algorithm Design](<../README.md>)
